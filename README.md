@@ -17,6 +17,8 @@ Finding a relevant passage is only the first step. In a separate review, all 10 
 3. Run [Notebook 00](notebooks/00_START_HERE.ipynb) using the instructions below. Try the Polaris Forge question and look for **400 MW** on page 6 of Applied Digital’s 10-K.
 4. Follow **03–09** for the RAG pipeline, then **14** for hybrid search and reranking. Finish with **10–13** for the financial application. All 14 notebooks are linked in Notebook 00.
 
+[System architecture](#system-architecture) · [Advanced RAG](#advanced-rag-architecture) · [Data architecture](#data-architecture)
+
 ### Open the question playground
 
 For a fresh checkout, use PowerShell with Git, Python 3.12 and uv. The repository includes the extracted passages. Build the local Chroma index once after cloning. If you already have a working local index and environment, run only the last command.
@@ -32,6 +34,89 @@ $env:RAG_MODE = "local"
 ```
 
 Choose **Run → Run All Cells** in a fresh Python kernel. The notebook checks the local snapshot and explains how to rebuild a missing index. For optional cross-encoder reranking, run `.\.venv\Scripts\python.exe reranker.py` once, then restart the kernel and rerun the notebook. The [live dashboard](#start-live-qa) offers a separate way to ask questions.
+
+## Architecture
+
+### System architecture
+
+The notebooks prepare the document index and dashboard. Live Q&A uses the full index through the optional local server. The standalone HTML page searches six saved excerpts.
+
+```mermaid
+flowchart TD
+    P["SEC filings and<br/>company updates"] --> L["LangChain splits pages<br/>into 683 passages"]
+    L --> V["OpenAI embeddings<br/>or local TF-IDF"]
+    V --> C[("ChromaDB<br/>Passages and metadata")]
+    Q["Question from a notebook<br/>or the local server"] --> R["Filter and rank<br/>eligible passages"]
+    C --> R
+    C --> F["Partner outlook<br/>with filing citations"]
+    M["Market prices and<br/>scenario assumptions"] --> F
+    R --> A["Cited OpenAI answer<br/>or local excerpts"]
+    F --> D["HTML dashboard<br/>Q1 and Q2 scenarios"]
+    class P,Q,M source
+    class C store
+    class A,D result
+    classDef default fill:#F0F5FA,stroke:#668197,color:#102F42
+    classDef source fill:#DDF5EF,stroke:#08796B,color:#104F49
+    classDef store fill:#14374C,stroke:#14374C,color:#FFFFFF
+    classDef result fill:#006D64,stroke:#00564E,color:#FFFFFF
+```
+
+[Download the system architecture PNG](docs/architecture/system.png)
+
+### Advanced RAG architecture
+
+This path shows hybrid retrieval for one issuer. The two searches can also run independently. In OpenAI mode the model generates claims with sentence references. If the evidence falls short, it can decline to answer.
+
+```mermaid
+flowchart TD
+    Q["Question and filters"] --> F["Match issuer, type and date"]
+    F --> V["Vector search<br/>OpenAI or TF-IDF"]
+    F --> B["BM25 keyword search<br/>Eligible passages only"]
+    V --> H["Reciprocal rank fusion<br/>Merge by passage ID"]
+    B --> H
+    H -->|rerank| X["MiniLM cross-encoder<br/>Score up to 12 pairs"]
+    H -->|hybrid| K["Select the top passages"]
+    X --> K
+    K --> E["Local mode<br/>Show source excerpts"]
+    K --> G["OpenAI mode<br/>Generate and check citations"]
+    class Q source
+    class H,X store
+    class E,G result
+    classDef default fill:#F0F5FA,stroke:#668197,color:#102F42
+    classDef source fill:#DDF5EF,stroke:#08796B,color:#104F49
+    classDef store fill:#14374C,stroke:#14374C,color:#FFFFFF
+    classDef result fill:#006D64,stroke:#00564E,color:#FFFFFF
+```
+
+[Download the advanced RAG architecture PNG](docs/architecture/advanced-rag.png)
+
+### Data architecture
+
+Filing excerpts provide context for the partner outlook. Historical sensitivities and the assumed QQQ and NVIDIA returns determine the modeled returns. No price movement is attributed to a specific filing.
+
+```mermaid
+flowchart TD
+    P["Six source PDFs<br/>256 pages"] --> T["pages.json<br/>chunks.json"]
+    T --> C[("ChromaDB<br/>Vectors and metadata")]
+    C --> E["Selected passages<br/>and PDF page references"]
+    M["Daily price files<br/>Eight tickers"] --> S[("SQLite<br/>market.sqlite")]
+    S --> B["QQQ and NVIDIA<br/>return sensitivities"]
+    A["Quarterly assumptions<br/>scenarios.json"] --> R["Modeled returns<br/>Q1 and Q2 of 2027"]
+    B --> R
+    E --> O["Partner outlook<br/>JSON and CSV"]
+    R --> O
+    O --> D["Dashboard<br/>Sources, prices, scenarios"]
+    S -->|adjusted prices| D
+    class P,M,A source
+    class C,S store
+    class O,D result
+    classDef default fill:#F0F5FA,stroke:#668197,color:#102F42
+    classDef source fill:#DDF5EF,stroke:#08796B,color:#104F49
+    classDef store fill:#14374C,stroke:#14374C,color:#FFFFFF
+    classDef result fill:#006D64,stroke:#00564E,color:#FFFFFF
+```
+
+[Download the data architecture PNG](docs/architecture/data.png)
 
 ## Explore the dashboard
 
