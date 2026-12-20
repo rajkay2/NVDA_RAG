@@ -1,0 +1,50 @@
+[
+  {
+    "ticker": "CRWV",
+    "company": "CoreWeave",
+    "file": "CRWV_8K.pdf",
+    "published": "2025-09-15",
+    "kind": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm",
+    "pdf_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001769628/f600a0f8-1497-4372-8b4a-1ba9c1e39947.pdf",
+    "counterparty": "NVDA",
+    "search_term": "unsold",
+    "cover_marker": "FORM 8-K"
+  },
+  {
+    "ticker": "NBIS",
+    "company": "Nebius",
+    "file": "NBIS_release.pdf",
+    "published": "2026-03-11",
+    "kind": "Joint announcement",
+    "url": "https://assets.nebius.com/assets/70b9d3f9-cd33-40f8-805b-8596b02b8478/20260311%20NVIDIA%20and%20Nebius%20partner%20to%20scale%20full-stack%20AI%20cloud.pdf",
+    "pdf_url": "https://assets.nebius.com/assets/70b9d3f9-cd33-40f8-805b-8596b02b8478/20260311%20NVIDIA%20and%20Nebius%20partner%20to%20scale%20full-stack%20AI%20cloud.pdf",
+    "counterparty": "NVDA",
+    "search_term": "invest",
+    "cover_marker": "full-stack"
+  },
+  {
+    "ticker": "APLD",
+    "company": "Applied Digital",
+    "file": "APLD_10K.pdf",
+    "published": "2026-07-29",
+    "kind": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+    "pdf_url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000048/0001144879-26-000048.pdf",
+    "counterparty": "CRWV",
+    "search_term": "CoreWeave",
+    "cover_marker": "FORM 10-K"
+  },
+  {
+    "ticker": "IREN",
+    "company": "IREN",
+    "file": "IREN_article.pdf",
+    "published": "2026-05-22",
+    "kind": "Company article (text edition)",
+    "url": "https://iren.com/resources/blog/three-layers-one-compounding-advantage-the-iren-thesis",
+    "pdf_url": "",
+    "counterparty": "NVDA",
+    "search_term": "3.4 billion",
+    "cover_marker": "Three Layers"
+  }
+]

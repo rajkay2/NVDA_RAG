@@ -1,0 +1,26 @@
+*{box-sizing:border-box}body{margin:0;color:#193442;background:#f2f5f5;font:16px/1.48 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:1050px;margin:auto;padding:22px 28px}header{background:#102d3c;color:#fff;border-bottom:4px solid #41c6ad}header .wrap{padding-bottom:14px}
+.top,.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.top{color:#98e5d5;font-size:13px}.tag{text-transform:uppercase;letter-spacing:2px;font-weight:650}
+h1{margin:12px 0 4px;font-size:clamp(27px,4vw,42px);line-height:1.15;letter-spacing:-1.2px}header p{color:#cee0ea}nav{display:flex;gap:24px;flex-wrap:wrap}nav a{color:#fff;font-size:14px;text-decoration:none}nav a:hover{text-decoration:underline}
+h2{font-size:24px;letter-spacing:-.6px;margin:25px 0 12px}h3{margin:15px 0 3px}a{color:#08695d}p{margin:4px 0 14px}
+.warning{background:#fff3da;border-left:4px solid #cf8c20;padding:12px 16px;font-size:14px;border-radius:3px}
+button,input,textarea,select{font:inherit;color:inherit}button,select,textarea,input[type=date]{background:white;border:1px solid #c8d4d8;border-radius:6px;padding:6px 12px;font-size:14px}
+button{cursor:pointer;font-weight:600}button:hover{border-color:#0a7266}button[aria-pressed=true],.primary{background:#106e65;border-color:#106e65;color:white}button:disabled{opacity:.6}
+.buttons{display:flex;gap:5px}.buttons button{min-width:52px}.panel,details{background:white;border:1px solid #dbe4e5;border-radius:12px;padding:20px;margin-bottom:8px}
+.grid,.riskgrid{display:grid;grid-template-columns:34% 1fr;gap:28px}.controls{border-right:1px solid #dbe4e5;padding-right:25px}.presets{margin:12px 0}.presets button{flex:1}
+label{font-size:14px;font-weight:600}output{float:right;color:#09675c;font-weight:700}input[type=range]{width:100%;accent-color:#0e7769;display:block;margin:7px 0 15px}
+#length{float:right}#reset{padding:3px 9px}.plot{padding-top:4px}.pill{background:#e2f4ef;padding:4px 10px;font-size:13px;border-radius:12px}
+small,.muted,footer{font-size:14px;color:#506875}.barrow{display:grid;grid-template-columns:58px 1fr 78px;gap:8px;align-items:center;margin:18px 0;font-size:14px}
+.track{background:#edf2f3;position:relative;border-radius:4px;height:16px}.track.zero:after{content:"";position:absolute;left:50%;height:24px;top:-4px;border-left:1px solid #7c919c}
+.fill{position:absolute;top:0;height:100%;background:#158674;border-radius:3px}.negative{background:#c7603c}.num{text-align:right;font-weight:600}
+.head,summary{display:grid;grid-template-columns:1.4fr repeat(4,1fr);align-items:center;text-align:right;padding:10px 16px;gap:4px}
+.head{color:#546a73;font-size:14px}.head span:first-child,summary span:first-child{text-align:left}details{padding:0;overflow:hidden;border-radius:8px}
+summary{cursor:pointer;list-style:none}summary:hover,details[open] summary{background:#e7f5f1}summary b:before{content:"+ ";color:#117562}details[open] summary b:before{content:"− "}
+summary small{display:block}.base{font-weight:700}.bull{color:#086250}.bear{color:#a64023}article{padding:6px 18px;overflow-wrap:anywhere}
+#chart{width:100%;height:272px;display:block}#legend{display:flex;gap:18px;margin:12px 0 0;font-size:14px;flex-wrap:wrap}
+.riskgrid{grid-template-columns:1fr 1fr}.riskgrid .barrow{margin:12px 0}.swatch{display:inline-block;height:10px;width:15px;background:#158674;border-radius:2px}.flat{background:#6c799b}
+.dual{display:grid;gap:4px}.dual .track{height:8px}.riskgrid .num{font-size:13px}
+textarea{width:100%;margin:10px 0;resize:vertical;font-size:16px}#answers{margin:14px 0;overflow-wrap:anywhere}#answers p{border-left:3px solid #62b5a2;padding-left:12px}
+footer{padding:12px 0}footer h3{color:#173642}#asof{padding:5px}#answers a{font-size:14px}
+@media(max-width:740px){.wrap{padding:15px}.grid,.riskgrid{grid-template-columns:1fr;gap:15px}.controls{border:0;border-bottom:1px solid #dbe4e5;padding:0 0 16px}.panel{padding:14px}.buttons button{min-width:42px}nav{gap:11px}.head,summary{font-size:12px;padding:10px 4px;grid-template-columns:1.2fr repeat(3,1fr) 1.15fr;gap:2px}summary small{display:none}.tag{letter-spacing:1px}h2{font-size:21px}.barrow{margin:14px 0}#legend{gap:9px;font-size:12px}.riskgrid .barrow{grid-template-columns:47px 1fr 82px}#chart{height:245px}}
+@media print{section[hidden]{display:block}.panel,details{break-inside:avoid}nav,form,.controls{display:none}}

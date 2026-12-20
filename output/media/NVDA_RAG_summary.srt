@@ -1,0 +1,71 @@
+1
+00:00:00,320 --> 00:00:03,010
+When NVIDIA delayed its quarterly filing,
+
+2
+00:00:03,010 --> 00:00:07,170
+how did four companies connected
+to its business trade in response?
+
+3
+00:00:07,450 --> 00:00:11,350
+Our research assistant combines
+six public documents
+
+4
+00:00:11,350 --> 00:00:16,150
+with daily stock prices for CoreWeave,
+Nebius, Applied Digital, and IREN.
+
+5
+00:00:16,430 --> 00:00:19,750
+Ask how Applied Digital
+connects to NVIDIA.
+
+6
+00:00:19,750 --> 00:00:25,080
+The assistant traces the link through
+CoreWeave and cites the original filing pages.
+
+7
+00:00:25,380 --> 00:00:29,300
+On the next trading day,
+Applied Digital fell nine percent.
+
+8
+00:00:29,300 --> 00:00:35,130
+The Nasdaq tracking fund, QQQ,
+fell about one and a half percent.
+
+9
+00:00:35,410 --> 00:00:37,600
+That gap alone cannot tell us
+
+10
+00:00:37,600 --> 00:00:39,960
+how much of the decline
+the filing delay caused.
+
+11
+00:00:40,240 --> 00:00:44,400
+The dashboard lets you change assumptions
+for NVIDIA and the broader market,
+
+12
+00:00:44,400 --> 00:00:48,290
+then compare all four stocks
+across two quarters.
+
+13
+00:00:48,490 --> 00:00:50,700
+One result matters most.
+
+14
+00:00:50,700 --> 00:00:55,500
+In historical tests, predicting no change
+beat the model for every company.
+
+15
+00:00:55,500 --> 00:00:59,740
+Use the dashboard to explore scenarios,
+not to set price targets.

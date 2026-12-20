@@ -1,0 +1,5 @@
+﻿scope,wording,questions,hits,hit_at_3,mrr_at_3,top3_overlap
+all,original,6,5,0.8333333333333334,0.75,1.0
+all,paraphrase,6,2,0.3333333333333333,0.25,1.0
+ticker + kind,original,6,6,1.0,1.0,1.0
+ticker + kind,paraphrase,6,6,1.0,0.9166666666666666,1.0

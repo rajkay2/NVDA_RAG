@@ -1,0 +1,3 @@
+﻿case,expected,actual,passed,explanation
+before_notice,no_evidence,no_evidence,True,No matching passages were available by this date.
+attribution,abstained,abstained,True,"No document provides any exact percentage quantifying the portion of APLD's December 7, 2026 stock return caused solely by NVIDIA's filing delay."

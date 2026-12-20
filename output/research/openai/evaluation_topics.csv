@@ -1,0 +1,9 @@
+﻿case,ticker,topic,matching_claims,covered
+delay,NVDA,investigation,"delay-3, delay-5",True
+delay,NVDA,control,"delay-1, delay-4, delay-5",True
+delay,NVDA,taiwan,delay-1,True
+delay,NVDA,hearing,delay-2,True
+partners,CRWV,unsold,partners-1,True
+partners,NBIS,invest,partners-2,True
+partners,IREN,contract,partners-3,True
+partners,APLD,lease,"partners-4, partners-5",True

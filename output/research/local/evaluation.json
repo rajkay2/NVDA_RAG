@@ -1,0 +1,50 @@
+[
+  {
+    "ticker": "NVDA",
+    "query": "controlled products shipments Taiwan compliance",
+    "rank": 1,
+    "hit": 1,
+    "rr": 1.0,
+    "source": "NVDA_2026_12_04_NT10Q.pdf p.3"
+  },
+  {
+    "ticker": "NVDA",
+    "query": "material weakness internal control financial reporting",
+    "rank": 1,
+    "hit": 1,
+    "rr": 1.0,
+    "source": "NVDA_FY2027_Q3_10Q.pdf p.42"
+  },
+  {
+    "ticker": "CRWV",
+    "query": "NVIDIA residual unsold capacity",
+    "rank": 1,
+    "hit": 1,
+    "rr": 1.0,
+    "source": "CRWV_8K.pdf p.3"
+  },
+  {
+    "ticker": "NBIS",
+    "query": "NVIDIA invest Nebius billion",
+    "rank": 1,
+    "hit": 1,
+    "rr": 1.0,
+    "source": "NBIS_release.pdf p.1"
+  },
+  {
+    "ticker": "APLD",
+    "query": "CoreWeave leases Polaris Forge",
+    "rank": 1,
+    "hit": 1,
+    "rr": 1.0,
+    "source": "APLD_10K.pdf p.6"
+  },
+  {
+    "ticker": "IREN",
+    "query": "NVIDIA cloud contract 3.4 billion",
+    "rank": 1,
+    "hit": 1,
+    "rr": 1.0,
+    "source": "IREN_article.pdf p.4"
+  }
+]

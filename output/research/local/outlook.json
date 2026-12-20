@@ -1,0 +1,320 @@
+{
+  "assumptions": {
+    "Q1": {
+      "bear": {
+        "QQQ": -0.06,
+        "NVDA": -0.15
+      },
+      "base": {
+        "QQQ": 0.01,
+        "NVDA": -0.02
+      },
+      "bull": {
+        "QQQ": 0.06,
+        "NVDA": 0.12
+      }
+    },
+    "Q2": {
+      "bear": {
+        "QQQ": -0.05,
+        "NVDA": -0.12
+      },
+      "base": {
+        "QQQ": 0.02,
+        "NVDA": 0.03
+      },
+      "bull": {
+        "QQQ": 0.07,
+        "NVDA": 0.15
+      }
+    }
+  },
+  "rows": [
+    {
+      "ticker": "CRWV",
+      "company": "CoreWeave",
+      "quarter": "Q1",
+      "bear": -0.1841045642812637,
+      "base": 0.009019842061122298,
+      "bull": 0.1696617296240937,
+      "view": "Neutral",
+      "confidence": "Low",
+      "summary": "NVIDIA's residual capacity agreement may cushion unused capacity. Watch capacity utilization and the cost of financing expansion.",
+      "source": "CRWV_8K.pdf p.3",
+      "refs": [
+        {
+          "label": "CRWV_8K.pdf p.3",
+          "excerpt": "he sale by the Company of reserved cloud computing capacity to its customers and provides NVIDIA access to any residual unsold cloud computing capacity. Under the terms of agreement, in instances where the Company’s datacenter capacity is not fully utilized by its own customers, NVIDIA is obligated to purchas",
+          "path": "../../output/pdf/partners/CRWV_8K.pdf#page=3",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm",
+          "date": "2025-09-15"
+        },
+        {
+          "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+          "excerpt": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications. NVIDIA is also re-evaluating and reviewing its disclosures",
+          "path": "../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "date": "2026-12-04"
+        }
+      ],
+      "volatility": 1.049410480410762,
+      "qqq_beta": 1.8648398499235626,
+      "nvda_beta": 0.48142782190566635,
+      "mae": 0.2640661571654918,
+      "flat": 0.13633319819088333,
+      "folds": 4
+    },
+    {
+      "ticker": "CRWV",
+      "company": "CoreWeave",
+      "quarter": "Q2",
+      "bear": -0.1510133311248581,
+      "base": 0.051739631655641244,
+      "bull": 0.20275296278049934,
+      "view": "Bullish",
+      "confidence": "Low",
+      "summary": "NVIDIA's residual capacity agreement may cushion unused capacity. Check whether new customer bookings reduce reliance on the capacity agreement.",
+      "source": "CRWV_8K.pdf p.3",
+      "refs": [
+        {
+          "label": "CRWV_8K.pdf p.3",
+          "excerpt": "he sale by the Company of reserved cloud computing capacity to its customers and provides NVIDIA access to any residual unsold cloud computing capacity. Under the terms of agreement, in instances where the Company’s datacenter capacity is not fully utilized by its own customers, NVIDIA is obligated to purchas",
+          "path": "../../output/pdf/partners/CRWV_8K.pdf#page=3",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm",
+          "date": "2025-09-15"
+        },
+        {
+          "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+          "excerpt": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications. NVIDIA is also re-evaluating and reviewing its disclosures",
+          "path": "../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "date": "2026-12-04"
+        }
+      ],
+      "volatility": 1.049410480410762,
+      "qqq_beta": 1.8648398499235626,
+      "nvda_beta": 0.48142782190566635,
+      "mae": 0.2640661571654918,
+      "flat": 0.13633319819088333,
+      "folds": 4
+    },
+    {
+      "ticker": "NBIS",
+      "company": "Nebius",
+      "quarter": "Q1",
+      "bear": -0.20217880926292636,
+      "base": 0.01636301842406432,
+      "bull": 0.19062317607197743,
+      "view": "Neutral",
+      "confidence": "Low",
+      "summary": "The announced NVIDIA investment supports expansion plans. Watch the timing of hardware deliveries and deployment spending.",
+      "source": "NBIS_release.pdf p.1",
+      "refs": [
+        {
+          "label": "NBIS_release.pdf p.1",
+          "excerpt": "velop and deploy the next generation of hyperscale cloud for the AI market, from AI natives to enterprises. NVIDIA will invest $2 billion in Nebius, reflecting NVIDIA’s confidence in Nebius’s business and unique depth of engineering expertise across the full AI technology stack. To help meet rapidly growing g",
+          "path": "../../output/pdf/partners/NBIS_release.pdf#page=1",
+          "url": "https://assets.nebius.com/assets/70b9d3f9-cd33-40f8-805b-8596b02b8478/20260311%20NVIDIA%20and%20Nebius%20partner%20to%20scale%20full-stack%20AI%20cloud.pdf",
+          "date": "2026-03-11"
+        },
+        {
+          "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+          "excerpt": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications. NVIDIA is also re-evaluating and reviewing its disclosures",
+          "path": "../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "date": "2026-12-04"
+        }
+      ],
+      "volatility": 1.1762365645406216,
+      "qqq_beta": 2.4066773884696944,
+      "nvda_beta": 0.3851877730316313,
+      "mae": 0.6598387278727038,
+      "flat": 0.6032997346286291,
+      "folds": 5
+    },
+    {
+      "ticker": "NBIS",
+      "company": "Nebius",
+      "quarter": "Q2",
+      "bear": -0.1665564021872805,
+      "base": 0.05968918096034283,
+      "bull": 0.2262455831476233,
+      "view": "Bullish",
+      "confidence": "Low",
+      "summary": "The announced NVIDIA investment supports expansion plans. Look for deployed capacity converting to revenue. Delays would weaken the case for growth.",
+      "source": "NBIS_release.pdf p.1",
+      "refs": [
+        {
+          "label": "NBIS_release.pdf p.1",
+          "excerpt": "velop and deploy the next generation of hyperscale cloud for the AI market, from AI natives to enterprises. NVIDIA will invest $2 billion in Nebius, reflecting NVIDIA’s confidence in Nebius’s business and unique depth of engineering expertise across the full AI technology stack. To help meet rapidly growing g",
+          "path": "../../output/pdf/partners/NBIS_release.pdf#page=1",
+          "url": "https://assets.nebius.com/assets/70b9d3f9-cd33-40f8-805b-8596b02b8478/20260311%20NVIDIA%20and%20Nebius%20partner%20to%20scale%20full-stack%20AI%20cloud.pdf",
+          "date": "2026-03-11"
+        },
+        {
+          "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+          "excerpt": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications. NVIDIA is also re-evaluating and reviewing its disclosures",
+          "path": "../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "date": "2026-12-04"
+        }
+      ],
+      "volatility": 1.1762365645406216,
+      "qqq_beta": 2.4066773884696944,
+      "nvda_beta": 0.3851877730316313,
+      "mae": 0.6598387278727038,
+      "flat": 0.6032997346286291,
+      "folds": 5
+    },
+    {
+      "ticker": "APLD",
+      "company": "Applied Digital",
+      "quarter": "Q1",
+      "bear": -0.19140836590440544,
+      "base": 0.02055197430490567,
+      "bull": 0.18384208589607529,
+      "view": "Neutral",
+      "confidence": "Low",
+      "summary": "The exposure considered here runs through CoreWeave leases. Watch tenant credit and the financing needed for construction.",
+      "source": "APLD_10K.pdf p.6",
+      "refs": [
+        {
+          "label": "APLD_10K.pdf p.6",
+          "excerpt": "D ELN-02 LLC and APLD ELN-03 LLC each entered into a data center lease (the \"ELN-02 Lease\" and the \"ELN-03 Lease”) with CoreWeave, Inc. (“CoreWeave”) to deliver an aggregate of 250 MW of capacity to host CoreWeave’s HPC operations at Polaris Forge 1. On August 28, 2025, our subsidiary APLD ELN-02 C LLC entere",
+          "path": "../../output/pdf/partners/APLD_10K.pdf#page=6",
+          "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+          "date": "2026-07-29"
+        },
+        {
+          "label": "CRWV_8K.pdf p.3",
+          "excerpt": "he sale by the Company of reserved cloud computing capacity to its customers and provides NVIDIA access to any residual unsold cloud computing capacity. Under the terms of agreement, in instances where the Company’s datacenter capacity is not fully utilized by its own customers, NVIDIA is obligated to purchas",
+          "path": "../../output/pdf/partners/CRWV_8K.pdf#page=3",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm",
+          "date": "2025-09-15"
+        },
+        {
+          "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+          "excerpt": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications. NVIDIA is also re-evaluating and reviewing its disclosures",
+          "path": "../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "date": "2026-12-04"
+        }
+      ],
+      "volatility": 1.0827392276760297,
+      "qqq_beta": 2.5596160977125777,
+      "nvda_beta": 0.25220933361100517,
+      "mae": 0.5102312147447762,
+      "flat": 0.45883115832734767,
+      "folds": 5
+    },
+    {
+      "ticker": "APLD",
+      "company": "Applied Digital",
+      "quarter": "Q2",
+      "bear": -0.1582459249189495,
+      "base": 0.05875860196258171,
+      "bull": 0.21700452688153124,
+      "view": "Bullish",
+      "confidence": "Low",
+      "summary": "The exposure considered here runs through CoreWeave leases. Check lease commencement and site delivery. A delay could push rent into a later quarter.",
+      "source": "APLD_10K.pdf p.6",
+      "refs": [
+        {
+          "label": "APLD_10K.pdf p.6",
+          "excerpt": "D ELN-02 LLC and APLD ELN-03 LLC each entered into a data center lease (the \"ELN-02 Lease\" and the \"ELN-03 Lease”) with CoreWeave, Inc. (“CoreWeave”) to deliver an aggregate of 250 MW of capacity to host CoreWeave’s HPC operations at Polaris Forge 1. On August 28, 2025, our subsidiary APLD ELN-02 C LLC entere",
+          "path": "../../output/pdf/partners/APLD_10K.pdf#page=6",
+          "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+          "date": "2026-07-29"
+        },
+        {
+          "label": "CRWV_8K.pdf p.3",
+          "excerpt": "he sale by the Company of reserved cloud computing capacity to its customers and provides NVIDIA access to any residual unsold cloud computing capacity. Under the terms of agreement, in instances where the Company’s datacenter capacity is not fully utilized by its own customers, NVIDIA is obligated to purchas",
+          "path": "../../output/pdf/partners/CRWV_8K.pdf#page=3",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm",
+          "date": "2025-09-15"
+        },
+        {
+          "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+          "excerpt": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications. NVIDIA is also re-evaluating and reviewing its disclosures",
+          "path": "../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "date": "2026-12-04"
+        }
+      ],
+      "volatility": 1.0827392276760297,
+      "qqq_beta": 2.5596160977125777,
+      "nvda_beta": 0.25220933361100517,
+      "mae": 0.5102312147447762,
+      "flat": 0.45883115832734767,
+      "folds": 5
+    },
+    {
+      "ticker": "IREN",
+      "company": "IREN",
+      "quarter": "Q1",
+      "bear": -0.2049210600961796,
+      "base": 0.016014202238252624,
+      "bull": 0.19282818824432807,
+      "view": "Neutral",
+      "confidence": "Low",
+      "summary": "The company describes a multiyear NVIDIA cloud contract. Watch GPU installation and power availability at deployment sites.",
+      "source": "IREN_article.pdf p.4",
+      "refs": [
+        {
+          "label": "IREN_article.pdf p.4",
+          "excerpt": "it, and the operational capability to run it reliably for the world's most demanding customers. We signed a five-year, $3.4 billion AI Cloud contract with NVIDIA, for Blackwell GPU deployments across 60MW of gross data center capacity at our Childress campus. Our Sweetwater campus in Texas is positioned as th",
+          "path": "../../output/pdf/partners/IREN_article.pdf#page=4",
+          "url": "https://iren.com/resources/blog/three-layers-one-compounding-advantage-the-iren-thesis",
+          "date": "2026-05-22"
+        },
+        {
+          "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+          "excerpt": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications. NVIDIA is also re-evaluating and reviewing its disclosures",
+          "path": "../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "date": "2026-12-04"
+        }
+      ],
+      "volatility": 1.1278811769335684,
+      "qqq_beta": 2.407611680615365,
+      "nvda_beta": 0.40309572839505137,
+      "mae": 0.7411308080249974,
+      "flat": 0.6375484999892324,
+      "folds": 5
+    },
+    {
+      "ticker": "IREN",
+      "company": "IREN",
+      "quarter": "Q2",
+      "bear": -0.16875207143817442,
+      "base": 0.060245105464158843,
+      "bull": 0.22899717690233326,
+      "view": "Bullish",
+      "confidence": "Low",
+      "summary": "The company describes a multiyear NVIDIA cloud contract. Check whether contracted capacity is in service and generating billings.",
+      "source": "IREN_article.pdf p.4",
+      "refs": [
+        {
+          "label": "IREN_article.pdf p.4",
+          "excerpt": "it, and the operational capability to run it reliably for the world's most demanding customers. We signed a five-year, $3.4 billion AI Cloud contract with NVIDIA, for Blackwell GPU deployments across 60MW of gross data center capacity at our Childress campus. Our Sweetwater campus in Texas is positioned as th",
+          "path": "../../output/pdf/partners/IREN_article.pdf#page=4",
+          "url": "https://iren.com/resources/blog/three-layers-one-compounding-advantage-the-iren-thesis",
+          "date": "2026-05-22"
+        },
+        {
+          "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+          "excerpt": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications. NVIDIA is also re-evaluating and reviewing its disclosures",
+          "path": "../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "date": "2026-12-04"
+        }
+      ],
+      "volatility": 1.1278811769335684,
+      "qqq_beta": 2.407611680615365,
+      "nvda_beta": 0.40309572839505137,
+      "mae": 0.7411308080249974,
+      "flat": 0.6375484999892324,
+      "folds": 5
+    }
+  ]
+}

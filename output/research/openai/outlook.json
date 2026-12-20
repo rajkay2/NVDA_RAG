@@ -1,0 +1,495 @@
+{
+  "assumptions": {
+    "Q1": {
+      "bear": {
+        "QQQ": -0.06,
+        "NVDA": -0.15
+      },
+      "base": {
+        "QQQ": 0.01,
+        "NVDA": -0.02
+      },
+      "bull": {
+        "QQQ": 0.06,
+        "NVDA": 0.12
+      }
+    },
+    "Q2": {
+      "bear": {
+        "QQQ": -0.05,
+        "NVDA": -0.12
+      },
+      "base": {
+        "QQQ": 0.02,
+        "NVDA": 0.03
+      },
+      "bull": {
+        "QQQ": 0.07,
+        "NVDA": 0.15
+      }
+    }
+  },
+  "as_of": "2026-12-20",
+  "coefficient_end": "2026-12-04",
+  "mode": "openai",
+  "rows": [
+    {
+      "ticker": "CRWV",
+      "company": "CoreWeave",
+      "quarter": "Q1",
+      "year": 2027,
+      "bear": -0.1841045642812637,
+      "base": 0.009019842061122298,
+      "bull": 0.1696617296240937,
+      "view": "Neutral",
+      "confidence": "Low",
+      "link": "Direct",
+      "exposure": "NVIDIA agreed to purchase residual unsold capacity through April 13, 2032, subject to termination, delivery and service availability conditions.",
+      "base_low": 0.009019842061122298,
+      "base_high": 0.01874544039813706,
+      "volatility": 1.049410480410762,
+      "qqq_beta": 1.8648398499235626,
+      "nvda_beta": 0.48142782190566635,
+      "mae": 0.2640661571654918,
+      "flat": 0.13633319819088333,
+      "folds": 4,
+      "watchlist_source": "Reviewed scenario",
+      "refs": [
+        {
+          "label": "CRWV_8K.pdf p.3",
+          "excerpt": "Under the terms of agreement, in instances where the Company’s datacenter capacity is not fully utilized by its own customers, NVIDIA is obligated to purchase the residual unsold capacity through April 13, 2032, subject to any termination described below and satisfaction of delivery and availability of service requirements.",
+          "date": "2025-09-15",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm",
+          "path": "../../output/pdf/partners/CRWV_8K.pdf#page=3",
+          "chunk_id": "5f72ae929069a8b6a639a64800eb87d774e392f0a83f4597b58b5cf0e146880e",
+          "score": 0.3557854890823364
+        },
+        {
+          "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+          "excerpt": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.",
+          "date": "2026-12-04",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "path": "../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3",
+          "chunk_id": "23d94aa2c382d2ebd48c21621fdf9c4f1d2954f3ebcec9e9fce514d4bd366a24",
+          "score": 0.6459999680519104
+        },
+        {
+          "label": "NVDA_FY2027_Q3_10Q.pdf p.42",
+          "excerpt": "We have identified material weaknesses in our internal control over financial reporting, and if we fail to remediate the material weaknesses or otherwise maintain proper and effective internal controls, our ability to accurately and timely report our financial results could be adversely affected.",
+          "date": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "path": "../../output/pdf/NVDA_FY2027_Q3_10Q.pdf#page=42",
+          "chunk_id": "437dad00c3c17596551aca0b675fb9c873ebf1c1d3a860c2d94b0398b89b3c01",
+          "score": 0.5620977878570557
+        }
+      ],
+      "source": "CRWV_8K.pdf p.3",
+      "catalyst": "Meeting delivery and uptime requirements could preserve eligibility for NVIDIA purchases of unused capacity.",
+      "risk": "A service shortfall could leave some spare capacity outside the purchase commitment.",
+      "summary": "NVIDIA agreed to purchase residual unsold capacity through April 13, 2032, subject to termination, delivery and service availability conditions. Meeting delivery and uptime requirements could preserve eligibility for NVIDIA purchases of unused capacity. A service shortfall could leave some spare capacity outside the purchase commitment."
+    },
+    {
+      "ticker": "CRWV",
+      "company": "CoreWeave",
+      "quarter": "Q2",
+      "year": 2027,
+      "bear": -0.1510133311248581,
+      "base": 0.051739631655641244,
+      "bull": 0.20275296278049934,
+      "view": "Bullish",
+      "confidence": "Low",
+      "link": "Direct",
+      "exposure": "NVIDIA agreed to purchase residual unsold capacity through April 13, 2032, subject to termination, delivery and service availability conditions.",
+      "base_low": 0.051739631655641244,
+      "base_high": 0.05406629393248749,
+      "volatility": 1.049410480410762,
+      "qqq_beta": 1.8648398499235626,
+      "nvda_beta": 0.48142782190566635,
+      "mae": 0.2640661571654918,
+      "flat": 0.13633319819088333,
+      "folds": 4,
+      "watchlist_source": "Reviewed scenario",
+      "refs": [
+        {
+          "label": "CRWV_8K.pdf p.3",
+          "excerpt": "Under the terms of agreement, in instances where the Company’s datacenter capacity is not fully utilized by its own customers, NVIDIA is obligated to purchase the residual unsold capacity through April 13, 2032, subject to any termination described below and satisfaction of delivery and availability of service requirements.",
+          "date": "2025-09-15",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm",
+          "path": "../../output/pdf/partners/CRWV_8K.pdf#page=3",
+          "chunk_id": "5f72ae929069a8b6a639a64800eb87d774e392f0a83f4597b58b5cf0e146880e",
+          "score": 0.3557854890823364
+        },
+        {
+          "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+          "excerpt": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.",
+          "date": "2026-12-04",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "path": "../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3",
+          "chunk_id": "23d94aa2c382d2ebd48c21621fdf9c4f1d2954f3ebcec9e9fce514d4bd366a24",
+          "score": 0.6459999680519104
+        },
+        {
+          "label": "NVDA_FY2027_Q3_10Q.pdf p.42",
+          "excerpt": "We have identified material weaknesses in our internal control over financial reporting, and if we fail to remediate the material weaknesses or otherwise maintain proper and effective internal controls, our ability to accurately and timely report our financial results could be adversely affected.",
+          "date": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "path": "../../output/pdf/NVDA_FY2027_Q3_10Q.pdf#page=42",
+          "chunk_id": "437dad00c3c17596551aca0b675fb9c873ebf1c1d3a860c2d94b0398b89b3c01",
+          "score": 0.5620977878570557
+        }
+      ],
+      "source": "CRWV_8K.pdf p.3",
+      "catalyst": "More customer bookings could reduce reliance on NVIDIA to buy unused capacity.",
+      "risk": "If bookings weaken, more revenue could depend on meeting the agreement’s conditions.",
+      "summary": "NVIDIA agreed to purchase residual unsold capacity through April 13, 2032, subject to termination, delivery and service availability conditions. More customer bookings could reduce reliance on NVIDIA to buy unused capacity. If bookings weaken, more revenue could depend on meeting the agreement’s conditions."
+    },
+    {
+      "ticker": "NBIS",
+      "company": "Nebius",
+      "quarter": "Q1",
+      "year": 2027,
+      "bear": -0.20217880926292636,
+      "base": 0.01636301842406432,
+      "bull": 0.19062317607197743,
+      "view": "Neutral",
+      "confidence": "Low",
+      "link": "Direct",
+      "exposure": "NVIDIA announced a $2 billion investment in Nebius. The announcement describes a planned cloud expansion.",
+      "base_low": 0.01636301842406432,
+      "base_high": 0.02651418375714098,
+      "volatility": 1.1762365645406216,
+      "qqq_beta": 2.4066773884696944,
+      "nvda_beta": 0.3851877730316313,
+      "mae": 0.6598387278727038,
+      "flat": 0.6032997346286291,
+      "folds": 5,
+      "watchlist_source": "Reviewed scenario",
+      "refs": [
+        {
+          "label": "NBIS_release.pdf p.1",
+          "excerpt": "NVIDIA will invest $2 billion in Nebius, reflecting NVIDIA’s confidence in Nebius’s business and unique depth of engineering expertise across the full AI technology stack.",
+          "date": "2026-03-11",
+          "url": "https://assets.nebius.com/assets/70b9d3f9-cd33-40f8-805b-8596b02b8478/20260311%20NVIDIA%20and%20Nebius%20partner%20to%20scale%20full-stack%20AI%20cloud.pdf",
+          "path": "../../output/pdf/partners/NBIS_release.pdf#page=1",
+          "chunk_id": "b2cb4a77e137c3774d009a3dc2b7d91144cb5153d8fe98bedd7f5ce8756df020",
+          "score": 0.7521317601203918
+        },
+        {
+          "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+          "excerpt": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.",
+          "date": "2026-12-04",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "path": "../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3",
+          "chunk_id": "23d94aa2c382d2ebd48c21621fdf9c4f1d2954f3ebcec9e9fce514d4bd366a24",
+          "score": 0.6459999680519104
+        },
+        {
+          "label": "NVDA_FY2027_Q3_10Q.pdf p.42",
+          "excerpt": "We have identified material weaknesses in our internal control over financial reporting, and if we fail to remediate the material weaknesses or otherwise maintain proper and effective internal controls, our ability to accurately and timely report our financial results could be adversely affected.",
+          "date": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "path": "../../output/pdf/NVDA_FY2027_Q3_10Q.pdf#page=42",
+          "chunk_id": "437dad00c3c17596551aca0b675fb9c873ebf1c1d3a860c2d94b0398b89b3c01",
+          "score": 0.5620977878570557
+        }
+      ],
+      "source": "NBIS_release.pdf p.1",
+      "catalyst": "Timely hardware delivery could help Nebius put its expansion funding to work.",
+      "risk": "Integration delays could leave new equipment idle.",
+      "summary": "NVIDIA announced a $2 billion investment in Nebius. The announcement describes a planned cloud expansion. Timely hardware delivery could help Nebius put its expansion funding to work. Integration delays could leave new equipment idle."
+    },
+    {
+      "ticker": "NBIS",
+      "company": "Nebius",
+      "quarter": "Q2",
+      "year": 2027,
+      "bear": -0.1665564021872805,
+      "base": 0.05968918096034283,
+      "bull": 0.2262455831476233,
+      "view": "Bullish",
+      "confidence": "Low",
+      "link": "Direct",
+      "exposure": "NVIDIA announced a $2 billion investment in Nebius. The announcement describes a planned cloud expansion.",
+      "base_low": 0.05968918096034283,
+      "base_high": 0.06273202202362906,
+      "volatility": 1.1762365645406216,
+      "qqq_beta": 2.4066773884696944,
+      "nvda_beta": 0.3851877730316313,
+      "mae": 0.6598387278727038,
+      "flat": 0.6032997346286291,
+      "folds": 5,
+      "watchlist_source": "Reviewed scenario",
+      "refs": [
+        {
+          "label": "NBIS_release.pdf p.1",
+          "excerpt": "NVIDIA will invest $2 billion in Nebius, reflecting NVIDIA’s confidence in Nebius’s business and unique depth of engineering expertise across the full AI technology stack.",
+          "date": "2026-03-11",
+          "url": "https://assets.nebius.com/assets/70b9d3f9-cd33-40f8-805b-8596b02b8478/20260311%20NVIDIA%20and%20Nebius%20partner%20to%20scale%20full-stack%20AI%20cloud.pdf",
+          "path": "../../output/pdf/partners/NBIS_release.pdf#page=1",
+          "chunk_id": "b2cb4a77e137c3774d009a3dc2b7d91144cb5153d8fe98bedd7f5ce8756df020",
+          "score": 0.7521317601203918
+        },
+        {
+          "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+          "excerpt": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.",
+          "date": "2026-12-04",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "path": "../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3",
+          "chunk_id": "23d94aa2c382d2ebd48c21621fdf9c4f1d2954f3ebcec9e9fce514d4bd366a24",
+          "score": 0.6459999680519104
+        },
+        {
+          "label": "NVDA_FY2027_Q3_10Q.pdf p.42",
+          "excerpt": "We have identified material weaknesses in our internal control over financial reporting, and if we fail to remediate the material weaknesses or otherwise maintain proper and effective internal controls, our ability to accurately and timely report our financial results could be adversely affected.",
+          "date": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "path": "../../output/pdf/NVDA_FY2027_Q3_10Q.pdf#page=42",
+          "chunk_id": "437dad00c3c17596551aca0b675fb9c873ebf1c1d3a860c2d94b0398b89b3c01",
+          "score": 0.5620977878570557
+        }
+      ],
+      "source": "NBIS_release.pdf p.1",
+      "catalyst": "Higher customer usage could turn new computing capacity into recurring revenue.",
+      "risk": "Demand that lags expansion could leave operating costs rising faster than sales.",
+      "summary": "NVIDIA announced a $2 billion investment in Nebius. The announcement describes a planned cloud expansion. Higher customer usage could turn new computing capacity into recurring revenue. Demand that lags expansion could leave operating costs rising faster than sales."
+    },
+    {
+      "ticker": "APLD",
+      "company": "Applied Digital",
+      "quarter": "Q1",
+      "year": 2027,
+      "bear": -0.19140836590440544,
+      "base": 0.02055197430490567,
+      "bull": 0.18384208589607529,
+      "view": "Neutral",
+      "confidence": "Low",
+      "link": "Indirect",
+      "exposure": "Applied Digital reported 400 MW of contracted capacity with CoreWeave at Polaris Forge 1. The link to NVIDIA runs through CoreWeave's separate capacity agreement.",
+      "base_low": 0.020170911277952383,
+      "base_high": 0.025042119391736357,
+      "volatility": 1.0827392276760297,
+      "qqq_beta": 2.5596160977125777,
+      "nvda_beta": 0.25220933361100517,
+      "mae": 0.5102312147447762,
+      "flat": 0.45883115832734767,
+      "folds": 5,
+      "watchlist_source": "Authored",
+      "refs": [
+        {
+          "label": "APLD_10K.pdf p.6",
+          "excerpt": "On August 28, 2025, our subsidiary APLD ELN-02 C LLC entered into a third lease (the “Building 4 Lease”) with CoreWeave for an additional 150 MW, bringing the total contracted capacity at Polaris Forge 1 under our CoreWeave leases to 400 MW.",
+          "date": "2026-07-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+          "path": "../../output/pdf/partners/APLD_10K.pdf#page=6",
+          "chunk_id": "3e5a90d44d653ab2ecc4810a9b936166d9d89d826c95f4b96c5071c7721a7336",
+          "score": 0.6735618114471436
+        },
+        {
+          "label": "CRWV_8K.pdf p.3",
+          "excerpt": "Under the terms of agreement, in instances where the Company’s datacenter capacity is not fully utilized by its own customers, NVIDIA is obligated to purchase the residual unsold capacity through April 13, 2032, subject to any termination described below and satisfaction of delivery and availability of service requirements.",
+          "date": "2025-09-15",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm",
+          "path": "../../output/pdf/partners/CRWV_8K.pdf#page=3",
+          "chunk_id": "5f72ae929069a8b6a639a64800eb87d774e392f0a83f4597b58b5cf0e146880e",
+          "score": 0.3557854890823364
+        },
+        {
+          "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+          "excerpt": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.",
+          "date": "2026-12-04",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "path": "../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3",
+          "chunk_id": "23d94aa2c382d2ebd48c21621fdf9c4f1d2954f3ebcec9e9fce514d4bd366a24",
+          "score": 0.6459999680519104
+        },
+        {
+          "label": "NVDA_FY2027_Q3_10Q.pdf p.42",
+          "excerpt": "We have identified material weaknesses in our internal control over financial reporting, and if we fail to remediate the material weaknesses or otherwise maintain proper and effective internal controls, our ability to accurately and timely report our financial results could be adversely affected.",
+          "date": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "path": "../../output/pdf/NVDA_FY2027_Q3_10Q.pdf#page=42",
+          "chunk_id": "437dad00c3c17596551aca0b675fb9c873ebf1c1d3a860c2d94b0398b89b3c01",
+          "score": 0.5620977878570557
+        }
+      ],
+      "source": "APLD_10K.pdf p.6",
+      "catalyst": "Construction milestones could support timely occupancy.",
+      "risk": "Site delays could defer lease commencement.",
+      "summary": "Applied Digital reported 400 MW of contracted capacity with CoreWeave at Polaris Forge 1. The link to NVIDIA runs through CoreWeave's separate capacity agreement. Construction milestones could support timely occupancy. Site delays could defer lease commencement."
+    },
+    {
+      "ticker": "APLD",
+      "company": "Applied Digital",
+      "quarter": "Q2",
+      "year": 2027,
+      "bear": -0.1582459249189495,
+      "base": 0.05875860196258171,
+      "bull": 0.21700452688153124,
+      "view": "Bullish",
+      "confidence": "Low",
+      "link": "Indirect",
+      "exposure": "Applied Digital reported 400 MW of contracted capacity with CoreWeave at Polaris Forge 1. The link to NVIDIA runs through CoreWeave's separate capacity agreement.",
+      "base_low": 0.05466798819983002,
+      "base_high": 0.05875860196258171,
+      "volatility": 1.0827392276760297,
+      "qqq_beta": 2.5596160977125777,
+      "nvda_beta": 0.25220933361100517,
+      "mae": 0.5102312147447762,
+      "flat": 0.45883115832734767,
+      "folds": 5,
+      "watchlist_source": "Reviewed scenario",
+      "refs": [
+        {
+          "label": "APLD_10K.pdf p.6",
+          "excerpt": "On August 28, 2025, our subsidiary APLD ELN-02 C LLC entered into a third lease (the “Building 4 Lease”) with CoreWeave for an additional 150 MW, bringing the total contracted capacity at Polaris Forge 1 under our CoreWeave leases to 400 MW.",
+          "date": "2026-07-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+          "path": "../../output/pdf/partners/APLD_10K.pdf#page=6",
+          "chunk_id": "3e5a90d44d653ab2ecc4810a9b936166d9d89d826c95f4b96c5071c7721a7336",
+          "score": 0.6735618114471436
+        },
+        {
+          "label": "CRWV_8K.pdf p.3",
+          "excerpt": "Under the terms of agreement, in instances where the Company’s datacenter capacity is not fully utilized by its own customers, NVIDIA is obligated to purchase the residual unsold capacity through April 13, 2032, subject to any termination described below and satisfaction of delivery and availability of service requirements.",
+          "date": "2025-09-15",
+          "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm",
+          "path": "../../output/pdf/partners/CRWV_8K.pdf#page=3",
+          "chunk_id": "5f72ae929069a8b6a639a64800eb87d774e392f0a83f4597b58b5cf0e146880e",
+          "score": 0.3557854890823364
+        },
+        {
+          "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+          "excerpt": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.",
+          "date": "2026-12-04",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "path": "../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3",
+          "chunk_id": "23d94aa2c382d2ebd48c21621fdf9c4f1d2954f3ebcec9e9fce514d4bd366a24",
+          "score": 0.6459999680519104
+        },
+        {
+          "label": "NVDA_FY2027_Q3_10Q.pdf p.42",
+          "excerpt": "We have identified material weaknesses in our internal control over financial reporting, and if we fail to remediate the material weaknesses or otherwise maintain proper and effective internal controls, our ability to accurately and timely report our financial results could be adversely affected.",
+          "date": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "path": "../../output/pdf/NVDA_FY2027_Q3_10Q.pdf#page=42",
+          "chunk_id": "437dad00c3c17596551aca0b675fb9c873ebf1c1d3a860c2d94b0398b89b3c01",
+          "score": 0.5620977878570557
+        }
+      ],
+      "source": "APLD_10K.pdf p.6",
+      "catalyst": "Delivery of leased space at Polaris Forge could support the start of rent payments.",
+      "risk": "A tenant payment delay could weaken cash flow even after construction ends.",
+      "summary": "Applied Digital reported 400 MW of contracted capacity with CoreWeave at Polaris Forge 1. The link to NVIDIA runs through CoreWeave's separate capacity agreement. Delivery of leased space at Polaris Forge could support the start of rent payments. A tenant payment delay could weaken cash flow even after construction ends."
+    },
+    {
+      "ticker": "IREN",
+      "company": "IREN",
+      "quarter": "Q1",
+      "year": 2027,
+      "bear": -0.2049210600961796,
+      "base": 0.016014202238252624,
+      "bull": 0.19282818824432807,
+      "view": "Neutral",
+      "confidence": "Low",
+      "link": "Direct",
+      "exposure": "IREN reported a five-year, $3.4 billion AI cloud contract with NVIDIA for deployments at Childress.",
+      "base_low": 0.01043020079442542,
+      "base_high": 0.016014202238252624,
+      "volatility": 1.1278811769335684,
+      "qqq_beta": 2.407611680615365,
+      "nvda_beta": 0.40309572839505137,
+      "mae": 0.7411308080249974,
+      "flat": 0.6375484999892324,
+      "folds": 5,
+      "watchlist_source": "Reviewed scenario",
+      "refs": [
+        {
+          "label": "IREN_article.pdf p.4",
+          "excerpt": "We signed a five-year, $3.4 billion AI Cloud contract with NVIDIA, for Blackwell GPU deployments across 60MW of gross data center capacity at our Childress campus.",
+          "date": "2026-05-22",
+          "url": "https://iren.com/resources/blog/three-layers-one-compounding-advantage-the-iren-thesis",
+          "path": "../../output/pdf/partners/IREN_article.pdf#page=4",
+          "chunk_id": "1b33ce61b5f818bbc68a9bdc63a3884f0030f1d2956a8bddd93f89bac7f63d5f",
+          "score": 0.4854508638381958
+        },
+        {
+          "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+          "excerpt": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.",
+          "date": "2026-12-04",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "path": "../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3",
+          "chunk_id": "23d94aa2c382d2ebd48c21621fdf9c4f1d2954f3ebcec9e9fce514d4bd366a24",
+          "score": 0.6459999680519104
+        },
+        {
+          "label": "NVDA_FY2027_Q3_10Q.pdf p.42",
+          "excerpt": "We have identified material weaknesses in our internal control over financial reporting, and if we fail to remediate the material weaknesses or otherwise maintain proper and effective internal controls, our ability to accurately and timely report our financial results could be adversely affected.",
+          "date": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "path": "../../output/pdf/NVDA_FY2027_Q3_10Q.pdf#page=42",
+          "chunk_id": "437dad00c3c17596551aca0b675fb9c873ebf1c1d3a860c2d94b0398b89b3c01",
+          "score": 0.5620977878570557
+        }
+      ],
+      "source": "IREN_article.pdf p.4",
+      "catalyst": "Installing GPUs on schedule at Childress could bring contracted capacity into service sooner.",
+      "risk": "Delays in commissioning equipment could postpone service delivery.",
+      "summary": "IREN reported a five-year, $3.4 billion AI cloud contract with NVIDIA for deployments at Childress. Installing GPUs on schedule at Childress could bring contracted capacity into service sooner. Delays in commissioning equipment could postpone service delivery."
+    },
+    {
+      "ticker": "IREN",
+      "company": "IREN",
+      "quarter": "Q2",
+      "year": 2027,
+      "bear": -0.16875207143817442,
+      "base": 0.060245105464158843,
+      "bull": 0.22899717690233326,
+      "view": "Bullish",
+      "confidence": "Low",
+      "link": "Direct",
+      "exposure": "IREN reported a five-year, $3.4 billion AI cloud contract with NVIDIA for deployments at Childress.",
+      "base_low": 0.055931256437697655,
+      "base_high": 0.060245105464158843,
+      "volatility": 1.1278811769335684,
+      "qqq_beta": 2.407611680615365,
+      "nvda_beta": 0.40309572839505137,
+      "mae": 0.7411308080249974,
+      "flat": 0.6375484999892324,
+      "folds": 5,
+      "watchlist_source": "Reviewed scenario",
+      "refs": [
+        {
+          "label": "IREN_article.pdf p.4",
+          "excerpt": "We signed a five-year, $3.4 billion AI Cloud contract with NVIDIA, for Blackwell GPU deployments across 60MW of gross data center capacity at our Childress campus.",
+          "date": "2026-05-22",
+          "url": "https://iren.com/resources/blog/three-layers-one-compounding-advantage-the-iren-thesis",
+          "path": "../../output/pdf/partners/IREN_article.pdf#page=4",
+          "chunk_id": "1b33ce61b5f818bbc68a9bdc63a3884f0030f1d2956a8bddd93f89bac7f63d5f",
+          "score": 0.4854508638381958
+        },
+        {
+          "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+          "excerpt": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.",
+          "date": "2026-12-04",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "path": "../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3",
+          "chunk_id": "23d94aa2c382d2ebd48c21621fdf9c4f1d2954f3ebcec9e9fce514d4bd366a24",
+          "score": 0.6459999680519104
+        },
+        {
+          "label": "NVDA_FY2027_Q3_10Q.pdf p.42",
+          "excerpt": "We have identified material weaknesses in our internal control over financial reporting, and if we fail to remediate the material weaknesses or otherwise maintain proper and effective internal controls, our ability to accurately and timely report our financial results could be adversely affected.",
+          "date": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "path": "../../output/pdf/NVDA_FY2027_Q3_10Q.pdf#page=42",
+          "chunk_id": "437dad00c3c17596551aca0b675fb9c873ebf1c1d3a860c2d94b0398b89b3c01",
+          "score": 0.5620977878570557
+        }
+      ],
+      "source": "IREN_article.pdf p.4",
+      "catalyst": "Reliable operation could support steady billing under the cloud contract.",
+      "risk": "Outages could impair service performance and disrupt billing.",
+      "summary": "IREN reported a five-year, $3.4 billion AI cloud contract with NVIDIA for deployments at Childress. Reliable operation could support steady billing under the cloud contract. Outages could impair service performance and disrupt billing."
+    }
+  ]
+}

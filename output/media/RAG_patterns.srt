@@ -1,0 +1,67 @@
+1
+00:00:00,320 --> 00:00:04,946
+Can a research assistant find the right
+evidence in a financial filing? I
+
+2
+00:00:04,946 --> 00:00:06,370
+tested that with NVIDIA.
+
+3
+00:00:06,650 --> 00:00:12,050
+LangChain split six documents into 683
+passages. Each kept its page and
+
+4
+00:00:12,050 --> 00:00:15,650
+date. OpenAI embeddings made them
+searchable in Chroma.
+
+5
+00:00:15,930 --> 00:00:19,787
+On six rephrased questions, semantic
+search found the target twice.
+
+6
+00:00:19,787 --> 00:00:24,030
+Adding the correct company and document
+filters raised that to six.
+
+7
+00:00:24,330 --> 00:00:29,830
+A second search connected Applied
+Digital's leases to CoreWeave, then
+
+8
+00:00:29,830 --> 00:00:32,580
+CoreWeave's capacity agreement to NVIDIA.
+
+9
+00:00:32,860 --> 00:00:37,031
+Date filters excluded later filings. When
+asked how much of a stock
+
+10
+00:00:37,031 --> 00:00:40,160
+decline the delay caused, the assistant
+declined to guess.
+
+11
+00:00:40,440 --> 00:00:46,127
+All ten claims had traceable citations.
+Only five were fully supported by
+
+12
+00:00:46,127 --> 00:00:51,340
+the cited passage. Two needed more
+evidence, and three needed revision.
+
+13
+00:00:51,540 --> 00:00:56,429
+The dashboard pairs filing evidence with
+prices from SQLite to explore
+
+14
+00:00:56,429 --> 00:00:59,540
+two quarters of scenarios for four
+companies.

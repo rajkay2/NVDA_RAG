@@ -1,0 +1,15 @@
+{
+  "mode": "openai",
+  "context_errors": 0,
+  "generated_claims": 10,
+  "traceable": 10,
+  "supported_by_cited_chunk": 5,
+  "requires_additional_evidence": 2,
+  "needs_revision": 3,
+  "unreviewed": 0,
+  "topic_hits": 8,
+  "topics_scored": 8,
+  "abstentions_passed": 2,
+  "abstentions_scored": 2,
+  "answer_signature": "c8810549e1fdd5d5393e131a2452a3dfb790d80fb6a4ebd04fea8eefa692d9e6"
+}

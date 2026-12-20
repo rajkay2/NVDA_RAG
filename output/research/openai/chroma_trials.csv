@@ -1,0 +1,25 @@
+﻿ticker,kind,wording,query,scope,rank,exact_rank,hit,rr,top3_overlap,citations
+NVDA,NT 10-Q,original,Why was NVIDIA reviewing controlled product shipments?,all,1,1,1,1.0,1.0,NVDA_2026_12_04_NT10Q.pdf p.3 #1 | NVDA_2026_12_04_NT10Q.pdf p.2 #1 | NVDA_2026_12_04_NT10Q.pdf p.3 #0
+NVDA,NT 10-Q,original,Why was NVIDIA reviewing controlled product shipments?,ticker + kind,1,1,1,1.0,1.0,NVDA_2026_12_04_NT10Q.pdf p.3 #1 | NVDA_2026_12_04_NT10Q.pdf p.2 #1 | NVDA_2026_12_04_NT10Q.pdf p.3 #0
+NVDA,NT 10-Q,paraphrase,Where were the restricted goods being reassessed for compliance?,all,0,0,0,0.0,1.0,NVDA_FY2027_Q3_10Q.pdf p.53 #0 | NVDA_FY2027_Q3_10Q.pdf p.52 #3 | NVDA_FY2027_Q3_10Q.pdf p.31 #1
+NVDA,NT 10-Q,paraphrase,Where were the restricted goods being reassessed for compliance?,ticker + kind,1,1,1,1.0,1.0,NVDA_2026_12_04_NT10Q.pdf p.3 #0 | NVDA_2026_12_04_NT10Q.pdf p.3 #1 | NVDA_2026_12_04_NT10Q.pdf p.2 #0
+NVDA,10-Q,original,Which financial reporting weaknesses could escape timely detection?,all,2,2,1,0.5,1.0,APLD_10K.pdf p.130 #0 | NVDA_FY2027_Q3_10Q.pdf p.42 #2 | NVDA_FY2027_Q3_10Q.pdf p.43 #0
+NVDA,10-Q,original,Which financial reporting weaknesses could escape timely detection?,ticker + kind,1,1,1,1.0,1.0,NVDA_FY2027_Q3_10Q.pdf p.42 #2 | NVDA_FY2027_Q3_10Q.pdf p.43 #0 | NVDA_FY2027_Q3_10Q.pdf p.40 #1
+NVDA,10-Q,paraphrase,What kind of accounting error might the deficient controls fail to catch?,all,0,0,0,0.0,1.0,APLD_10K.pdf p.130 #0 | APLD_10K.pdf p.171 #1 | APLD_10K.pdf p.172 #1
+NVDA,10-Q,paraphrase,What kind of accounting error might the deficient controls fail to catch?,ticker + kind,1,1,1,1.0,1.0,NVDA_FY2027_Q3_10Q.pdf p.42 #2 | NVDA_FY2027_Q3_10Q.pdf p.43 #0 | NVDA_FY2027_Q3_10Q.pdf p.40 #1
+CRWV,8-K,original,When does the obligation to purchase residual unsold capacity end?,all,0,0,0,0.0,1.0,APLD_10K.pdf p.117 #3 | NVDA_FY2027_Q3_10Q.pdf p.35 #3 | APLD_10K.pdf p.98 #3
+CRWV,8-K,original,When does the obligation to purchase residual unsold capacity end?,ticker + kind,1,1,1,1.0,1.0,CRWV_8K.pdf p.3 #0 | CRWV_8K.pdf p.3 #1 | CRWV_8K.pdf p.1 #0
+CRWV,8-K,paraphrase,Until what date must the chipmaker buy spare computing resources?,all,0,0,0,0.0,1.0,NVDA_FY2027_Q3_10Q.pdf p.52 #1 | NVDA_FY2027_Q3_10Q.pdf p.19 #1 | APLD_10K.pdf p.9 #1
+CRWV,8-K,paraphrase,Until what date must the chipmaker buy spare computing resources?,ticker + kind,1,1,1,1.0,1.0,CRWV_8K.pdf p.3 #0 | CRWV_8K.pdf p.3 #1 | CRWV_8K.pdf p.1 #0
+NBIS,Joint announcement,original,How much will NVIDIA invest in Nebius?,all,1,1,1,1.0,1.0,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.2 #0 | NBIS_release.pdf p.3 #1
+NBIS,Joint announcement,original,How much will NVIDIA invest in Nebius?,ticker + kind,1,1,1,1.0,1.0,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.2 #0 | NBIS_release.pdf p.3 #1
+NBIS,Joint announcement,paraphrase,How much funding did the graphics processor maker pledge to Nebius?,all,1,1,1,1.0,1.0,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.3 #1 | NBIS_release.pdf p.2 #0
+NBIS,Joint announcement,paraphrase,How much funding did the graphics processor maker pledge to Nebius?,ticker + kind,1,1,1,1.0,1.0,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.3 #1 | NBIS_release.pdf p.2 #0
+APLD,10-K,original,What total capacity do the CoreWeave leases cover at Polaris Forge 1?,all,1,1,1,1.0,1.0,APLD_10K.pdf p.6 #0 | APLD_10K.pdf p.42 #2 | APLD_10K.pdf p.42 #1
+APLD,10-K,original,What total capacity do the CoreWeave leases cover at Polaris Forge 1?,ticker + kind,1,1,1,1.0,1.0,APLD_10K.pdf p.6 #0 | APLD_10K.pdf p.42 #2 | APLD_10K.pdf p.42 #1
+APLD,10-K,paraphrase,How many megawatts did the tenant reserve across the Polaris Forge agreements?,all,2,2,1,0.5,1.0,APLD_10K.pdf p.7 #0 | APLD_10K.pdf p.6 #0 | APLD_10K.pdf p.6 #1
+APLD,10-K,paraphrase,How many megawatts did the tenant reserve across the Polaris Forge agreements?,ticker + kind,2,2,1,0.5,1.0,APLD_10K.pdf p.7 #0 | APLD_10K.pdf p.6 #0 | APLD_10K.pdf p.6 #1
+IREN,Company article (text edition),original,What is the value of the NVIDIA Blackwell cloud contract?,all,1,1,1,1.0,1.0,IREN_article.pdf p.4 #1 | NVDA_FY2027_Q3_10Q.pdf p.30 #3 | NVDA_FY2027_Q3_10Q.pdf p.20 #0
+IREN,Company article (text edition),original,What is the value of the NVIDIA Blackwell cloud contract?,ticker + kind,1,1,1,1.0,1.0,IREN_article.pdf p.4 #1 | IREN_article.pdf p.4 #0 | IREN_article.pdf p.5 #0
+IREN,Company article (text edition),paraphrase,How much is the five-year deal for GPU deployments worth?,all,0,0,0,0.0,1.0,APLD_10K.pdf p.6 #2 | NVDA_FY2027_Q3_10Q.pdf p.19 #1 | NVDA_FY2027_Q3_10Q.pdf p.30 #1
+IREN,Company article (text edition),paraphrase,How much is the five-year deal for GPU deployments worth?,ticker + kind,1,1,1,1.0,1.0,IREN_article.pdf p.4 #1 | IREN_article.pdf p.4 #0 | IREN_article.pdf p.5 #1

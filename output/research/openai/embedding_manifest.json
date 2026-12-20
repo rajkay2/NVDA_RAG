@@ -1,0 +1,10 @@
+{
+  "mode": "openai",
+  "encoder": "text-embedding-3-small",
+  "chunks": 683,
+  "dimensions": 1536,
+  "dtype": "float32",
+  "matrix_sha256": "db7ef06779eee3805ffd6632f8747c11e473407a6748d54470c0b37bf807c9e2",
+  "ids_sha256": "93648b4134ab93b81bb23b497d367db8b84a8bcd24f5539cc0f8544299bbd2ed",
+  "zero_vectors": 0
+}

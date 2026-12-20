@@ -1,0 +1,52 @@
+{
+  "delay-1": {
+    "support": "passage",
+    "note": "The Taiwan shipment review and its accounting implications are explicit. The next lines supply the reporting period and the reason for requesting time.",
+    "signature": "f27d15d38f471863275db49b95305b4186e054069dd57cb5f25fb9da5f4a31e6"
+  },
+  "delay-2": {
+    "support": "passage",
+    "note": "The disclosure review follows congressional hearings. The next sentence links these reviews to the request for more time.",
+    "signature": "f7697c8d7fc99ee1817cf1b4018a7cc9c600bc245782f8723f31339628a554f3"
+  },
+  "delay-3": {
+    "support": "additional evidence",
+    "note": "The cited chunk ends during the investigation description. Also cite the continuation on page 2 for independent oversight and policy questions.",
+    "signature": "34ad4d142df3bd062382d7a008c20557482c53bcec49e000feb9dfbb64789b69"
+  },
+  "delay-4": {
+    "support": "revise",
+    "note": "The control weaknesses and reporting failures are documented. The notice does not establish that remediation had to finish before filing. Remove that implication.",
+    "signature": "8f160303b57952d57b3ec08466b4cad74154af47a9f0dd20e290132789e30461"
+  },
+  "delay-5": {
+    "support": "additional evidence",
+    "note": "The quoted sentence states the need for time and the intention to file during the extension. Cite page 2 as well for the investigation and control weaknesses.",
+    "signature": "c125cd1c34b0fe18045b47bea164a603f6d07fd8583983c456f4015410eb80e2"
+  },
+  "partners-1": {
+    "support": "revise",
+    "note": "The amount appears in the discussion of an order under the master agreement. Avoid attributing it to the entire master agreement. Keep the April 2032 date and conditions from the following sentence.",
+    "signature": "65a71a3a36eeb93eb7d7f3d39ebbb5f61090579681342059daa33f64f2b873a0"
+  },
+  "partners-2": {
+    "support": "revise",
+    "note": "The $2 billion announcement is explicit. More than 5 GW by the end of 2030 is a deployment objective, not a guarantee. Preserve that qualification.",
+    "signature": "f3f846ce27ac163291cc418669f1353909e55e195a38fd963f2e2461ec24c574"
+  },
+  "partners-3": {
+    "support": "excerpt",
+    "note": "The quoted sentence covers the contract amount, five-year term, capacity and Childress location.",
+    "signature": "276bbc0c42c681089dd1f2b35e76881a515bcb16b30beb5ff4b4a3a9fac422e7"
+  },
+  "partners-4": {
+    "support": "passage",
+    "note": "The excerpt describes the initial 250 MW. The next lease adds 150 MW to reach 400 MW. Earlier lines give the operating status and timing.",
+    "signature": "3553d75e0dd2ed033da42cac3a591906766fffe2b9a9e2b2293af2a076555c73"
+  },
+  "partners-5": {
+    "support": "passage",
+    "note": "The excerpt supports the additional 150 MW and total 400 MW. The surrounding passage covers the assignment and guaranty. Combine with the previous APLD claim to avoid duplication.",
+    "signature": "b76ca9d1c3a0e2d812657e36ecca4ad246e4a11bc29bfa9a851fc9a4134826e9"
+  }
+}

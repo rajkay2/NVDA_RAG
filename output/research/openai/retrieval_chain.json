@@ -1,0 +1,29 @@
+{
+  "as_of": "2026-12-03",
+  "links": [
+    {
+      "ticker": "APLD",
+      "question": "What total capacity do the CoreWeave leases cover at Polaris Forge 1?",
+      "citation": "APLD_10K.pdf p.6",
+      "chunk": 0,
+      "published": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+      "source": "output/pdf/partners/APLD_10K.pdf",
+      "page": 6,
+      "similarity": 0.6735618114471436,
+      "text": "Polaris Forge 1\nOur flagship HPC campus, located in Ellendale, North Dakota, is being developed in phases. Our first HPC data center at the campus, with approximately 100 MW of critical\nIT load, became operational in October 2025. A second data center, expected to provide an additional 150 MW, is partially operational, and a third data center, also expected to\nprovide approximately 150 MW, is under construction with an anticipated ready-for-service date in calendar year 2027.\nOn May 28, 2025, our subsidiaries APLD ELN-02 LLC and APLD ELN-03 LLC each entered into a data center lease (the \"ELN-02 Lease\" and the \"ELN-03 Lease”) with\nCoreWeave, Inc. (“CoreWeave”) to deliver an aggregate of 250 MW of capacity to host CoreWeave’s HPC operations at Polaris Forge 1. On August 28, 2025, our subsidiary\nAPLD ELN-02 C LLC entered into a third lease (the “Building 4 Lease”) with CoreWeave for an additional 150 MW, bringing the total contracted capacity at Polaris Forge 1\nunder our CoreWeave leases to 400 MW. We have guaranteed the obligations of the applicable subsidiaries under each of these leases. On March 30, 2026, as a result of an\ninternal restructuring at CoreWeave, the ELN-02 Lease was amended and the ELN-03 Lease was assigned, in each case, to a wholly owned subsidiary of CoreWeave,\nCoreWeave Compute Acquisition Co. VIII, LLC, as further described in \"Item 7. Management's Discussion and Analysis of Financial Condition and Results of Operations –\nBusiness Overview.\"\nPolaris Forge 2\nOn August 18, 2025, we broke ground on our Polaris Forge 2 data center campus near Harwood, North Dakota, with an initial 200 MW data center. We currently anticipate"
+    },
+    {
+      "ticker": "CRWV",
+      "question": "When does the obligation to purchase residual unsold capacity end?",
+      "citation": "CRWV_8K.pdf p.3",
+      "chunk": 0,
+      "published": "2025-09-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm",
+      "source": "output/pdf/partners/CRWV_8K.pdf",
+      "page": 3,
+      "similarity": 0.3557854890823364,
+      "text": "Item 1.01 Entry into a Material Definitive Agreement.\nOn September 9, 2025, CoreWeave, Inc. (the “Company”) and NVIDIA Corporation (“NVIDIA”) entered into a new order form (the “Order Form”) under the\nexisting Master Services Agreement (“MSA”) dated as of April 10, 2023, which has an initial value of $6.3 billion, that establishes an arrangement with respect\nto the sale by the Company of reserved cloud computing capacity to its customers and provides NVIDIA access to any residual unsold cloud computing\ncapacity. Under the terms of agreement, in instances where the Company’s datacenter capacity is not fully utilized by its own customers, NVIDIA is obligated\nto purchase the residual unsold capacity through April 13, 2032, subject to any termination described below and satisfaction of delivery and availability of\nservice requirements. The Company has determined that the MSA is a material agreement within the meaning of Item 1.01 of Form 8-K because the MSA is no\nlonger immaterial in amount or significance. The MSA will remain in place until either all outstanding orders under the MSA are expired or terminated, or the\nMSA is otherwise terminated in accordance with its terms. Either party may terminate the MSA (and any order thereunder) (i) upon 30 days’ written notice to\nthe other party of a breach or (ii) if the other party becomes subject to a bankruptcy petition or other insolvency proceeding, receivership, liquidation or\nassignment for the benefit of creditors and such proceedings are not dismissed within 90 days. The MSA contains customary provisions regarding\nrepresentations and warranties, indemnification, and limitations on liabilities. In addition to the MSA, NVIDIA supplies the Company with NVIDIA GPUs and\nis a stockholder of the Company."
+    }
+  ]
+}

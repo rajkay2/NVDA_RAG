@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>NVIDIA partner outlook · H1 2027</title>
+<style>{{STYLE}}</style></head>
+<body><header><div class="wrap">
+<div class="top"><span class="tag">Equity research &nbsp; / &nbsp; AI infrastructure</span><span>20 Dec 2026</span></div>
+<h1>NVIDIA partner outlook</h1>
+<p>First half of 2027 &nbsp; · &nbsp; Four companies &nbsp; · &nbsp; Prices through Dec 18</p>
+<nav><a href="#scenario">Scenarios</a><a href="#history">Price history</a><a href="#risk">Risk</a><a href="#research">Ask the filings</a></nav>
+</div></header>
+<main class="wrap">
+<div class="warning"><b>Low confidence.</b> A flat forecast had lower mean absolute error for all four stocks in historical tests. Use these scenarios to explore sensitivity.</div>
+<div class="row" id="scenario"><h2>Quarterly scenarios</h2><div class="buttons"><button aria-pressed="true" data-q="Q1">Q1</button><button aria-pressed="false" data-q="Q2">Q2</button></div></div>
+<div class="panel">
+<div class="grid">
+<div class="controls">
+<div class="row"><b id="period">Jan – Mar 2027</b><button id="reset">Reset</button></div>
+<div class="presets buttons"><button data-preset="bear">Bear</button><button data-preset="base">Base</button><button data-preset="bull">Bull</button></div>
+<label for="qqq">QQQ return <output id="qqqOut" for="qqq"></output></label>
+<input type="range" min="-20" max="20" step="0.5" id="qqq">
+<label for="nvda">NVDA return <output id="nvdaOut" for="nvda"></output></label>
+<input type="range" min="-35" max="35" step="0.5" id="nvda">
+<label for="length">Training window</label><select id="length"><option value="252">252 sessions</option><option value="126">126 sessions</option><option value="63">63 sessions</option></select>
+</div>
+<div class="plot"><div class="row"><b>Modeled returns</b><span id="case" class="pill"></span></div>
+<div id="response" aria-live="polite"></div><small>Bars share a scale centered on zero. Select a preset or move either slider.</small></div>
+</div></div>
+<div class="row"><h3 id="saved">Saved scenarios</h3><span class="muted">252 sessions</span></div>
+<p class="muted" id="assumed"></p>
+{{SECTIONS}}
+<p class="muted">Expand a company for its watchlist and evidence. The sliders leave these saved estimates unchanged.</p>
+<div class="row" id="history"><h2>Price history</h2><select id="range" aria-label="Price history period"><option value="2026-12-04">Since Dec 4</option><option value="2026-11-02">Since Nov 2</option><option value="2026-09-01">Since Sep 1</option></select></div>
+<div class="panel"><div class="row"><b>Adjusted closes · indexed to 100</b><select id="ticker" aria-label="Partner stock"></select></div>
+<div id="legend"></div><svg id="chart" role="img" aria-label="Indexed partner, NVIDIA and QQQ prices"></svg>
+<div class="row"><label for="cursor">Inspect session</label><b id="day"></b></div><input id="cursor" type="range" min="0" step="1">
+<small>Filing markers show the close before each after-hours submission. The next sessions were Dec 7 and Dec 10. Returns include other news.</small></div>
+<h2 id="risk">Historical risk</h2><div class="panel riskgrid">
+<div><b>Annualized volatility</b><p class="muted">252 sessions through Dec 4</p><div id="vol"></div></div>
+<div><b>Forecast error</b><p class="muted">Mean absolute error in percentage points</p><div id="errors"></div><small><i class="swatch"></i> Model &nbsp; <i class="swatch flat"></i> Flat return</small></div></div>
+<h2 id="research">Ask the filings</h2>
+<div class="panel">
+<p id="how"></p>
+<form id="ask"><div class="row"><label for="question">Research question</label><select id="issuer" aria-label="Source company"><option value="">All sources</option><option>NVDA</option><option>CRWV</option><option>NBIS</option><option>APLD</option><option>IREN</option></select></div>
+<textarea id="question" required maxlength="500" rows="2">What capacity did Applied Digital lease to CoreWeave?</textarea>
+<div class="row"><label for="asof">As of <input id="asof" type="date" required value="2026-12-20" max="2026-12-20"></label><button class="primary" id="submit">Find evidence</button></div></form>
+<div id="answers" aria-live="polite"></div>
+<small>Verify each claim against the linked document. The filings alone cannot establish a causal share-price effect.</small></div>
+<footer><h3>Method and limitations</h3>
+<p>Each scenario multiplies the assumed quarterly changes in QQQ and NVIDIA by daily regression slopes estimated through Dec 4, then adds the two components. The slopes can change. Each quarter stands alone. The saved base view is neutral within ±3%. No probabilities are assigned.</p>
+<p>The backtest used trailing means and four or five 63-session holdouts per stock. It cannot validate these hypothetical inputs. The error comparison uses the same periods for both methods.</p>
+<p>Yahoo Finance via yfinance · {{MODE}} research snapshot · Six public documents</p></footer></main>
+<script type="application/json" id="snapshot">{{DATA}}</script>
+<script>{{SCRIPT}}</script></body></html>

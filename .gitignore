@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+tmp/
+models/
+output/research/*/chroma/
+output/research/*/vectors.npy
+output/research/*/rag_cache/
+output/research/*/queries_*.npy
+output/research/*/watchlist_*.json
+*.sqlite-wal
+*.sqlite-shm
+~$*

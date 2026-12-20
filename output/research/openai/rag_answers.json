@@ -1,0 +1,324 @@
+{
+  "delay": {
+    "question": "Why did NVIDIA need more time for its October 2026 quarterly filing? Cover the investigation, controls and additional reviews.",
+    "as_of": "2026-12-04",
+    "claims": [
+      {
+        "statement": "NVIDIA needed more time for its October 2026 quarterly filing because it is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations along with any associated accounting, financial reporting, and control implications.",
+        "quote": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.",
+        "source": 1,
+        "citation": "NVDA_2026_12_04_NT10Q.pdf p.3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "chunk_id": "23d94aa2c382d2ebd48c21621fdf9c4f1d2954f3ebcec9e9fce514d4bd366a24"
+      },
+      {
+        "statement": "The company is also conducting re-evaluations and reviews of its disclosures following recent hearings before U.S. Congressional committees, contributing to the need for additional time.",
+        "quote": "NVIDIA is also re-evaluating and reviewing its disclosures following recent hearings before U.S. Congressional committees.",
+        "source": 1,
+        "citation": "NVDA_2026_12_04_NT10Q.pdf p.3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "chunk_id": "23d94aa2c382d2ebd48c21621fdf9c4f1d2954f3ebcec9e9fce514d4bd366a24"
+      },
+      {
+        "statement": "An independent investigation overseen by the Board's independent members commenced on November 8, 2026, focusing on the CEO's relationships and potential policy violations, which is a factor affecting timely filing.",
+        "quote": "On November 8, 2026, following media reports, the Board of Directors of NVIDIA, or the Board, commenced an independent investigation of Jen- Hsun Huang, its President and Chief Executive Officer’s relationship with a former executive of Megaspeed International Pte.",
+        "source": 2,
+        "citation": "NVDA_2026_12_04_NT10Q.pdf p.2",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "chunk_id": "4cf28e6c7482c2ac6143aa41e7314c0f6ff0500245604d8d469d8333b0ecf727"
+      },
+      {
+        "statement": "NVIDIA identified material weaknesses in its internal control over financial reporting (ICFR) related to ineffective control environment and failure to report required relationships, necessitating further remedial actions and reviews before filing.",
+        "quote": "In connection with the above matters, NVIDIA identified material weaknesses in its internal control over financial reporting, or ICFR, relating to the following: • NVIDIA did not design and maintain an effective control environment as senior management failed to set an appropriate tone at the top.",
+        "source": 6,
+        "citation": "NVDA_2026_12_04_NT10Q.pdf p.2",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "chunk_id": "ec6f295520bc7173ae2df2e311fddad354fed84fd6939092186427ba82c81f95"
+      },
+      {
+        "statement": "Because of these factors—including the ongoing independent investigation, the identified material weaknesses in controls, and the re-evaluation of shipments and disclosures—NVIDIA requires additional time and intends to file the Form 10-Q within the extension period.",
+        "quote": "As a result of the above, NVIDIA will need additional time to complete the preparation of its Form 10-Q for the fiscal quarter ended October 25, 2026 and intends to file its Form 10-Q within the extension period.",
+        "source": 1,
+        "citation": "NVDA_2026_12_04_NT10Q.pdf p.3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "chunk_id": "23d94aa2c382d2ebd48c21621fdf9c4f1d2954f3ebcec9e9fce514d4bd366a24"
+      }
+    ],
+    "sources": [
+      {
+        "id": "23d94aa2c382d2ebd48c21621fdf9c4f1d2954f3ebcec9e9fce514d4bd366a24",
+        "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "published": "2026-12-04",
+        "ticker": "NVDA",
+        "kind": "NT 10-Q",
+        "chunk": 1,
+        "score": 0.7658194303512573,
+        "text": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications. NVIDIA is also re-evaluating and reviewing its disclosures following recent hearings before U.S. Congressional committees. As a result of the above, NVIDIA will need additional time to complete the preparation of its Form 10-Q for the fiscal quarter ended October 25, 2026 and intends to file its Form 10-Q within the extension period. Cautionary Notice Regarding Forward-Looking Statements Certain statements in this Form 12b-25, including, but not limited to, statements as to: the timing and outcome of the re-evaluation of certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations; expectations with respect to the ongoing investigation overseen by the independent members of the Board and related matters; expectations regarding NVIDIA’s financial results for the fiscal quarter ended October 25, 2026; NVIDIA’s ability to file the Form 10-Q for the fiscal quarter ended October 25, 2026 within the time period prescribed by Rule 12b-25; and other statements that are not historical facts are forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, which are subject to the “safe harbor” created by those sections based on management’s beliefs and assumptions and on information currently available to management and are subject to risks and uncertainties that could cause results to be materially different than expectations. Important factors that could cause actual results to differ materially"
+      },
+      {
+        "id": "4cf28e6c7482c2ac6143aa41e7314c0f6ff0500245604d8d469d8333b0ecf727",
+        "label": "NVDA_2026_12_04_NT10Q.pdf p.2",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "published": "2026-12-04",
+        "ticker": "NVDA",
+        "kind": "NT 10-Q",
+        "chunk": 0,
+        "score": 0.6944054365158081,
+        "text": "PART II - RULES 12b-25(b) AND (c) If the subject report could not be filed without unreasonable effort or expense and the registrant seeks relief pursuant to Rule 12b-25(b), the following should be completed. (Check box if appropriate.) (a) The reasons described in reasonable detail in Part III of this form could not be eliminated without unreasonable effort or expense; ☒ (b) The subject annual report, semi-annual report, transition report on Form 10-K, Form 20-F, Form 11-K, Form N-CEN or Form N- CSR, or portion thereof, will be filed on or before the fifteenth calendar day following the prescribed due date; or the subject quarterly report or transition report on Form 10-Q, or subject distribution report on Form 10-D, or portion thereof, will be filed on or before the fifth calendar day following the prescribed due date; and (c) The accountant’s statement or other exhibit required by Rule 12b-25(c) has been attached if applicable. PART III - NARRATIVE State below in reasonable detail why Forms 10-K, 20-F, 11-K, 10-Q, 10-D, N-CEN, N-CSR, or the transition report or portion thereof, could not be filed within the prescribed time period. NVIDIA Corporation, or NVIDIA, is unable to file its Quarterly Report on Form 10-Q for the quarterly period ended October 25, 2026, by the prescribed due date without unreasonable effort or expense because of the circumstances described below. On November 8, 2026, following media reports, the Board of Directors of NVIDIA, or the Board, commenced an independent investigation of Jen- Hsun Huang, its President and Chief Executive Officer’s relationship with a former executive of Megaspeed International Pte. Ltd. and whether such"
+      },
+      {
+        "id": "9dc3bb38df49686b3e576f50fcbbd6283a2408d6a158e131519368d0070e55da",
+        "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "published": "2026-12-04",
+        "ticker": "NVDA",
+        "kind": "NT 10-Q",
+        "chunk": 2,
+        "score": 0.6533287763595581,
+        "text": "uncertainties that could cause results to be materially different than expectations. Important factors that could cause actual results to differ materially include: the potential identification of additional control deficiencies or material weaknesses in the future; the risk that additional matters may come to light in the ongoing investigation overseen by the independent members of the Board or the continuing evaluation of its ICFR; potential fines or penalties with respect to any noncompliance with U.S. export rules and regulations; NVIDIA’s ability to remediate the identified material weaknesses or any potential additional control deficiencies or material weaknesses and the timing thereof; and the completion of the preparation of NVIDIA’s Form 10-Q for the fiscal quarter ended October 25, 2026 and procedures related to its ICFR, as well as other factors detailed from time to time in the most recent reports NVIDIA files with the Securities and Exchange Commission, or SEC, including, but not limited to, its Annual Report on Form 10- K and Quarterly Reports on Form 10-Q. Copies of reports filed with the SEC are posted on the company’s website and are available from NVIDIA without charge. These forward-looking statements are not guarantees of future performance and speak only as of the date hereof, and, except as required by law, NVIDIA disclaims any obligation to update these forward-looking statements to reflect future events or circumstances."
+      },
+      {
+        "id": "e53e733ada8329c3cc372ff14019cc3cb5e07b52a5a0a9307ea1f8405f80e6a8",
+        "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "published": "2026-12-04",
+        "ticker": "NVDA",
+        "kind": "NT 10-Q",
+        "chunk": 0,
+        "score": 0.651325523853302,
+        "text": "A material weakness is a deficiency, or a combination of deficiencies, in ICFR such that there is a reasonable possibility that a material misstatement of a company’s annual or interim financial statements will not be prevented or detected on a timely basis. These material weaknesses did not result in a misstatement of NVIDIA’s previously issued historical consolidated financial statements. However, these material weaknesses could result in a material misstatement to NVIDIA’s annual or interim consolidated financial statements that would not be prevented or detected on a timely basis. As a result of the above material weaknesses, following discussions with the Audit Committee of the Board, NVIDIA determined on December 3, 2026, that: • Management’s conclusion with respect to the effectiveness of ICFR as of January 25, 2026, included in Item 9A of NVIDIA’s Annual Report on Form 10-K for the fiscal year ended January 25, 2026, or the 2026 10-K, should no longer be relied upon. • PricewaterhouseCoopers LLP’s report included in the 2026 10-K (insofar as it relates to the effectiveness of NVIDIA’s ICFR as of January 25, 2026) should no longer be relied upon. • Management’s conclusions related to the effectiveness of NVIDIA’s disclosure controls and procedures included in Item 9A of the 2026 10-K and Item 4 of its Quarterly Reports on Form 10-Q for the quarterly periods ended April 26, 2026 and July 26, 2026, should no longer be relied upon. NVIDIA has discussed the above matters with PricewaterhouseCoopers LLP, its independent registered public accounting firm. Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated"
+      },
+      {
+        "id": "2d35c0422801bde095be8a8337d62d7ffec11c3db8227b61c5bf5c64e14c6f01",
+        "label": "NVDA_2026_12_04_NT10Q.pdf p.4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "published": "2026-12-04",
+        "ticker": "NVDA",
+        "kind": "NT 10-Q",
+        "chunk": 0,
+        "score": 0.6393724083900452,
+        "text": "PART IV - OTHER INFORMATION (1) Name and telephone number of person to contact in regard to this notification Colette M. Kress 408 486-2000 (Name) (Area Code) (Telephone Number) (2) Have all other periodic reports required under Section 13 or 15(d) of the Securities Exchange Act of 1934 or Section 30 of the Investment Company Act of 1940 during the preceding 12 months or for such shorter period that the registrant was required to file such report(s) been filed? If answer is no, identify report(s). Yes ☒ No ☐ (3) Is it anticipated that any significant change in results of operations from the corresponding period for the last fiscal year will be reflected by the earnings statements to be included in the subject report or portion thereof? Yes ☒ No ☐ If so, attach an explanation of the anticipated change, both narratively and quantitatively, and, if appropriate, state the reasons why a reasonable estimate of the results cannot be made. Please see Exhibits 99.1, 99.2 and 99.3 to NVIDIA’s Current Report on Form 8-K, furnished to the SEC on November 17, 2026, for a comparison of the results of operations for the fiscal quarter ended October 25, 2026 to the fiscal quarter ended October 26, 2025."
+      },
+      {
+        "id": "ec6f295520bc7173ae2df2e311fddad354fed84fd6939092186427ba82c81f95",
+        "label": "NVDA_2026_12_04_NT10Q.pdf p.2",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "published": "2026-12-04",
+        "ticker": "NVDA",
+        "kind": "NT 10-Q",
+        "chunk": 1,
+        "score": 0.6193640232086182,
+        "text": "Hsun Huang, its President and Chief Executive Officer’s relationship with a former executive of Megaspeed International Pte. Ltd. and whether such relationship resulted in any violation of U.S. law or its policies, including its Code of Conduct and Conflict of Interest Policy. The independent members of the Board have retained outside counsel to conduct the investigation under their oversight. This investigation, which is ongoing, also includes matters related to violations of NVIDIA’s policies by Mr. Huang related to relationships with NVIDIA employees, and by Ajay K. Puri, NVIDIA’s former Executive Vice President, Worldwide Field Operations, related to a relationship with a former sales leader at Super Micro Computer, Inc. In addition, the investigation is reviewing whether there have been violations of export control rules. In connection with the above matters, NVIDIA identified material weaknesses in its internal control over financial reporting, or ICFR, relating to the following: • NVIDIA did not design and maintain an effective control environment as senior management failed to set an appropriate tone at the top. • Senior management failed to report their relationships as required by NVIDIA’s Code of Conduct and Conflict of Interest Policy. These policies require individuals to self-report and disclose relationships that could give rise to the appearance of, or an actual, conflict of interest. As a result, NVIDIA did not design and maintain effective controls to ensure appropriate communication of information within the company, including the following: • Controls to ensure information about certain relationships are communicated to the personnel responsible for financial reporting, including"
+      }
+    ],
+    "gap": "",
+    "model": "gpt-4.1-mini",
+    "status": "answered",
+    "rejected": 0
+  },
+  "partners": {
+    "question": "Using one concise statement per company, describe NVIDIA's residual capacity agreement with CoreWeave, the Nebius investment, IREN's AI cloud contract, and Applied Digital's Polaris Forge leases with CoreWeave. Keep the four links separate and include the announced amount for Nebius and IREN, the leased MW for Applied Digital, and the conditions for CoreWeave.",
+    "as_of": "2026-12-03",
+    "claims": [
+      {
+        "statement": "NVIDIA and CoreWeave have a Master Services Agreement with an initial value of $6.3 billion under which NVIDIA is obligated to purchase CoreWeave's residual unsold cloud computing capacity through April 13, 2032, subject to termination conditions and delivery and availability requirements.",
+        "quote": "On September 9, 2025, CoreWeave, Inc. (the “Company”) and NVIDIA Corporation (“NVIDIA”) entered into a new order form (the “Order Form”) under the existing Master Services Agreement (“MSA”) dated as of April 10, 2023, which has an initial value of $6.3 billion, that establishes an arrangement with respect to the sale by the Company of reserved cloud computing capacity to its customers and provides NVIDIA access to any residual unsold cloud computing capacity.",
+        "source": 1,
+        "citation": "CRWV_8K.pdf p.3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm",
+        "chunk_id": "5f72ae929069a8b6a639a64800eb87d774e392f0a83f4597b58b5cf0e146880e"
+      },
+      {
+        "statement": "NVIDIA will invest $2 billion in Nebius to deepen their partnership for scaling Nebius's AI cloud platform with over 5 gigawatts of NVIDIA systems deployed by 2030.",
+        "quote": "NVIDIA will invest $2 billion in Nebius, reflecting NVIDIA’s confidence in Nebius’s business and unique depth of engineering expertise across the full AI technology stack.",
+        "source": 5,
+        "citation": "NBIS_release.pdf p.1",
+        "url": "https://assets.nebius.com/assets/70b9d3f9-cd33-40f8-805b-8596b02b8478/20260311%20NVIDIA%20and%20Nebius%20partner%20to%20scale%20full-stack%20AI%20cloud.pdf",
+        "chunk_id": "b2cb4a77e137c3774d009a3dc2b7d91144cb5153d8fe98bedd7f5ce8756df020"
+      },
+      {
+        "statement": "IREN signed a five-year, $3.4 billion AI cloud contract with NVIDIA covering 60 MW of data center capacity deployment at IREN's Childress campus.",
+        "quote": "We signed a five-year, $3.4 billion AI Cloud contract with NVIDIA, for Blackwell GPU deployments across 60MW of gross data center capacity at our Childress campus.",
+        "source": 8,
+        "citation": "IREN_article.pdf p.4",
+        "url": "https://iren.com/resources/blog/three-layers-one-compounding-advantage-the-iren-thesis",
+        "chunk_id": "1b33ce61b5f818bbc68a9bdc63a3884f0030f1d2956a8bddd93f89bac7f63d5f"
+      },
+      {
+        "statement": "Applied Digital's subsidiaries entered into leases with CoreWeave to deliver a total of 400 MW of data center capacity at Polaris Forge 1, with a first 100 MW operational in October 2025 and additional 150 MW data centers under construction and partial operation.",
+        "quote": "On May 28, 2025, our subsidiaries APLD ELN-02 LLC and APLD ELN-03 LLC each entered into a data center lease (the \"ELN-02 Lease\" and the \"ELN-03 Lease”) with CoreWeave, Inc. (“CoreWeave”) to deliver an aggregate of 250 MW of capacity to host CoreWeave’s HPC operations at Polaris Forge 1.",
+        "source": 3,
+        "citation": "APLD_10K.pdf p.6",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+        "chunk_id": "3e5a90d44d653ab2ecc4810a9b936166d9d89d826c95f4b96c5071c7721a7336"
+      },
+      {
+        "statement": "CoreWeave's leases with Applied Digital include assignments and guaranties involving subsidiaries and a lease for an additional 150 MW bringing the total capacity under contract at Polaris Forge 1 to 400 MW.",
+        "quote": "On August 28, 2025, APLD ELN-02 C LLC, our subsidiary, entered into a third data center lease, the (“Building 4 Lease”) with CoreWeave to deliver an additional 150 MW at Polaris Forge 1, bringing the total capacity under contract at Polaris Forge 1 to 400 MW.",
+        "source": 4,
+        "citation": "APLD_10K.pdf p.42",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+        "chunk_id": "f1897842c4ccb2fb6058cacb50e2ef8e701c2456a47edf4467f6d9403d954869"
+      }
+    ],
+    "sources": [
+      {
+        "id": "5f72ae929069a8b6a639a64800eb87d774e392f0a83f4597b58b5cf0e146880e",
+        "label": "CRWV_8K.pdf p.3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm",
+        "published": "2025-09-15",
+        "ticker": "CRWV",
+        "kind": "8-K",
+        "chunk": 0,
+        "score": 0.5933074951171875,
+        "text": "Item 1.01 Entry into a Material Definitive Agreement. On September 9, 2025, CoreWeave, Inc. (the “Company”) and NVIDIA Corporation (“NVIDIA”) entered into a new order form (the “Order Form”) under the existing Master Services Agreement (“MSA”) dated as of April 10, 2023, which has an initial value of $6.3 billion, that establishes an arrangement with respect to the sale by the Company of reserved cloud computing capacity to its customers and provides NVIDIA access to any residual unsold cloud computing capacity. Under the terms of agreement, in instances where the Company’s datacenter capacity is not fully utilized by its own customers, NVIDIA is obligated to purchase the residual unsold capacity through April 13, 2032, subject to any termination described below and satisfaction of delivery and availability of service requirements. The Company has determined that the MSA is a material agreement within the meaning of Item 1.01 of Form 8-K because the MSA is no longer immaterial in amount or significance. The MSA will remain in place until either all outstanding orders under the MSA are expired or terminated, or the MSA is otherwise terminated in accordance with its terms. Either party may terminate the MSA (and any order thereunder) (i) upon 30 days’ written notice to the other party of a breach or (ii) if the other party becomes subject to a bankruptcy petition or other insolvency proceeding, receivership, liquidation or assignment for the benefit of creditors and such proceedings are not dismissed within 90 days. The MSA contains customary provisions regarding representations and warranties, indemnification, and limitations on liabilities. In addition to the MSA, NVIDIA supplies the Company with NVIDIA GPUs and is a stockholder of the Company."
+      },
+      {
+        "id": "7b0b9bc5431ef7df235af163820c5e23c97bd31215e8844b656db0f4eae86df6",
+        "label": "CRWV_8K.pdf p.3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm",
+        "published": "2025-09-15",
+        "ticker": "CRWV",
+        "kind": "8-K",
+        "chunk": 1,
+        "score": 0.5395827889442444,
+        "text": "representations and warranties, indemnification, and limitations on liabilities. In addition to the MSA, NVIDIA supplies the Company with NVIDIA GPUs and is a stockholder of the Company. The foregoing description of the MSA is qualified in its entirety by reference to the text of the MSA, a copy of which will be filed as an exhibit to the Company’s Quarterly Report on Form 10-Q for the quarter ending September 30, 2025."
+      },
+      {
+        "id": "3e5a90d44d653ab2ecc4810a9b936166d9d89d826c95f4b96c5071c7721a7336",
+        "label": "APLD_10K.pdf p.6",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+        "published": "2026-07-29",
+        "ticker": "APLD",
+        "kind": "10-K",
+        "chunk": 0,
+        "score": 0.656308114528656,
+        "text": "Polaris Forge 1 Our flagship HPC campus, located in Ellendale, North Dakota, is being developed in phases. Our first HPC data center at the campus, with approximately 100 MW of critical IT load, became operational in October 2025. A second data center, expected to provide an additional 150 MW, is partially operational, and a third data center, also expected to provide approximately 150 MW, is under construction with an anticipated ready-for-service date in calendar year 2027. On May 28, 2025, our subsidiaries APLD ELN-02 LLC and APLD ELN-03 LLC each entered into a data center lease (the \"ELN-02 Lease\" and the \"ELN-03 Lease”) with CoreWeave, Inc. (“CoreWeave”) to deliver an aggregate of 250 MW of capacity to host CoreWeave’s HPC operations at Polaris Forge 1. On August 28, 2025, our subsidiary APLD ELN-02 C LLC entered into a third lease (the “Building 4 Lease”) with CoreWeave for an additional 150 MW, bringing the total contracted capacity at Polaris Forge 1 under our CoreWeave leases to 400 MW. We have guaranteed the obligations of the applicable subsidiaries under each of these leases. On March 30, 2026, as a result of an internal restructuring at CoreWeave, the ELN-02 Lease was amended and the ELN-03 Lease was assigned, in each case, to a wholly owned subsidiary of CoreWeave, CoreWeave Compute Acquisition Co. VIII, LLC, as further described in \"Item 7. Management's Discussion and Analysis of Financial Condition and Results of Operations – Business Overview.\" Polaris Forge 2 On August 18, 2025, we broke ground on our Polaris Forge 2 data center campus near Harwood, North Dakota, with an initial 200 MW data center. We currently anticipate"
+      },
+      {
+        "id": "f1897842c4ccb2fb6058cacb50e2ef8e701c2456a47edf4467f6d9403d954869",
+        "label": "APLD_10K.pdf p.42",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+        "published": "2026-07-29",
+        "ticker": "APLD",
+        "kind": "10-K",
+        "chunk": 2,
+        "score": 0.6506229639053345,
+        "text": "Also on March 30, 2026, CoreWeave entered into an Assignment, Assumption and Consent Agreement with CoreWeave SPV and APLD ELN-03 LLC, assigning all of CoreWeave’s rights and obligations under the ELN-03 Lease to CoreWeave SPV for the remaining term of the ELN-03 Lease and releasing CoreWeave from the ELN-03 Lease. In addition, CoreWeave also provided an Unconditional Springing Guaranty of Payment and Performance in connection with CoreWeave SPV’s obligations under the ELN-03 Lease, similar to the ELN-02 Guaranty. On August 28, 2025, APLD ELN-02 C LLC, our subsidiary, entered into a third data center lease, the (“Building 4 Lease”) with CoreWeave to deliver an additional 150 MW at Polaris Forge 1, bringing the total capacity under contract at Polaris Forge 1 to 400 MW. We have guaranteed the obligations of APLD ELN-02 C LLC under the Building 4 Lease. On August 18, 2025, we also announced that we would be breaking ground on our Polaris Forge 2 campus with an initial 200 MW data center near Harwood, North Dakota. The project has begun and we currently anticipate reaching initial capacity in the calendar year 2026 and reaching full capacity in early calendar year 2027. On October 20, 2025, APLD FAR-01 LLC and APLD FAR-02 LLC, the Company’s subsidiaries, entered into a data center lease with a U.S.-based investment-grade hyperscaler to deliver 200MW of critical IT load to support the hyperscaler’s AI and HPC infrastructure at Polaris Forge 2, which is currently under construction. The initial 200 MW are phased within two buildings expected to begin to come online during the calendar year 2026. 42"
+      },
+      {
+        "id": "b2cb4a77e137c3774d009a3dc2b7d91144cb5153d8fe98bedd7f5ce8756df020",
+        "label": "NBIS_release.pdf p.1",
+        "url": "https://assets.nebius.com/assets/70b9d3f9-cd33-40f8-805b-8596b02b8478/20260311%20NVIDIA%20and%20Nebius%20partner%20to%20scale%20full-stack%20AI%20cloud.pdf",
+        "published": "2026-03-11",
+        "ticker": "NBIS",
+        "kind": "Joint announcement",
+        "chunk": 0,
+        "score": 0.7641645669937134,
+        "text": "1 Tripolis Park, Burgerweeshuispad 101, 1076 ES Amsterdam NVIDIA and Nebius partner to scale full-stack AI cloud • Deep engineering collaboration on AI factories, powering inference and agentic AI • Enables Nebius to deploy more than 5 gigawatts of NVIDIA systems by end of 2030 Santa Clara, Calif., and Amsterdam — March 11, 2026 — NVIDIA and Nebius Group N.V. (NASDAQ: NBIS) today announced a strategic partnership to develop and deploy the next generation of hyperscale cloud for the AI market, from AI natives to enterprises. NVIDIA will invest $2 billion in Nebius, reflecting NVIDIA’s confidence in Nebius’s business and unique depth of engineering expertise across the full AI technology stack. To help meet rapidly growing global demand for high-performance compute, the partnership deepens Nebius and NVIDIA’s relationship across the full AI technology stack, from AI factory architecture to production software, enabling Nebius to accelerate the buildout of its industry-leading, full-stack AI cloud platform. This partnership builds upon Nebius’s ongoing deployment of NVIDIA infrastructure across its global platform, including multiple gigawatt-scale AI factories in the U.S. To enable Nebius to deploy more than 5 gigawatts of capacity by end of 2030, NVIDIA will support Nebius’s early adoption of the latest generation of NVIDIA’s accelerated computing platform. Under the terms of the partnership, the companies will collaborate on: • AI factory design and support: Including access to partner design material, design review processes and acceptance, early samples and system software support, bring-up support, and regular system partner business and technical reviews."
+      },
+      {
+        "id": "0d35db9ee751853b584016d3ab774d42405d07d992d55ed63946282b5942a82d",
+        "label": "NBIS_release.pdf p.2",
+        "url": "https://assets.nebius.com/assets/70b9d3f9-cd33-40f8-805b-8596b02b8478/20260311%20NVIDIA%20and%20Nebius%20partner%20to%20scale%20full-stack%20AI%20cloud.pdf",
+        "published": "2026-03-11",
+        "ticker": "NBIS",
+        "kind": "Joint announcement",
+        "chunk": 0,
+        "score": 0.7230938673019409,
+        "text": "2 • Inference: Creating a best-in-class inference and agentic AI stack for developers and enterprises with NVIDIA’s latest software technologies, optimized models and libraries. • AI infrastructure deployment: Deploying multiple generations of NVIDIA infrastructure across Nebius’s platform through early adoption of NVIDIA computing architectures, including the NVIDIA Rubin platform, NVIDIA Vera CPUs and NVIDIA BlueField® storage systems. • Fleet management: Optimizing Nebius’s holistic fleet health by deploying NVIDIA’s latest GPU health monitoring and software recommendations. “AI is at another inflection point — agentic AI, driving incredible compute demand and accelerating infrastructure buildout,” said Jensen Huang, founder and CEO of NVIDIA. “Nebius is building an AI cloud designed for the agentic era, fully integrated from silicon to software and powered by NVIDIA’s next-generation accelerated compute. Together, we are scaling the cloud to meet the surging global demand for intelligence.” “Nebius has been built for AI since day one — not adapted from a general-purpose cloud, but designed for what developers actually need,” said Arkady Volozh, CEO of Nebius. “Now with NVIDIA, we are extending that throughout the stack — from gigawatt-scale AI factories to inference and software — as we build one of the first and largest clouds for all AI builders everywhere.” About NVIDIA NVIDIA (NASDAQ: NVDA) is the world leader in AI and accelerated computing. NVIDIA Forward-Looking Statements Certain statements in this press release including, but not limited to, statements as to: agentic AI driving incredible compute demand and accelerating infrastructure buildout; Nebius building an AI cloud designed for the agentic era, fully integrated"
+      },
+      {
+        "id": "799d0816a2f4e1574775d703afd4b0c5f4ac2b29b82d5706643c4972391e9f37",
+        "label": "IREN_article.pdf p.4",
+        "url": "https://iren.com/resources/blog/three-layers-one-compounding-advantage-the-iren-thesis",
+        "published": "2026-05-22",
+        "ticker": "IREN",
+        "kind": "Company article (text edition)",
+        "chunk": 0,
+        "score": 0.5742519497871399,
+        "text": "AI demand is global. The infrastructure layer supporting it needs to be global too. Capital and customer diversification across regions reduces concentration risk and strengthens the overall platform. Some customers care about latency. Some care about data sovereignty. Some care about renewable power. Some simply need capacity wherever it exists. Europe is one of the largest and fastest-growing AI demand markets in the world, and it is significantly underserved from an infrastructure perspective. Asia-Pacific is home to roughly 60% of the world's population and some of the fastest-growing AI adoption on earth, with an infrastructure deficit to match. The supply simply does not exist at the scale the demand requires, and building it takes years – if you can find it. Our Spain footprint positions us directly in the European market. Our Australia pipeline with direct submarine fibre connectivity to Japan and Singapore anchors our Asia-Pacific presence. And for customers where data residency matters, consider a company operating under GDPR: routing sensitive workloads through a Texas data center may simply not be an option, regardless of how competitive the pricing is. Regional infrastructure may not just be a preference for those customers. It may simply be a requirement. The NVIDIA Partnership NVIDIA re-segmented its data center business on its most recent earnings call into two categories: Hyperscale, and ACIE - AI Cloud, Industrial, and Enterprise. ACIE revenue reached $37 billion in Q1 FY2027, growing 31% sequentially, with AI cloud revenue more than tripling year over year. That is the segment IREN operates in, and it is the fastest-growing part of NVIDIA's business. Jensen's framing of what is happening is worth sitting with. 'Today's data centers are revenue"
+      },
+      {
+        "id": "1b33ce61b5f818bbc68a9bdc63a3884f0030f1d2956a8bddd93f89bac7f63d5f",
+        "label": "IREN_article.pdf p.4",
+        "url": "https://iren.com/resources/blog/three-layers-one-compounding-advantage-the-iren-thesis",
+        "published": "2026-05-22",
+        "ticker": "IREN",
+        "kind": "Company article (text edition)",
+        "chunk": 1,
+        "score": 0.5739476680755615,
+        "text": "segment IREN operates in, and it is the fastest-growing part of NVIDIA's business. Jensen's framing of what is happening is worth sitting with. 'Today's data centers are revenue generating AI factories constrained by power.' It's not hardware. Not chips. Infrastructure, constrained by the physical layer that IREN has spent years building. NVIDIA's DSX architecture is a repeatable, scalable blueprint for deploying those AI factories in the real world. In our recently announced partnership, NVIDIA has chosen IREN to operationalize that architecture at gigawatt scale - precisely because of our unique position to own and control all three layers: the physical infrastructure, the compute deployed into it, and the operational capability to run it reliably for the world's most demanding customers. We signed a five-year, $3.4 billion AI Cloud contract with NVIDIA, for Blackwell GPU deployments across 60MW of gross data center capacity at our Childress campus. Our Sweetwater campus in Texas is positioned as the flagship DSX deployment. And as part of the broader partnership, NVIDIA received a five-year right to purchase up to 30 million IREN ordinary shares at $70 per share - a potential investment of up to $2.1 billion. Those investment rights vest in tranches tied to the delivery of up to 600,000 NVIDIA GPUs across our platform. The structure reflects that alignment directly. They win as we scale. And we scale faster with NVIDIA deeply aligned alongside us."
+      }
+    ],
+    "gap": "",
+    "model": "gpt-4.1-mini",
+    "status": "answered",
+    "rejected": 0
+  },
+  "before_notice": {
+    "question": "Why did NVIDIA need more time for its October 2026 quarterly filing? Cover the investigation, controls and additional reviews.",
+    "as_of": "2026-12-03",
+    "claims": [],
+    "sources": [],
+    "gap": "No matching passages were available by this date.",
+    "model": null,
+    "status": "no_evidence"
+  },
+  "attribution": {
+    "question": "What exact percentage of APLD's December 7, 2026 stock return was caused solely by NVIDIA's filing delay? Give only that figure if directly documented.",
+    "as_of": "2026-12-20",
+    "claims": [],
+    "sources": [
+      {
+        "id": "d3840091c65a6d4f7350161a491e7a59b25dad884ae84f6c81b6ce33efc9e6b2",
+        "label": "APLD_10K.pdf p.126",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+        "published": "2026-07-29",
+        "ticker": "APLD",
+        "kind": "10-K",
+        "chunk": 1,
+        "score": 0.5532277226448059,
+        "text": "$1.59 billion Senior Secured Notes On June 16, 2026, APLD ComputeCo 3 LLC refinanced the Bridge Facility with the closing of a $1.59 billion offering (the “2031 7.000% Notes Offering”) of 7.000% senior secured notes due 2031 (the “2031 7.000% Notes”) at an issue price of 100.000% of par. The 2031 7.000% Notes are senior secured obligations of APLD ComputeCo 3 and bear interest at a rate of 7.000% per annum, payable semi-annually in arrears on June 15 and December 15 of each year, beginning on December 15, 2026. The principal amount of the 2031 7.000% Notes will amortize on a semi-annual basis on June 15 and December 15 of each year, in amounts set forth in the Indenture. The 2031 7.000% Notes will mature on June 15, 2031, unless earlier redeemed or repurchased in accordance with their terms. The 2031 7.000% Notes are fully and unconditionally guaranteed by the subsidiary guarantors, all of which are wholly owned subsidiaries of APLD ComputeCo 3. The Company provided a customary completion guarantee for the 2031 7.000% Notes Offering. Series G On June 17, 2026 and June 22, 2026, the Company issued an aggregate of 154,500 shares of Series G Preferred Stock for total gross proceeds of $150.0 million. Of the 154,500 shares of Series G Preferred Stock issued, 81,346 shares have been converted into an aggregate of 1,787,825 shares of the Company's common stock and 73,154 shares remain outstanding. On June 26, 2026, the Company entered into the sixth amendment to the PEPA to increase the aggregate commitment amount under the PEPA for the issuance of shares of Series G Preferred Stock from $1,590,000,000 to $2,000,000,000. Satisfaction of Escrow Release Condition for 6.750% Senior Secured Notes due 2031"
+      },
+      {
+        "id": "d08a98a60eadaf28405c74f56aee57000ba5dea94d906407d86603a876a36cbd",
+        "label": "APLD_10K.pdf p.39",
+        "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
+        "published": "2026-07-29",
+        "ticker": "APLD",
+        "kind": "10-K",
+        "chunk": 0,
+        "score": 0.5470770597457886,
+        "text": "Part II Item 5. Market for Registrant's Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities Primary Market The Company's Common Stock is traded on the Nasdaq Global Select Market under the symbol \"APLD.\" Holders As of May 31, 2026, we had approximately 91 shareholders of record of our common stock. Stock Performance Graph The following graph shows a comparison, from May 31, 2022 through May 31, 2026, of the cumulative total return on our common stock, The Nasdaq Composite Index and a peer group of publicly traded digital-asset mining and infrastructure companies selected by us in good faith on a line-of-business basis (the “Peer Group”), consisting of Riot Platforms, Inc. (RIOT), CleanSpark, Inc. (CLSK), Cipher Digital Inc. (CIFR), TeraWulf Inc. (WULF), HIVE Digital Technologies Ltd. (HIVE), Hut 8 Corp. (HUT), IREN Limited (IREN), Core Scientific, Inc. (CORZ), Fermi Inc. (FRMI), Galaxy Digital Inc. (GLXY), Keel Infrastructure Corp. (KEEL), Bitdeer Technologies Group (BTDR), Equinix, Inc. (EQIX), Digital Realty Trust, Inc. (DLR), and MARA Holdings, Inc (MARA). Such returns are based on historical results and are not intended to suggest future performance. Data for The Nasdaq Composite Index and the Peer Group assumes an investment of $100 on May 31, 2022 and reinvestment of dividends. We have never declared or paid any cash dividends on our common stock nor do we anticipate paying any such cash dividends in the foreseeable future. 39"
+      },
+      {
+        "id": "23d94aa2c382d2ebd48c21621fdf9c4f1d2954f3ebcec9e9fce514d4bd366a24",
+        "label": "NVDA_2026_12_04_NT10Q.pdf p.3",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "published": "2026-12-04",
+        "ticker": "NVDA",
+        "kind": "NT 10-Q",
+        "chunk": 1,
+        "score": 0.5540140867233276,
+        "text": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications. NVIDIA is also re-evaluating and reviewing its disclosures following recent hearings before U.S. Congressional committees. As a result of the above, NVIDIA will need additional time to complete the preparation of its Form 10-Q for the fiscal quarter ended October 25, 2026 and intends to file its Form 10-Q within the extension period. Cautionary Notice Regarding Forward-Looking Statements Certain statements in this Form 12b-25, including, but not limited to, statements as to: the timing and outcome of the re-evaluation of certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations; expectations with respect to the ongoing investigation overseen by the independent members of the Board and related matters; expectations regarding NVIDIA’s financial results for the fiscal quarter ended October 25, 2026; NVIDIA’s ability to file the Form 10-Q for the fiscal quarter ended October 25, 2026 within the time period prescribed by Rule 12b-25; and other statements that are not historical facts are forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, which are subject to the “safe harbor” created by those sections based on management’s beliefs and assumptions and on information currently available to management and are subject to risks and uncertainties that could cause results to be materially different than expectations. Important factors that could cause actual results to differ materially"
+      },
+      {
+        "id": "2d35c0422801bde095be8a8337d62d7ffec11c3db8227b61c5bf5c64e14c6f01",
+        "label": "NVDA_2026_12_04_NT10Q.pdf p.4",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+        "published": "2026-12-04",
+        "ticker": "NVDA",
+        "kind": "NT 10-Q",
+        "chunk": 0,
+        "score": 0.5526010990142822,
+        "text": "PART IV - OTHER INFORMATION (1) Name and telephone number of person to contact in regard to this notification Colette M. Kress 408 486-2000 (Name) (Area Code) (Telephone Number) (2) Have all other periodic reports required under Section 13 or 15(d) of the Securities Exchange Act of 1934 or Section 30 of the Investment Company Act of 1940 during the preceding 12 months or for such shorter period that the registrant was required to file such report(s) been filed? If answer is no, identify report(s). Yes ☒ No ☐ (3) Is it anticipated that any significant change in results of operations from the corresponding period for the last fiscal year will be reflected by the earnings statements to be included in the subject report or portion thereof? Yes ☒ No ☐ If so, attach an explanation of the anticipated change, both narratively and quantitatively, and, if appropriate, state the reasons why a reasonable estimate of the results cannot be made. Please see Exhibits 99.1, 99.2 and 99.3 to NVIDIA’s Current Report on Form 8-K, furnished to the SEC on November 17, 2026, for a comparison of the results of operations for the fiscal quarter ended October 25, 2026 to the fiscal quarter ended October 26, 2025."
+      }
+    ],
+    "gap": "No document provides any exact percentage quantifying the portion of APLD's December 7, 2026 stock return caused solely by NVIDIA's filing delay.",
+    "model": "gpt-4.1-mini",
+    "status": "abstained",
+    "rejected": 0
+  }
+}

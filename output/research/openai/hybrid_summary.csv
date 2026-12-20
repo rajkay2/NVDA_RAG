@@ -1,0 +1,17 @@
+scope,method,wording,questions,hits,hit_at_3,mrr_at_3
+all,bm25,original,6,6,1.0,1.0
+all,bm25,paraphrase,6,3,0.5,0.38888888888888884
+all,dense,original,6,5,0.8333333333333334,0.75
+all,dense,paraphrase,6,2,0.3333333333333333,0.25
+all,hybrid,original,6,6,1.0,1.0
+all,hybrid,paraphrase,6,4,0.6666666666666666,0.5555555555555555
+all,rerank,original,6,6,1.0,0.6944444444444445
+all,rerank,paraphrase,6,4,0.6666666666666666,0.5555555555555555
+filtered,bm25,original,6,6,1.0,1.0
+filtered,bm25,paraphrase,6,5,0.8333333333333334,0.75
+filtered,dense,original,6,6,1.0,1.0
+filtered,dense,paraphrase,6,6,1.0,0.9166666666666666
+filtered,hybrid,original,6,6,1.0,1.0
+filtered,hybrid,paraphrase,6,5,0.8333333333333334,0.8333333333333334
+filtered,rerank,original,6,6,1.0,0.8055555555555555
+filtered,rerank,paraphrase,6,6,1.0,0.8888888888888888

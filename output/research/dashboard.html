@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>NVIDIA partner outlook · H1 2027</title>
+<style>*{box-sizing:border-box}body{margin:0;color:#193442;background:#f2f5f5;font:16px/1.48 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:1050px;margin:auto;padding:22px 28px}header{background:#102d3c;color:#fff;border-bottom:4px solid #41c6ad}header .wrap{padding-bottom:14px}
+.top,.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.top{color:#98e5d5;font-size:13px}.tag{text-transform:uppercase;letter-spacing:2px;font-weight:650}
+h1{margin:12px 0 4px;font-size:clamp(27px,4vw,42px);line-height:1.15;letter-spacing:-1.2px}header p{color:#cee0ea}nav{display:flex;gap:24px;flex-wrap:wrap}nav a{color:#fff;font-size:14px;text-decoration:none}nav a:hover{text-decoration:underline}
+h2{font-size:24px;letter-spacing:-.6px;margin:25px 0 12px}h3{margin:15px 0 3px}a{color:#08695d}p{margin:4px 0 14px}
+.warning{background:#fff3da;border-left:4px solid #cf8c20;padding:12px 16px;font-size:14px;border-radius:3px}
+button,input,textarea,select{font:inherit;color:inherit}button,select,textarea,input[type=date]{background:white;border:1px solid #c8d4d8;border-radius:6px;padding:6px 12px;font-size:14px}
+button{cursor:pointer;font-weight:600}button:hover{border-color:#0a7266}button[aria-pressed=true],.primary{background:#106e65;border-color:#106e65;color:white}button:disabled{opacity:.6}
+.buttons{display:flex;gap:5px}.buttons button{min-width:52px}.panel,details{background:white;border:1px solid #dbe4e5;border-radius:12px;padding:20px;margin-bottom:8px}
+.grid,.riskgrid{display:grid;grid-template-columns:34% 1fr;gap:28px}.controls{border-right:1px solid #dbe4e5;padding-right:25px}.presets{margin:12px 0}.presets button{flex:1}
+label{font-size:14px;font-weight:600}output{float:right;color:#09675c;font-weight:700}input[type=range]{width:100%;accent-color:#0e7769;display:block;margin:7px 0 15px}
+#length{float:right}#reset{padding:3px 9px}.plot{padding-top:4px}.pill{background:#e2f4ef;padding:4px 10px;font-size:13px;border-radius:12px}
+small,.muted,footer{font-size:14px;color:#506875}.barrow{display:grid;grid-template-columns:58px 1fr 78px;gap:8px;align-items:center;margin:18px 0;font-size:14px}
+.track{background:#edf2f3;position:relative;border-radius:4px;height:16px}.track.zero:after{content:"";position:absolute;left:50%;height:24px;top:-4px;border-left:1px solid #7c919c}
+.fill{position:absolute;top:0;height:100%;background:#158674;border-radius:3px}.negative{background:#c7603c}.num{text-align:right;font-weight:600}
+.head,summary{display:grid;grid-template-columns:1.4fr repeat(4,1fr);align-items:center;text-align:right;padding:10px 16px;gap:4px}
+.head{color:#546a73;font-size:14px}.head span:first-child,summary span:first-child{text-align:left}details{padding:0;overflow:hidden;border-radius:8px}
+summary{cursor:pointer;list-style:none}summary:hover,details[open] summary{background:#e7f5f1}summary b:before{content:"+ ";color:#117562}details[open] summary b:before{content:"− "}
+summary small{display:block}.base{font-weight:700}.bull{color:#086250}.bear{color:#a64023}article{padding:6px 18px;overflow-wrap:anywhere}
+#chart{width:100%;height:272px;display:block}#legend{display:flex;gap:18px;margin:12px 0 0;font-size:14px;flex-wrap:wrap}
+.riskgrid{grid-template-columns:1fr 1fr}.riskgrid .barrow{margin:12px 0}.swatch{display:inline-block;height:10px;width:15px;background:#158674;border-radius:2px}.flat{background:#6c799b}
+.dual{display:grid;gap:4px}.dual .track{height:8px}.riskgrid .num{font-size:13px}
+textarea{width:100%;margin:10px 0;resize:vertical;font-size:16px}#answers{margin:14px 0;overflow-wrap:anywhere}#answers p{border-left:3px solid #62b5a2;padding-left:12px}
+footer{padding:12px 0}footer h3{color:#173642}#asof{padding:5px}#answers a{font-size:14px}
+@media(max-width:740px){.wrap{padding:15px}.grid,.riskgrid{grid-template-columns:1fr;gap:15px}.controls{border:0;border-bottom:1px solid #dbe4e5;padding:0 0 16px}.panel{padding:14px}.buttons button{min-width:42px}nav{gap:11px}.head,summary{font-size:12px;padding:10px 4px;grid-template-columns:1.2fr repeat(3,1fr) 1.15fr;gap:2px}summary small{display:none}.tag{letter-spacing:1px}h2{font-size:21px}.barrow{margin:14px 0}#legend{gap:9px;font-size:12px}.riskgrid .barrow{grid-template-columns:47px 1fr 82px}#chart{height:245px}}
+@media print{section[hidden]{display:block}.panel,details{break-inside:avoid}nav,form,.controls{display:none}}</style></head>
+<body><header><div class="wrap">
+<div class="top"><span class="tag">Equity research &nbsp; / &nbsp; AI infrastructure</span><span>20 Dec 2026</span></div>
+<h1>NVIDIA partner outlook</h1>
+<p>First half of 2027 &nbsp; · &nbsp; Four companies &nbsp; · &nbsp; Prices through Dec 18</p>
+<nav><a href="#scenario">Scenarios</a><a href="#history">Price history</a><a href="#risk">Risk</a><a href="#research">Ask the filings</a></nav>
+</div></header>
+<main class="wrap">
+<div class="warning"><b>Low confidence.</b> A flat forecast had lower mean absolute error for all four stocks in historical tests. Use these scenarios to explore sensitivity.</div>
+<div class="row" id="scenario"><h2>Quarterly scenarios</h2><div class="buttons"><button aria-pressed="true" data-q="Q1">Q1</button><button aria-pressed="false" data-q="Q2">Q2</button></div></div>
+<div class="panel">
+<div class="grid">
+<div class="controls">
+<div class="row"><b id="period">Jan – Mar 2027</b><button id="reset">Reset</button></div>
+<div class="presets buttons"><button data-preset="bear">Bear</button><button data-preset="base">Base</button><button data-preset="bull">Bull</button></div>
+<label for="qqq">QQQ return <output id="qqqOut" for="qqq"></output></label>
+<input type="range" min="-20" max="20" step="0.5" id="qqq">
+<label for="nvda">NVDA return <output id="nvdaOut" for="nvda"></output></label>
+<input type="range" min="-35" max="35" step="0.5" id="nvda">
+<label for="length">Training window</label><select id="length"><option value="252">252 sessions</option><option value="126">126 sessions</option><option value="63">63 sessions</option></select>
+</div>
+<div class="plot"><div class="row"><b>Modeled returns</b><span id="case" class="pill"></span></div>
+<div id="response" aria-live="polite"></div><small>Bars share a scale centered on zero. Select a preset or move either slider.</small></div>
+</div></div>
+<div class="row"><h3 id="saved">Saved scenarios</h3><span class="muted">252 sessions</span></div>
+<p class="muted" id="assumed"></p>
+<section id="Q1" ><div class="head"><span>Company</span><span>Bear</span><span>Base</span><span>Bull</span><span>Base view</span></div><details><summary><span><b>CRWV</b><small>CoreWeave</small></span>
+    <span class="bear">-18.4%</span><span class="base">+0.9%</span><span class="bull">+17.0%</span><span>Neutral</span></summary>
+    <article><h3>Q1 watchlist</h3><p><b>Direct exposure.</b> NVIDIA agreed to purchase residual unsold capacity through April 13, 2032, subject to termination, delivery and service availability conditions.</p>
+        <small>Conditional watchlist &middot; Reviewed scenario</small>
+        <p><b>Potential upside.</b> Meeting delivery and uptime requirements could preserve eligibility for NVIDIA purchases of unused capacity.</p>
+        <p><b>Downside risk.</b> A service shortfall could leave some spare capacity outside the purchase commitment.</p>
+        <p>Using 63, 126 and 252 sessions, the base estimate ranges from +0.9% to +1.9%. This range measures sensitivity to the lookback window.</p>
+    <p>QQQ sensitivity 1.86 &middot; NVDA sensitivity 0.48 &middot; Annualized historical volatility 105%</p>
+    <p>Mean absolute error over 4 historical windows was 26.4 percentage points versus 13.6 for a flat forecast.</p>
+    <h3>Evidence</h3><p><a href="../../output/pdf/partners/CRWV_8K.pdf#page=3">CRWV_8K.pdf p.3</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm">Original</a> &middot; 2025-09-15<br>Under the terms of agreement, in instances where the Company’s datacenter capacity is not fully utilized by its own customers, NVIDIA is obligated to purchase the residual unsold capacity through April 13, 2032, subject to any termination described below and satisfaction of delivery and availability of service requirements.</p><p><a href="../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3">NVDA_2026_12_04_NT10Q.pdf p.3</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm">Original</a> &middot; 2026-12-04<br>Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.</p><p><a href="../../output/pdf/NVDA_FY2027_Q3_10Q.pdf#page=42">NVDA_FY2027_Q3_10Q.pdf p.42</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">Original</a> &middot; 2026-12-09<br>We have identified material weaknesses in our internal control over financial reporting, and if we fail to remediate the material weaknesses or otherwise maintain proper and effective internal controls, our ability to accurately and timely report our financial results could be adversely affected.</p></article></details><details><summary><span><b>NBIS</b><small>Nebius</small></span>
+    <span class="bear">-20.2%</span><span class="base">+1.6%</span><span class="bull">+19.1%</span><span>Neutral</span></summary>
+    <article><h3>Q1 watchlist</h3><p><b>Direct exposure.</b> NVIDIA announced a $2 billion investment in Nebius. The announcement describes a planned cloud expansion.</p>
+        <small>Conditional watchlist &middot; Reviewed scenario</small>
+        <p><b>Potential upside.</b> Timely hardware delivery could help Nebius put its expansion funding to work.</p>
+        <p><b>Downside risk.</b> Integration delays could leave new equipment idle.</p>
+        <p>Using 63, 126 and 252 sessions, the base estimate ranges from +1.6% to +2.7%. This range measures sensitivity to the lookback window.</p>
+    <p>QQQ sensitivity 2.41 &middot; NVDA sensitivity 0.39 &middot; Annualized historical volatility 118%</p>
+    <p>Mean absolute error over 5 historical windows was 66.0 percentage points versus 60.3 for a flat forecast.</p>
+    <h3>Evidence</h3><p><a href="../../output/pdf/partners/NBIS_release.pdf#page=1">NBIS_release.pdf p.1</a> &middot; <a href="https://assets.nebius.com/assets/70b9d3f9-cd33-40f8-805b-8596b02b8478/20260311%20NVIDIA%20and%20Nebius%20partner%20to%20scale%20full-stack%20AI%20cloud.pdf">Original</a> &middot; 2026-03-11<br>NVIDIA will invest $2 billion in Nebius, reflecting NVIDIA’s confidence in Nebius’s business and unique depth of engineering expertise across the full AI technology stack.</p><p><a href="../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3">NVDA_2026_12_04_NT10Q.pdf p.3</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm">Original</a> &middot; 2026-12-04<br>Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.</p><p><a href="../../output/pdf/NVDA_FY2027_Q3_10Q.pdf#page=42">NVDA_FY2027_Q3_10Q.pdf p.42</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">Original</a> &middot; 2026-12-09<br>We have identified material weaknesses in our internal control over financial reporting, and if we fail to remediate the material weaknesses or otherwise maintain proper and effective internal controls, our ability to accurately and timely report our financial results could be adversely affected.</p></article></details><details><summary><span><b>APLD</b><small>Applied Digital</small></span>
+    <span class="bear">-19.1%</span><span class="base">+2.1%</span><span class="bull">+18.4%</span><span>Neutral</span></summary>
+    <article><h3>Q1 watchlist</h3><p><b>Indirect exposure.</b> Applied Digital reported 400 MW of contracted capacity with CoreWeave at Polaris Forge 1. The link to NVIDIA runs through CoreWeave&#x27;s separate capacity agreement.</p>
+        <small>Conditional watchlist &middot; Authored</small>
+        <p><b>Potential upside.</b> Construction milestones could support timely occupancy.</p>
+        <p><b>Downside risk.</b> Site delays could defer lease commencement.</p>
+        <p>Using 63, 126 and 252 sessions, the base estimate ranges from +2.0% to +2.5%. This range measures sensitivity to the lookback window.</p>
+    <p>QQQ sensitivity 2.56 &middot; NVDA sensitivity 0.25 &middot; Annualized historical volatility 108%</p>
+    <p>Mean absolute error over 5 historical windows was 51.0 percentage points versus 45.9 for a flat forecast.</p>
+    <h3>Evidence</h3><p><a href="../../output/pdf/partners/APLD_10K.pdf#page=6">APLD_10K.pdf p.6</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm">Original</a> &middot; 2026-07-29<br>On August 28, 2025, our subsidiary APLD ELN-02 C LLC entered into a third lease (the “Building 4 Lease”) with CoreWeave for an additional 150 MW, bringing the total contracted capacity at Polaris Forge 1 under our CoreWeave leases to 400 MW.</p><p><a href="../../output/pdf/partners/CRWV_8K.pdf#page=3">CRWV_8K.pdf p.3</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm">Original</a> &middot; 2025-09-15<br>Under the terms of agreement, in instances where the Company’s datacenter capacity is not fully utilized by its own customers, NVIDIA is obligated to purchase the residual unsold capacity through April 13, 2032, subject to any termination described below and satisfaction of delivery and availability of service requirements.</p><p><a href="../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3">NVDA_2026_12_04_NT10Q.pdf p.3</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm">Original</a> &middot; 2026-12-04<br>Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.</p><p><a href="../../output/pdf/NVDA_FY2027_Q3_10Q.pdf#page=42">NVDA_FY2027_Q3_10Q.pdf p.42</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">Original</a> &middot; 2026-12-09<br>We have identified material weaknesses in our internal control over financial reporting, and if we fail to remediate the material weaknesses or otherwise maintain proper and effective internal controls, our ability to accurately and timely report our financial results could be adversely affected.</p></article></details><details><summary><span><b>IREN</b><small>IREN</small></span>
+    <span class="bear">-20.5%</span><span class="base">+1.6%</span><span class="bull">+19.3%</span><span>Neutral</span></summary>
+    <article><h3>Q1 watchlist</h3><p><b>Direct exposure.</b> IREN reported a five-year, $3.4 billion AI cloud contract with NVIDIA for deployments at Childress.</p>
+        <small>Conditional watchlist &middot; Reviewed scenario</small>
+        <p><b>Potential upside.</b> Installing GPUs on schedule at Childress could bring contracted capacity into service sooner.</p>
+        <p><b>Downside risk.</b> Delays in commissioning equipment could postpone service delivery.</p>
+        <p>Using 63, 126 and 252 sessions, the base estimate ranges from +1.0% to +1.6%. This range measures sensitivity to the lookback window.</p>
+    <p>QQQ sensitivity 2.41 &middot; NVDA sensitivity 0.40 &middot; Annualized historical volatility 113%</p>
+    <p>Mean absolute error over 5 historical windows was 74.1 percentage points versus 63.8 for a flat forecast.</p>
+    <h3>Evidence</h3><p><a href="../../output/pdf/partners/IREN_article.pdf#page=4">IREN_article.pdf p.4</a> &middot; <a href="https://iren.com/resources/blog/three-layers-one-compounding-advantage-the-iren-thesis">Original</a> &middot; 2026-05-22<br>We signed a five-year, $3.4 billion AI Cloud contract with NVIDIA, for Blackwell GPU deployments across 60MW of gross data center capacity at our Childress campus.</p><p><a href="../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3">NVDA_2026_12_04_NT10Q.pdf p.3</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm">Original</a> &middot; 2026-12-04<br>Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.</p><p><a href="../../output/pdf/NVDA_FY2027_Q3_10Q.pdf#page=42">NVDA_FY2027_Q3_10Q.pdf p.42</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">Original</a> &middot; 2026-12-09<br>We have identified material weaknesses in our internal control over financial reporting, and if we fail to remediate the material weaknesses or otherwise maintain proper and effective internal controls, our ability to accurately and timely report our financial results could be adversely affected.</p></article></details></section><section id="Q2" hidden><div class="head"><span>Company</span><span>Bear</span><span>Base</span><span>Bull</span><span>Base view</span></div><details><summary><span><b>CRWV</b><small>CoreWeave</small></span>
+    <span class="bear">-15.1%</span><span class="base">+5.2%</span><span class="bull">+20.3%</span><span>Bullish</span></summary>
+    <article><h3>Q2 watchlist</h3><p><b>Direct exposure.</b> NVIDIA agreed to purchase residual unsold capacity through April 13, 2032, subject to termination, delivery and service availability conditions.</p>
+        <small>Conditional watchlist &middot; Reviewed scenario</small>
+        <p><b>Potential upside.</b> More customer bookings could reduce reliance on NVIDIA to buy unused capacity.</p>
+        <p><b>Downside risk.</b> If bookings weaken, more revenue could depend on meeting the agreement’s conditions.</p>
+        <p>Using 63, 126 and 252 sessions, the base estimate ranges from +5.2% to +5.4%. This range measures sensitivity to the lookback window.</p>
+    <p>QQQ sensitivity 1.86 &middot; NVDA sensitivity 0.48 &middot; Annualized historical volatility 105%</p>
+    <p>Mean absolute error over 4 historical windows was 26.4 percentage points versus 13.6 for a flat forecast.</p>
+    <h3>Evidence</h3><p><a href="../../output/pdf/partners/CRWV_8K.pdf#page=3">CRWV_8K.pdf p.3</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm">Original</a> &middot; 2025-09-15<br>Under the terms of agreement, in instances where the Company’s datacenter capacity is not fully utilized by its own customers, NVIDIA is obligated to purchase the residual unsold capacity through April 13, 2032, subject to any termination described below and satisfaction of delivery and availability of service requirements.</p><p><a href="../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3">NVDA_2026_12_04_NT10Q.pdf p.3</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm">Original</a> &middot; 2026-12-04<br>Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.</p><p><a href="../../output/pdf/NVDA_FY2027_Q3_10Q.pdf#page=42">NVDA_FY2027_Q3_10Q.pdf p.42</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">Original</a> &middot; 2026-12-09<br>We have identified material weaknesses in our internal control over financial reporting, and if we fail to remediate the material weaknesses or otherwise maintain proper and effective internal controls, our ability to accurately and timely report our financial results could be adversely affected.</p></article></details><details><summary><span><b>NBIS</b><small>Nebius</small></span>
+    <span class="bear">-16.7%</span><span class="base">+6.0%</span><span class="bull">+22.6%</span><span>Bullish</span></summary>
+    <article><h3>Q2 watchlist</h3><p><b>Direct exposure.</b> NVIDIA announced a $2 billion investment in Nebius. The announcement describes a planned cloud expansion.</p>
+        <small>Conditional watchlist &middot; Reviewed scenario</small>
+        <p><b>Potential upside.</b> Higher customer usage could turn new computing capacity into recurring revenue.</p>
+        <p><b>Downside risk.</b> Demand that lags expansion could leave operating costs rising faster than sales.</p>
+        <p>Using 63, 126 and 252 sessions, the base estimate ranges from +6.0% to +6.3%. This range measures sensitivity to the lookback window.</p>
+    <p>QQQ sensitivity 2.41 &middot; NVDA sensitivity 0.39 &middot; Annualized historical volatility 118%</p>
+    <p>Mean absolute error over 5 historical windows was 66.0 percentage points versus 60.3 for a flat forecast.</p>
+    <h3>Evidence</h3><p><a href="../../output/pdf/partners/NBIS_release.pdf#page=1">NBIS_release.pdf p.1</a> &middot; <a href="https://assets.nebius.com/assets/70b9d3f9-cd33-40f8-805b-8596b02b8478/20260311%20NVIDIA%20and%20Nebius%20partner%20to%20scale%20full-stack%20AI%20cloud.pdf">Original</a> &middot; 2026-03-11<br>NVIDIA will invest $2 billion in Nebius, reflecting NVIDIA’s confidence in Nebius’s business and unique depth of engineering expertise across the full AI technology stack.</p><p><a href="../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3">NVDA_2026_12_04_NT10Q.pdf p.3</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm">Original</a> &middot; 2026-12-04<br>Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.</p><p><a href="../../output/pdf/NVDA_FY2027_Q3_10Q.pdf#page=42">NVDA_FY2027_Q3_10Q.pdf p.42</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">Original</a> &middot; 2026-12-09<br>We have identified material weaknesses in our internal control over financial reporting, and if we fail to remediate the material weaknesses or otherwise maintain proper and effective internal controls, our ability to accurately and timely report our financial results could be adversely affected.</p></article></details><details><summary><span><b>APLD</b><small>Applied Digital</small></span>
+    <span class="bear">-15.8%</span><span class="base">+5.9%</span><span class="bull">+21.7%</span><span>Bullish</span></summary>
+    <article><h3>Q2 watchlist</h3><p><b>Indirect exposure.</b> Applied Digital reported 400 MW of contracted capacity with CoreWeave at Polaris Forge 1. The link to NVIDIA runs through CoreWeave&#x27;s separate capacity agreement.</p>
+        <small>Conditional watchlist &middot; Reviewed scenario</small>
+        <p><b>Potential upside.</b> Delivery of leased space at Polaris Forge could support the start of rent payments.</p>
+        <p><b>Downside risk.</b> A tenant payment delay could weaken cash flow even after construction ends.</p>
+        <p>Using 63, 126 and 252 sessions, the base estimate ranges from +5.5% to +5.9%. This range measures sensitivity to the lookback window.</p>
+    <p>QQQ sensitivity 2.56 &middot; NVDA sensitivity 0.25 &middot; Annualized historical volatility 108%</p>
+    <p>Mean absolute error over 5 historical windows was 51.0 percentage points versus 45.9 for a flat forecast.</p>
+    <h3>Evidence</h3><p><a href="../../output/pdf/partners/APLD_10K.pdf#page=6">APLD_10K.pdf p.6</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm">Original</a> &middot; 2026-07-29<br>On August 28, 2025, our subsidiary APLD ELN-02 C LLC entered into a third lease (the “Building 4 Lease”) with CoreWeave for an additional 150 MW, bringing the total contracted capacity at Polaris Forge 1 under our CoreWeave leases to 400 MW.</p><p><a href="../../output/pdf/partners/CRWV_8K.pdf#page=3">CRWV_8K.pdf p.3</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm">Original</a> &middot; 2025-09-15<br>Under the terms of agreement, in instances where the Company’s datacenter capacity is not fully utilized by its own customers, NVIDIA is obligated to purchase the residual unsold capacity through April 13, 2032, subject to any termination described below and satisfaction of delivery and availability of service requirements.</p><p><a href="../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3">NVDA_2026_12_04_NT10Q.pdf p.3</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm">Original</a> &middot; 2026-12-04<br>Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.</p><p><a href="../../output/pdf/NVDA_FY2027_Q3_10Q.pdf#page=42">NVDA_FY2027_Q3_10Q.pdf p.42</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">Original</a> &middot; 2026-12-09<br>We have identified material weaknesses in our internal control over financial reporting, and if we fail to remediate the material weaknesses or otherwise maintain proper and effective internal controls, our ability to accurately and timely report our financial results could be adversely affected.</p></article></details><details><summary><span><b>IREN</b><small>IREN</small></span>
+    <span class="bear">-16.9%</span><span class="base">+6.0%</span><span class="bull">+22.9%</span><span>Bullish</span></summary>
+    <article><h3>Q2 watchlist</h3><p><b>Direct exposure.</b> IREN reported a five-year, $3.4 billion AI cloud contract with NVIDIA for deployments at Childress.</p>
+        <small>Conditional watchlist &middot; Reviewed scenario</small>
+        <p><b>Potential upside.</b> Reliable operation could support steady billing under the cloud contract.</p>
+        <p><b>Downside risk.</b> Outages could impair service performance and disrupt billing.</p>
+        <p>Using 63, 126 and 252 sessions, the base estimate ranges from +5.6% to +6.0%. This range measures sensitivity to the lookback window.</p>
+    <p>QQQ sensitivity 2.41 &middot; NVDA sensitivity 0.40 &middot; Annualized historical volatility 113%</p>
+    <p>Mean absolute error over 5 historical windows was 74.1 percentage points versus 63.8 for a flat forecast.</p>
+    <h3>Evidence</h3><p><a href="../../output/pdf/partners/IREN_article.pdf#page=4">IREN_article.pdf p.4</a> &middot; <a href="https://iren.com/resources/blog/three-layers-one-compounding-advantage-the-iren-thesis">Original</a> &middot; 2026-05-22<br>We signed a five-year, $3.4 billion AI Cloud contract with NVIDIA, for Blackwell GPU deployments across 60MW of gross data center capacity at our Childress campus.</p><p><a href="../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3">NVDA_2026_12_04_NT10Q.pdf p.3</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm">Original</a> &middot; 2026-12-04<br>Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.</p><p><a href="../../output/pdf/NVDA_FY2027_Q3_10Q.pdf#page=42">NVDA_FY2027_Q3_10Q.pdf p.42</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">Original</a> &middot; 2026-12-09<br>We have identified material weaknesses in our internal control over financial reporting, and if we fail to remediate the material weaknesses or otherwise maintain proper and effective internal controls, our ability to accurately and timely report our financial results could be adversely affected.</p></article></details></section>
+<p class="muted">Expand a company for its watchlist and evidence. The sliders leave these saved estimates unchanged.</p>
+<div class="row" id="history"><h2>Price history</h2><select id="range" aria-label="Price history period"><option value="2026-12-04">Since Dec 4</option><option value="2026-11-02">Since Nov 2</option><option value="2026-09-01">Since Sep 1</option></select></div>
+<div class="panel"><div class="row"><b>Adjusted closes · indexed to 100</b><select id="ticker" aria-label="Partner stock"></select></div>
+<div id="legend"></div><svg id="chart" role="img" aria-label="Indexed partner, NVIDIA and QQQ prices"></svg>
+<div class="row"><label for="cursor">Inspect session</label><b id="day"></b></div><input id="cursor" type="range" min="0" step="1">
+<small>Filing markers show the close before each after-hours submission. The next sessions were Dec 7 and Dec 10. Returns include other news.</small></div>
+<h2 id="risk">Historical risk</h2><div class="panel riskgrid">
+<div><b>Annualized volatility</b><p class="muted">252 sessions through Dec 4</p><div id="vol"></div></div>
+<div><b>Forecast error</b><p class="muted">Mean absolute error in percentage points</p><div id="errors"></div><small><i class="swatch"></i> Model &nbsp; <i class="swatch flat"></i> Flat return</small></div></div>
+<h2 id="research">Ask the filings</h2>
+<div class="panel">
+<p id="how"></p>
+<form id="ask"><div class="row"><label for="question">Research question</label><select id="issuer" aria-label="Source company"><option value="">All sources</option><option>NVDA</option><option>CRWV</option><option>NBIS</option><option>APLD</option><option>IREN</option></select></div>
+<textarea id="question" required maxlength="500" rows="2">What capacity did Applied Digital lease to CoreWeave?</textarea>
+<div class="row"><label for="asof">As of <input id="asof" type="date" required value="2026-12-20" max="2026-12-20"></label><button class="primary" id="submit">Find evidence</button></div></form>
+<div id="answers" aria-live="polite"></div>
+<small>Verify each claim against the linked document. The filings alone cannot establish a causal share-price effect.</small></div>
+<footer><h3>Method and limitations</h3>
+<p>Each scenario multiplies the assumed quarterly changes in QQQ and NVIDIA by daily regression slopes estimated through Dec 4, then adds the two components. The slopes can change. Each quarter stands alone. The saved base view is neutral within ±3%. No probabilities are assigned.</p>
+<p>The backtest used trailing means and four or five 63-session holdouts per stock. It cannot validate these hypothetical inputs. The error comparison uses the same periods for both methods.</p>
+<p>Yahoo Finance via yfinance · openai research snapshot · Six public documents</p></footer></main>
+<script type="application/json" id="snapshot">{"assumptions": {"Q1": {"bear": {"QQQ": -0.06, "NVDA": -0.15}, "base": {"QQQ": 0.01, "NVDA": -0.02}, "bull": {"QQQ": 0.06, "NVDA": 0.12}}, "Q2": {"bear": {"QQQ": -0.05, "NVDA": -0.12}, "base": {"QQQ": 0.02, "NVDA": 0.03}, "bull": {"QQQ": 0.07, "NVDA": 0.15}}}, "tickers": ["CRWV", "NBIS", "APLD", "IREN"], "slopes": {"63": {"CRWV": {"qqq_beta": 2.3481272722769453, "nvda_beta": 0.23679161623161954}, "NBIS": {"qqq_beta": 2.8961127069477284, "nvda_beta": 0.12234716561681527}, "APLD": {"qqq_beta": 2.7410248920417017, "nvda_beta": 0.11840647643403315}, "IREN": {"qqq_beta": 2.045044503695308, "nvda_beta": 0.501012212126383}}, "126": {"CRWV": {"qqq_beta": 2.266068006801376, "nvda_beta": 0.26297879674751495}, "NBIS": {"qqq_beta": 2.8558470169207983, "nvda_beta": 0.18716938950710305}, "APLD": {"qqq_beta": 2.4264101461931027, "nvda_beta": 0.2046595091989322}, "IREN": {"qqq_beta": 2.2458093281169713, "nvda_beta": 0.47561652315085745}}, "252": {"CRWV": {"qqq_beta": 1.8648398499235626, "nvda_beta": 0.48142782190566635}, "NBIS": {"qqq_beta": 2.4066773884696944, "nvda_beta": 0.3851877730316313}, "APLD": {"qqq_beta": 2.5596160977125777, "nvda_beta": 0.25220933361100517}, "IREN": {"qqq_beta": 2.407611680615365, "nvda_beta": 0.40309572839505137}}}, "history": {"index": ["2026-09-01", "2026-09-02", "2026-09-03", "2026-09-04", "2026-09-08", "2026-09-09", "2026-09-10", "2026-09-11", "2026-09-14", "2026-09-15", "2026-09-16", "2026-09-17", "2026-09-18", "2026-09-21", "2026-09-22", "2026-09-23", "2026-09-24", "2026-09-25", "2026-09-28", "2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-05", "2026-10-06", "2026-10-07", "2026-10-08", "2026-10-09", "2026-10-12", "2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18"], "columns": ["CRWV", "NBIS", "APLD", "IREN", "NVDA", "QQQ", "SPY", "SMH"], "data": [[81.849998, 199.539993, 24.290001, 36.82, 216.850388, 706.903381, 757.423584, 545.219971], [80.93, 204.089996, 24.91, 39.599998, 223.801483, 708.501709, 760.784241, 550.47998], [84.559998, 210.630005, 25.91, 41.650002, 227.830521, 716.922913, 768.748474, 552.599976], [89.360001, 226.389999, 26.370001, 44.68, 229.735336, 718.211609, 765.785522, 567.01001], [99.830002, 243.880005, 28.309999, 46.93, 225.117889, 717.612244, 761.579712, 573.72998], [94.940002, 240.350006, 27.139999, 45.369999, 223.063477, 715.564392, 758.040039, 574.289978], [89.120003, 228.110001, 25.780001, 43.639999, 218.011551, 707.952332, 753.496216, 560.280029], [88.989998, 224.550003, 26.42, 43.830002, 217.941666, 714.135864, 759.91925, 568.530029], [82.980003, 212.190002, 24.58, 43.169998, 210.623367, 708.441772, 756.528748, 541.5], [80.919998, 207.369995, 23.42, 41.580002, 211.831436, 703.80658, 753.058716, 542.109985], [83.349998, 209.369995, 24.389999, 42.619999, 213.55867, 703.986389, 749.737793, 545.559998], [79.879997, 217.990005, 26.379999, 43.48, 218.98999, 716.173706, 758.238892, 560.609985], [81.360001, 223.539993, 28.120001, 46.68, 221.915314, 720.699036, 759.214722, 573.0], [85.43, 232.800003, 28.190001, 47.23, 227.017166, 741.469971, 770.986328, 596.030029], [86.760002, 236.119995, 28.540001, 48.549999, 228.504776, 747.460022, 770.86676, 607.460022], [86.900002, 226.610001, 27.23, 47.049999, 225.150146, 741.210022, 765.314819, 601.409973], [90.129997, 243.479996, 27.059999, 46.150002, 224.221634, 741.099976, 764.68689, 600.52002], [87.589996, 237.330002, 26.25, 44.125, 224.710861, 744.5, 768.843323, 606.559998], [85.07, 231.880005, 24.530001, 41.720001, 228.494797, 736.530029, 763.122009, 600.01001], [85.93, 237.354996, 25.41, 41.380001, 226.847443, 737.929993, 761.716614, 606.900024], [87.120003, 235.880005, 24.370001, 40.880001, 228.015564, 739.77002, 760.151672, 609.0], [88.57, 232.279999, 24.16, 40.650002, 230.491608, 742.030029, 761.507263, 617.809998], [89.620003, 242.809998, 25.379999, 41.759998, 233.576675, 749.580017, 767.138916, 630.599976], [87.389999, 232.570007, 24.700001, 40.48, 238.518768, 756.200012, 772.312073, 633.900024], [91.720001, 249.869995, 25.34, 41.279999, 238.858246, 759.659973, 776.558228, 632.5], [88.449997, 237.149994, 23.809999, 38.689999, 237.091064, 757.72998, 774.694214, 625.030029], [81.580002, 219.710007, 23.85, 35.709999, 230.112213, 747.580017, 771.414978, 607.27002], [82.080002, 221.070007, 23.68, 35.189999, 228.914124, 751.27002, 776.039856, 603.330017], [80.260002, 210.059998, 23.25, 34.799999, 225.958862, 746.039978, 775.57135, 590.98999], [77.809998, 206.860001, 22.440001, 34.799999, 228.15535, 743.570007, 775.481689, 588.119995], [65.779999, 186.009995, 20.325001, 30.559999, 220.946869, 728.950012, 767.098999, 564.73999], [69.690002, 188.410004, 20.389999, 30.389999, 216.883347, 728.0, 769.28186, 558.840027], [61.389999, 165.470001, 18.049999, 26.99, 213.788315, 709.799988, 760.769653, 539.789978], [61.119999, 170.240005, 19.25, 27.73, 216.743576, 718.359985, 763.989136, 548.460022], [62.130001, 171.449997, 19.33, 26.620001, 216.124573, 717.630005, 766.550781, 546.359985], [61.82, 171.570007, 20.98, 27.84, 221.615799, 725.200012, 770.577698, 556.700012], [55.599998, 159.169998, 19.09, 25.51, 211.871368, 704.469971, 761.477356, 523.349976], [54.235001, 158.740005, 18.25, 24.905001, 210.623367, 704.400024, 757.500305, 527.200012], [55.189999, 153.270004, 17.83, 25.43, 215.655319, 712.200012, 762.882751, 541.619995], [59.57, 170.470001, 19.51, 27.440001, 217.592224, 721.25, 767.158813, 557.97998], [63.93, 182.339996, 20.389999, 28.84, 215.036316, 725.609985, 769.800232, 567.669983], [60.740002, 171.990005, 19.41, 26.25, 213.319061, 715.340027, 766.859802, 561.669983], [54.869999, 154.139999, 17.815001, 23.950001, 204.313446, 690.48999, 753.264099, 522.48999], [50.150002, 141.389999, 16.219999, 22.02, 201.737564, 681.090027, 749.655884, 508.309998], [53.740002, 151.639999, 17.809999, 24.459999, 206.360184, 685.280029, 751.89856, 518.52002], [48.419998, 141.520004, 16.610001, 21.709999, 199.810654, 691.950012, 764.318115, 504.269989], [43.66, 120.370003, 14.17, 18.030001, 181.310226, 647.049988, 730.617981, 447.730011], [46.400002, 129.490005, 15.55, 21.639999, 186.342178, 656.099976, 732.900513, 463.959991], [48.98, 141.449997, 16.719999, 21.41, 178.384888, 679.349976, 750.243958, 487.410004], [48.73, 134.0, 16.68, 19.73, 168.620499, 674.76001, 747.482971, 483.630005], [60.77, 154.690002, 17.91, 20.84, 173.452774, 690.380005, 757.34082, 506.959991], [56.599998, 128.639999, 16.950001, 19.48, 165.924805, 688.169983, 754.659607, 501.730011], [53.130001, 115.879997, 15.97, 18.17, 162.590134, 679.890015, 751.918518, 486.75], [49.880001, 107.129997, 14.58, 16.389999, 155.890839, 661.75, 737.54541, 461.899994], [49.889999, 106.035004, 14.22, 15.805, 155.211929, 656.950012, 730.059814, 460.100006], [47.830002, 106.959999, 14.45, 15.24, 150.719116, 659.51001, 727.827087, 459.540009], [44.91, 96.919998, 13.98, 14.41, 145.747055, 645.039978, 713.54364, 447.480011], [39.509998, 81.309998, 11.49, 11.82, 125.329689, 608.450012, 687.568298, 400.059998], [48.330002, 97.800003, 13.82, 14.64, 164.786621, 651.030029, 719.942749, 460.179993], [42.605, 87.309998, 12.22, 12.95, 155.132065, 638.099976, 716.444214, 426.75], [42.57, 84.989998, 12.29, 12.85, 149.061752, 633.929993, 714.370972, 422.459991], [44.150002, 89.459999, 12.99, 13.61, 150.249863, 650.98999, 725.953186, 440.059998], [47.959999, 95.330002, 13.88, 14.89, 152.30658, 658.150024, 730.538208, 449.220001], [51.029999, 103.639999, 15.29, 15.78, 156.419998, 670.01001, 736.648315, 467.130005], [52.110001, 102.32, 15.69, 16.26, 151.720001, 666.26001, 736.458923, 455.420013], [54.619999, 114.849998, 16.17, 16.299999, 150.570007, 672.159973, 736.777893, 469.170013], [47.939999, 101.650002, 14.49, 14.48, 138.809998, 654.409973, 725.713989, 440.790009], [45.23, 93.709999, 13.18, 13.27, 130.869995, 644.159973, 718.796509, 423.320007], [44.869999, 92.535004, 12.92, 13.35, 129.860001, 649.72998, 722.006042, 422.910004], [46.939999, 100.110001, 13.05, 14.29, 132.820007, 653.690002, 722.394775, 435.76001], [43.93, 90.230003, 11.64, 13.74, 125.57, 632.599976, 701.213806, 413.48999], [40.75, 84.290001, 10.665, 12.06, 127.529999, 640.570007, 702.997986, 427.029999], [39.549999, 84.400002, 10.34, 11.54, 123.620003, 631.799988, 695.163574, 414.880005], [41.240002, 85.57, 10.37, 11.84, 119.220001, 626.530029, 686.332336, 409.579987], [47.16, 93.400002, 11.0, 12.29, 123.279999, 638.940002, 693.887756, 432.290009], [51.610001, 102.339996, 11.58, 13.19, 137.770004, 667.390015, 716.80304, 468.279999], [55.509998, 106.169998, 12.27, 14.18, 141.220001, 677.900024, 727.390015, 470.609985]]}, "metrics": {"CRWV": {"volatility": 1.049410480410762, "mae": 0.2640661571654918, "flat": 0.13633319819088333, "folds": 4}, "NBIS": {"volatility": 1.1762365645406216, "mae": 0.6598387278727038, "flat": 0.6032997346286291, "folds": 5}, "APLD": {"volatility": 1.0827392276760297, "mae": 0.5102312147447762, "flat": 0.45883115832734767, "folds": 5}, "IREN": {"volatility": 1.1278811769335684, "mae": 0.7411308080249974, "flat": 0.6375484999892324, "folds": 5}}, "docs": [{"label": "CRWV_8K.pdf p.3", "excerpt": "Under the terms of agreement, in instances where the Company\u2019s datacenter capacity is not fully utilized by its own customers, NVIDIA is obligated to purchase the residual unsold capacity through April 13, 2032, subject to any termination described below and satisfaction of delivery and availability of service requirements.", "date": "2025-09-15", "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm", "path": "../../output/pdf/partners/CRWV_8K.pdf#page=3", "chunk_id": "5f72ae929069a8b6a639a64800eb87d774e392f0a83f4597b58b5cf0e146880e", "score": 0.3557854890823364}, {"label": "NVDA_2026_12_04_NT10Q.pdf p.3", "excerpt": "Additional Reviews NVIDIA is re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations, and any associated accounting, financial reporting and control implications.", "date": "2026-12-04", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm", "path": "../../output/pdf/NVDA_2026_12_04_NT10Q.pdf#page=3", "chunk_id": "23d94aa2c382d2ebd48c21621fdf9c4f1d2954f3ebcec9e9fce514d4bd366a24", "score": 0.6459999680519104}, {"label": "NVDA_FY2027_Q3_10Q.pdf p.42", "excerpt": "We have identified material weaknesses in our internal control over financial reporting, and if we fail to remediate the material weaknesses or otherwise maintain proper and effective internal controls, our ability to accurately and timely report our financial results could be adversely affected.", "date": "2026-12-09", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm", "path": "../../output/pdf/NVDA_FY2027_Q3_10Q.pdf#page=42", "chunk_id": "437dad00c3c17596551aca0b675fb9c873ebf1c1d3a860c2d94b0398b89b3c01", "score": 0.5620977878570557}, {"label": "NBIS_release.pdf p.1", "excerpt": "NVIDIA will invest $2 billion in Nebius, reflecting NVIDIA\u2019s confidence in Nebius\u2019s business and unique depth of engineering expertise across the full AI technology stack.", "date": "2026-03-11", "url": "https://assets.nebius.com/assets/70b9d3f9-cd33-40f8-805b-8596b02b8478/20260311%20NVIDIA%20and%20Nebius%20partner%20to%20scale%20full-stack%20AI%20cloud.pdf", "path": "../../output/pdf/partners/NBIS_release.pdf#page=1", "chunk_id": "b2cb4a77e137c3774d009a3dc2b7d91144cb5153d8fe98bedd7f5ce8756df020", "score": 0.7521317601203918}, {"label": "APLD_10K.pdf p.6", "excerpt": "On August 28, 2025, our subsidiary APLD ELN-02 C LLC entered into a third lease (the \u201cBuilding 4 Lease\u201d) with CoreWeave for an additional 150 MW, bringing the total contracted capacity at Polaris Forge 1 under our CoreWeave leases to 400 MW.", "date": "2026-07-29", "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm", "path": "../../output/pdf/partners/APLD_10K.pdf#page=6", "chunk_id": "3e5a90d44d653ab2ecc4810a9b936166d9d89d826c95f4b96c5071c7721a7336", "score": 0.6735618114471436}, {"label": "IREN_article.pdf p.4", "excerpt": "We signed a five-year, $3.4 billion AI Cloud contract with NVIDIA, for Blackwell GPU deployments across 60MW of gross data center capacity at our Childress campus.", "date": "2026-05-22", "url": "https://iren.com/resources/blog/three-layers-one-compounding-advantage-the-iren-thesis", "path": "../../output/pdf/partners/IREN_article.pdf#page=4", "chunk_id": "1b33ce61b5f818bbc68a9bdc63a3884f0030f1d2956a8bddd93f89bac7f63d5f", "score": 0.4854508638381958}]}</script>
+<script>const $=id=>document.getElementById(id), data=JSON.parse($("snapshot").textContent);
+const pct=x=>(x>0?"+":"")+(x*100).toFixed(1)+"%", num=x=>(100*x).toFixed(1);
+const configs=Object.fromEntries(["Q1","Q2"].map(q=>[q,{...data.assumptions[q].base,n:252,tag:"base"}]));
+let quarter="Q1";
+function track(start,width,style="",zero=false){
+  return '<div class="track '+(zero?'zero':'')+'"><div class="fill '+style+'" style="left:'+start+'%;width:'+width+'%"></div></div>';
+}
+function bar(t,shape,val){return '<div class="barrow"><b>'+t+'</b>'+shape+'<span class="num">'+val+'</span></div>'}
+function draw(){
+  const c=configs[quarter], slopes=data.slopes[c.n];
+  document.querySelectorAll("[data-q]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.q===quarter));
+  document.querySelectorAll("[data-preset]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.preset===c.tag));
+  for(const q of ["Q1","Q2"]) $(q).hidden=q!==quarter;
+  $("period").textContent=quarter==="Q1"?"Jan – Mar 2027":"Apr – Jun 2027";
+  $("saved").textContent=quarter+" · Saved scenarios";
+  $("assumed").textContent=Object.entries(data.assumptions[quarter]).map(([name,v])=>name[0].toUpperCase()+name.slice(1)+" · QQQ "+pct(v.QQQ)+" / NVDA "+pct(v.NVDA)).join("     |     ");
+  $("length").value=c.n;
+  for(const id of ["qqq","nvda"]){
+    $(id).value=c[id.toUpperCase()]*100;
+    $(id+"Out").textContent=pct(c[id.toUpperCase()]);
+  }
+  $("case").textContent=quarter+" · "+c.tag+" · "+c.n+" days";
+  const values=data.tickers.map(t=>slopes[t].qqq_beta*c.QQQ+slopes[t].nvda_beta*c.NVDA);
+  const scale=Math.max(.1,Math.ceil(Math.max(...values.map(Math.abs))*10)/10);
+  $("response").innerHTML=values.map((x,i)=>{
+    const w=Math.abs(x)/scale*50;
+    return bar(data.tickers[i],track(x<0?50-w:50,w,x<0?"negative":"",true),pct(x));
+  }).join("");
+}
+document.querySelectorAll("[data-q]").forEach(b=>b.onclick=()=>{quarter=b.dataset.q;draw()});
+document.querySelectorAll("[data-preset]").forEach(b=>b.onclick=()=>{
+  const tag=b.dataset.preset;Object.assign(configs[quarter],data.assumptions[quarter][tag],{tag});draw();
+});
+for(const id of ["qqq","nvda"]) $(id).oninput=()=>{
+  const c=configs[quarter];c[id.toUpperCase()]=Number($(id).value)/100;c.tag="custom";draw();
+};
+$("length").onchange=()=>{configs[quarter].n=Number($("length").value);draw()};
+$("reset").onclick=()=>{configs[quarter]={...data.assumptions[quarter].base,n:252,tag:"base"};draw()};
+draw();
+
+const metrics=data.metrics;
+const upper=Math.max(...data.tickers.map(t=>metrics[t].volatility))*1.05;
+$("vol").innerHTML=data.tickers.map(t=>bar(t,track(0,metrics[t].volatility/upper*100),num(metrics[t].volatility)+"%")).join("");
+const errorLimit=Math.max(...data.tickers.flatMap(t=>[metrics[t].mae,metrics[t].flat]))*1.05;
+$("errors").innerHTML=data.tickers.map(t=>{
+  const m=metrics[t];
+  return bar(t,'<div class="dual">'+track(0,m.mae/errorLimit*100)+track(0,m.flat/errorLimit*100,"flat")+'</div>',num(m.mae)+" / "+num(m.flat));
+}).join("");
+
+const hist=data.history, colors=["#0b7967","#b35722","#5054a3"];
+data.tickers.forEach(t=>$("ticker").add(new Option(t,t)));
+function lineChart(reset=false){
+  const svg=$("chart"), width=svg.clientWidth||700, height=svg.clientHeight||272;
+  const start=hist.index.indexOf($("range").value), dates=hist.index.slice(start);
+  const symbols=[$("ticker").value,"NVDA","QQQ"];
+  const series=symbols.map(t=>{
+    const i=hist.columns.indexOf(t);
+    return hist.data.slice(start).map(row=>100*row[i]/hist.data[start][i]);
+  });
+  const cursor=$("cursor");cursor.max=dates.length-1;if(reset)cursor.value=cursor.max;
+  const j=Number(cursor.value);
+  const low=Math.floor(Math.min(...series.flat())/5)*5, high=Math.ceil(Math.max(...series.flat())/5)*5;
+  const x=i=>34+i*(width-55)/(dates.length-1), y=v=>32+(high-v)*(height-62)/(high-low);
+  const step=Math.max(5,Math.ceil((high-low)/25)*5);
+  const label=(a,b,s,anchor="middle")=>'<text x="'+a+'" y="'+b+'" font-size="11" fill="#425e6b" text-anchor="'+anchor+'">'+s+'</text>';
+  const line=(a,b,c,d,color,dash="")=>'<line x1="'+a+'" y1="'+b+'" x2="'+c+'" y2="'+d+'" stroke="'+color+'" stroke-dasharray="'+dash+'"/>';
+  let html="";
+  for(let v=100-Math.floor((100-low)/step)*step;v<=high;v+=step){
+    html+=line(32,y(v),width-16,y(v),v===100?"#859ca6":"#dce6ea")+label(25,y(v)+4,v,"end");
+  }
+  for(const [date,title] of [["2026-12-04","Notice"],["2026-12-09","10-Q"]]){
+    const a=x(dates.indexOf(date));
+    html+=line(a,27,a,height-28,"#7f98a0","4 4")+label(a,15,title,date.endsWith("04")&&a>85?"end":"start");
+  }
+  html+=line(x(j),25,x(j),height-28,"#9cb0ba");
+  series.forEach((arr,i)=>{
+    html+='<polyline fill="none" stroke="'+colors[i]+'" stroke-width="2.4" points="'+arr.map((v,k)=>x(k)+","+y(v)).join(" ")+'"/>';
+    html+='<circle cx="'+x(j)+'" cy="'+y(arr[j])+'" r="4" fill="'+colors[i]+'"/>';
+  });
+  html+=label(34,height-6,dates[0].slice(5),"start")+label(width-20,height-6,dates.at(-1).slice(5),"end");
+  svg.innerHTML=html;
+  $("day").textContent=dates[j];
+  $("legend").innerHTML=symbols.map((t,i)=>'<b style="color:'+colors[i]+'">'+t+" "+series[i][j].toFixed(2)+'</b>').join("");
+}
+$("range").onchange=()=>lineChart(true);$("ticker").onchange=()=>lineChart();
+$("cursor").oninput=()=>lineChart();window.addEventListener("resize",()=>lineChart());
+$("chart").onpointermove=e=>{
+  const box=$("chart").getBoundingClientRect();
+  $("cursor").value=Math.round((e.clientX-box.left-34)/(box.width-55)*Number($("cursor").max));lineChart();
+};
+lineChart(true);
+
+const live=document.body.dataset.mode;
+$("how").textContent=live==="openai"?"Live OpenAI Q&A. Submitting a question sends it and selected public passages to OpenAI. API charges apply.":live==="local"?"Search the local Chroma collection. Results are extracts from the six PDFs.":"Offline search across six selected excerpts. Start the local app for full-document Q&A.";
+if(live==="openai") $("submit").textContent="Ask OpenAI";
+function offline(question,ticker,asOf){
+  const stop=new Set("what how who which was were the did this with from that its why are does for and have has filing about".split(" "));
+  const tokens=[...new Set(question.toLowerCase().match(/[a-z0-9]{3,}/g)||[])].filter(t=>!stop.has(t));
+  const hits=data.docs.filter(d=>d.date<=asOf&&(!ticker||d.label.startsWith(ticker+"_"))).map(d=>{
+    const text=(d.label+" "+d.excerpt).toLowerCase();
+    return {...d,score:tokens.filter(t=>text.includes(t)).length};
+  }).filter(d=>d.score).sort((a,b)=>b.score-a.score).slice(0,3);
+  return {items:hits,gap:hits.length?"":"No matching excerpt. Try a company name or a more specific term."};
+}
+function renderAnswer(answer){
+  const dest=$("answers");dest.replaceChildren();
+  for(const item of answer.items){
+    const p=document.createElement("p");
+    if(item.statement){const b=document.createElement("b");b.textContent=item.statement;p.append(b,document.createElement("br"))}
+    const a=document.createElement("a");a.textContent=item.label+" · "+item.date;a.href=item.url;a.target="_blank";a.rel="noopener noreferrer";
+    p.append(document.createTextNode(item.excerpt),document.createElement("br"),a);dest.append(p);
+  }
+  if(answer.gap)dest.append(document.createTextNode(answer.gap));
+}
+$("ask").onsubmit=async e=>{
+  e.preventDefault();const q=$("question").value.trim(),ticker=$("issuer").value,day=$("asof").value;
+  if(!q)return;
+  $("submit").disabled=true;$("answers").textContent="Searching…";
+  try{
+    if(!live){renderAnswer(offline(q,ticker,day));return}
+    const reply=await fetch("/ask",{method:"POST",headers:{"Content-Type":"application/json","X-Research":"dashboard"},body:JSON.stringify({question:q,ticker,day})});
+    if(!reply.ok)throw Error();
+    renderAnswer(await reply.json());
+  }catch{$("answers").textContent="Unable to retrieve evidence. Check the local server and the research date."}
+  finally{$("submit").disabled=false}
+};
+</script></body></html>

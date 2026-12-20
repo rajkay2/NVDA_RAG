@@ -1,0 +1,10 @@
+{
+  "mode": "local",
+  "encoder": "TF-IDF",
+  "chunks": 683,
+  "dimensions": 6000,
+  "dtype": "float32",
+  "matrix_sha256": "bc8fea1d37dcb2db09f76003047e71cfc0a69723302e8e9fe6708ed47f3bb0b0",
+  "ids_sha256": "93648b4134ab93b81bb23b497d367db8b84a8bcd24f5539cc0f8544299bbd2ed",
+  "zero_vectors": 0
+}

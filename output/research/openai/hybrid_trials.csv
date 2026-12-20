@@ -1,0 +1,97 @@
+query,ticker,kind,wording,scope,method,hit,rr,position,citations
+Why was NVIDIA reviewing controlled product shipments?,NVDA,NT 10-Q,original,all,dense,1,1.0,1,NVDA_2026_12_04_NT10Q.pdf p.3 #1 | NVDA_2026_12_04_NT10Q.pdf p.2 #1 | NVDA_2026_12_04_NT10Q.pdf p.3 #0
+Why was NVIDIA reviewing controlled product shipments?,NVDA,NT 10-Q,original,all,bm25,1,1.0,1,NVDA_2026_12_04_NT10Q.pdf p.3 #1 | NVDA_2026_12_04_NT10Q.pdf p.3 #0 | NVDA_FY2027_Q3_10Q.pdf p.45 #0
+Why was NVIDIA reviewing controlled product shipments?,NVDA,NT 10-Q,original,all,hybrid,1,1.0,1,NVDA_2026_12_04_NT10Q.pdf p.3 #1 | NVDA_2026_12_04_NT10Q.pdf p.3 #0 | NVDA_2026_12_04_NT10Q.pdf p.2 #1
+Why was NVIDIA reviewing controlled product shipments?,NVDA,NT 10-Q,original,all,rerank,1,1.0,1,NVDA_2026_12_04_NT10Q.pdf p.3 #1 | NVDA_2026_12_04_NT10Q.pdf p.3 #0 | NVDA_FY2027_Q3_10Q.pdf p.23 #2
+Why was NVIDIA reviewing controlled product shipments?,NVDA,NT 10-Q,original,filtered,dense,1,1.0,1,NVDA_2026_12_04_NT10Q.pdf p.3 #1 | NVDA_2026_12_04_NT10Q.pdf p.2 #1 | NVDA_2026_12_04_NT10Q.pdf p.3 #0
+Why was NVIDIA reviewing controlled product shipments?,NVDA,NT 10-Q,original,filtered,bm25,1,1.0,1,NVDA_2026_12_04_NT10Q.pdf p.3 #1 | NVDA_2026_12_04_NT10Q.pdf p.4 #0 | NVDA_2026_12_04_NT10Q.pdf p.3 #0
+Why was NVIDIA reviewing controlled product shipments?,NVDA,NT 10-Q,original,filtered,hybrid,1,1.0,1,NVDA_2026_12_04_NT10Q.pdf p.3 #1 | NVDA_2026_12_04_NT10Q.pdf p.2 #1 | NVDA_2026_12_04_NT10Q.pdf p.3 #0
+Why was NVIDIA reviewing controlled product shipments?,NVDA,NT 10-Q,original,filtered,rerank,1,1.0,1,NVDA_2026_12_04_NT10Q.pdf p.3 #1 | NVDA_2026_12_04_NT10Q.pdf p.3 #0 | NVDA_2026_12_04_NT10Q.pdf p.2 #1
+Where were the restricted goods being reassessed for compliance?,NVDA,NT 10-Q,paraphrase,all,dense,0,0.0,0,NVDA_FY2027_Q3_10Q.pdf p.53 #0 | NVDA_FY2027_Q3_10Q.pdf p.52 #3 | NVDA_FY2027_Q3_10Q.pdf p.31 #1
+Where were the restricted goods being reassessed for compliance?,NVDA,NT 10-Q,paraphrase,all,bm25,0,0.0,0,NVDA_FY2027_Q3_10Q.pdf p.47 #3 | APLD_10K.pdf p.164 #1 | NVDA_FY2027_Q3_10Q.pdf p.15 #2
+Where were the restricted goods being reassessed for compliance?,NVDA,NT 10-Q,paraphrase,all,hybrid,0,0.0,0,NVDA_FY2027_Q3_10Q.pdf p.53 #0 | NVDA_FY2027_Q3_10Q.pdf p.47 #3 | NVDA_FY2027_Q3_10Q.pdf p.52 #3
+Where were the restricted goods being reassessed for compliance?,NVDA,NT 10-Q,paraphrase,all,rerank,0,0.0,0,APLD_10K.pdf p.164 #0 | NVDA_FY2027_Q3_10Q.pdf p.53 #1 | APLD_10K.pdf p.163 #0
+Where were the restricted goods being reassessed for compliance?,NVDA,NT 10-Q,paraphrase,filtered,dense,1,1.0,1,NVDA_2026_12_04_NT10Q.pdf p.3 #0 | NVDA_2026_12_04_NT10Q.pdf p.3 #1 | NVDA_2026_12_04_NT10Q.pdf p.2 #0
+Where were the restricted goods being reassessed for compliance?,NVDA,NT 10-Q,paraphrase,filtered,bm25,1,0.5,2,NVDA_2026_12_04_NT10Q.pdf p.2 #2 | NVDA_2026_12_04_NT10Q.pdf p.3 #1 | NVDA_2026_12_04_NT10Q.pdf p.3 #0
+Where were the restricted goods being reassessed for compliance?,NVDA,NT 10-Q,paraphrase,filtered,hybrid,1,1.0,1,NVDA_2026_12_04_NT10Q.pdf p.3 #0 | NVDA_2026_12_04_NT10Q.pdf p.3 #1 | NVDA_2026_12_04_NT10Q.pdf p.2 #2
+Where were the restricted goods being reassessed for compliance?,NVDA,NT 10-Q,paraphrase,filtered,rerank,1,1.0,1,NVDA_2026_12_04_NT10Q.pdf p.3 #1 | NVDA_2026_12_04_NT10Q.pdf p.3 #0 | NVDA_2026_12_04_NT10Q.pdf p.3 #2
+Which financial reporting weaknesses could escape timely detection?,NVDA,10-Q,original,all,dense,1,0.5,2,APLD_10K.pdf p.130 #0 | NVDA_FY2027_Q3_10Q.pdf p.42 #2 | NVDA_FY2027_Q3_10Q.pdf p.43 #0
+Which financial reporting weaknesses could escape timely detection?,NVDA,10-Q,original,all,bm25,1,1.0,1,NVDA_FY2027_Q3_10Q.pdf p.42 #2 | APLD_10K.pdf p.129 #2 | NVDA_FY2027_Q3_10Q.pdf p.43 #0
+Which financial reporting weaknesses could escape timely detection?,NVDA,10-Q,original,all,hybrid,1,1.0,1,NVDA_FY2027_Q3_10Q.pdf p.42 #2 | NVDA_FY2027_Q3_10Q.pdf p.43 #0 | NVDA_FY2027_Q3_10Q.pdf p.40 #1
+Which financial reporting weaknesses could escape timely detection?,NVDA,10-Q,original,all,rerank,1,0.5,2,NVDA_FY2027_Q3_10Q.pdf p.39 #2 | NVDA_FY2027_Q3_10Q.pdf p.42 #3 | NVDA_FY2027_Q3_10Q.pdf p.42 #2
+Which financial reporting weaknesses could escape timely detection?,NVDA,10-Q,original,filtered,dense,1,1.0,1,NVDA_FY2027_Q3_10Q.pdf p.42 #2 | NVDA_FY2027_Q3_10Q.pdf p.43 #0 | NVDA_FY2027_Q3_10Q.pdf p.40 #1
+Which financial reporting weaknesses could escape timely detection?,NVDA,10-Q,original,filtered,bm25,1,1.0,1,NVDA_FY2027_Q3_10Q.pdf p.42 #2 | NVDA_FY2027_Q3_10Q.pdf p.39 #2 | NVDA_FY2027_Q3_10Q.pdf p.43 #0
+Which financial reporting weaknesses could escape timely detection?,NVDA,10-Q,original,filtered,hybrid,1,1.0,1,NVDA_FY2027_Q3_10Q.pdf p.42 #2 | NVDA_FY2027_Q3_10Q.pdf p.43 #0 | NVDA_FY2027_Q3_10Q.pdf p.40 #1
+Which financial reporting weaknesses could escape timely detection?,NVDA,10-Q,original,filtered,rerank,1,0.5,2,NVDA_FY2027_Q3_10Q.pdf p.39 #2 | NVDA_FY2027_Q3_10Q.pdf p.42 #3 | NVDA_FY2027_Q3_10Q.pdf p.42 #2
+What kind of accounting error might the deficient controls fail to catch?,NVDA,10-Q,paraphrase,all,dense,0,0.0,0,APLD_10K.pdf p.130 #0 | APLD_10K.pdf p.171 #1 | APLD_10K.pdf p.172 #1
+What kind of accounting error might the deficient controls fail to catch?,NVDA,10-Q,paraphrase,all,bm25,1,1.0,1,NVDA_FY2027_Q3_10Q.pdf p.42 #2 | APLD_10K.pdf p.65 #1 | APLD_10K.pdf p.15 #1
+What kind of accounting error might the deficient controls fail to catch?,NVDA,10-Q,paraphrase,all,hybrid,1,1.0,1,NVDA_FY2027_Q3_10Q.pdf p.42 #2 | APLD_10K.pdf p.15 #1 | NVDA_FY2027_Q3_10Q.pdf p.43 #0
+What kind of accounting error might the deficient controls fail to catch?,NVDA,10-Q,paraphrase,all,rerank,1,1.0,1,NVDA_FY2027_Q3_10Q.pdf p.42 #2 | APLD_10K.pdf p.15 #1 | NVDA_FY2027_Q3_10Q.pdf p.43 #0
+What kind of accounting error might the deficient controls fail to catch?,NVDA,10-Q,paraphrase,filtered,dense,1,1.0,1,NVDA_FY2027_Q3_10Q.pdf p.42 #2 | NVDA_FY2027_Q3_10Q.pdf p.43 #0 | NVDA_FY2027_Q3_10Q.pdf p.40 #1
+What kind of accounting error might the deficient controls fail to catch?,NVDA,10-Q,paraphrase,filtered,bm25,1,1.0,1,NVDA_FY2027_Q3_10Q.pdf p.42 #2 | NVDA_FY2027_Q3_10Q.pdf p.46 #2 | NVDA_FY2027_Q3_10Q.pdf p.41 #1
+What kind of accounting error might the deficient controls fail to catch?,NVDA,10-Q,paraphrase,filtered,hybrid,1,1.0,1,NVDA_FY2027_Q3_10Q.pdf p.42 #2 | NVDA_FY2027_Q3_10Q.pdf p.43 #0 | NVDA_FY2027_Q3_10Q.pdf p.41 #1
+What kind of accounting error might the deficient controls fail to catch?,NVDA,10-Q,paraphrase,filtered,rerank,1,1.0,1,NVDA_FY2027_Q3_10Q.pdf p.42 #2 | NVDA_FY2027_Q3_10Q.pdf p.43 #0 | NVDA_FY2027_Q3_10Q.pdf p.40 #0
+When does the obligation to purchase residual unsold capacity end?,CRWV,8-K,original,all,dense,0,0.0,0,APLD_10K.pdf p.117 #3 | NVDA_FY2027_Q3_10Q.pdf p.35 #3 | APLD_10K.pdf p.98 #3
+When does the obligation to purchase residual unsold capacity end?,CRWV,8-K,original,all,bm25,1,1.0,1,CRWV_8K.pdf p.3 #0 | APLD_10K.pdf p.79 #1 | NVDA_FY2027_Q3_10Q.pdf p.54 #0
+When does the obligation to purchase residual unsold capacity end?,CRWV,8-K,original,all,hybrid,1,1.0,1,CRWV_8K.pdf p.3 #0 | APLD_10K.pdf p.117 #3 | NVDA_FY2027_Q3_10Q.pdf p.35 #3
+When does the obligation to purchase residual unsold capacity end?,CRWV,8-K,original,all,rerank,1,1.0,1,CRWV_8K.pdf p.3 #0 | NVDA_FY2027_Q3_10Q.pdf p.35 #3 | NVDA_FY2027_Q3_10Q.pdf p.54 #0
+When does the obligation to purchase residual unsold capacity end?,CRWV,8-K,original,filtered,dense,1,1.0,1,CRWV_8K.pdf p.3 #0 | CRWV_8K.pdf p.3 #1 | CRWV_8K.pdf p.1 #0
+When does the obligation to purchase residual unsold capacity end?,CRWV,8-K,original,filtered,bm25,1,1.0,1,CRWV_8K.pdf p.3 #0 | CRWV_8K.pdf p.1 #0 | CRWV_8K.pdf p.3 #1
+When does the obligation to purchase residual unsold capacity end?,CRWV,8-K,original,filtered,hybrid,1,1.0,1,CRWV_8K.pdf p.3 #0 | CRWV_8K.pdf p.3 #1 | CRWV_8K.pdf p.1 #0
+When does the obligation to purchase residual unsold capacity end?,CRWV,8-K,original,filtered,rerank,1,1.0,1,CRWV_8K.pdf p.3 #0 | CRWV_8K.pdf p.1 #0 | CRWV_8K.pdf p.3 #1
+Until what date must the chipmaker buy spare computing resources?,CRWV,8-K,paraphrase,all,dense,0,0.0,0,NVDA_FY2027_Q3_10Q.pdf p.52 #1 | NVDA_FY2027_Q3_10Q.pdf p.19 #1 | APLD_10K.pdf p.9 #1
+Until what date must the chipmaker buy spare computing resources?,CRWV,8-K,paraphrase,all,bm25,0,0.0,0,APLD_10K.pdf p.168 #0 | APLD_10K.pdf p.161 #0 | APLD_10K.pdf p.47 #1
+Until what date must the chipmaker buy spare computing resources?,CRWV,8-K,paraphrase,all,hybrid,0,0.0,0,NVDA_FY2027_Q3_10Q.pdf p.44 #0 | NVDA_FY2027_Q3_10Q.pdf p.52 #1 | APLD_10K.pdf p.168 #0
+Until what date must the chipmaker buy spare computing resources?,CRWV,8-K,paraphrase,all,rerank,0,0.0,0,APLD_10K.pdf p.168 #0 | NVDA_FY2027_Q3_10Q.pdf p.52 #1 | APLD_10K.pdf p.47 #1
+Until what date must the chipmaker buy spare computing resources?,CRWV,8-K,paraphrase,filtered,dense,1,1.0,1,CRWV_8K.pdf p.3 #0 | CRWV_8K.pdf p.3 #1 | CRWV_8K.pdf p.1 #0
+Until what date must the chipmaker buy spare computing resources?,CRWV,8-K,paraphrase,filtered,bm25,1,1.0,1,CRWV_8K.pdf p.3 #0 | CRWV_8K.pdf p.4 #0 | CRWV_8K.pdf p.1 #0
+Until what date must the chipmaker buy spare computing resources?,CRWV,8-K,paraphrase,filtered,hybrid,1,1.0,1,CRWV_8K.pdf p.3 #0 | CRWV_8K.pdf p.3 #1 | CRWV_8K.pdf p.1 #0
+Until what date must the chipmaker buy spare computing resources?,CRWV,8-K,paraphrase,filtered,rerank,1,1.0,1,CRWV_8K.pdf p.3 #0 | CRWV_8K.pdf p.1 #0 | CRWV_8K.pdf p.4 #0
+How much will NVIDIA invest in Nebius?,NBIS,Joint announcement,original,all,dense,1,1.0,1,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.2 #0 | NBIS_release.pdf p.3 #1
+How much will NVIDIA invest in Nebius?,NBIS,Joint announcement,original,all,bm25,1,1.0,1,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.2 #0 | IREN_article.pdf p.5 #0
+How much will NVIDIA invest in Nebius?,NBIS,Joint announcement,original,all,hybrid,1,1.0,1,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.2 #0 | NBIS_release.pdf p.3 #1
+How much will NVIDIA invest in Nebius?,NBIS,Joint announcement,original,all,rerank,1,1.0,1,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.5 #0 | NBIS_release.pdf p.3 #1
+How much will NVIDIA invest in Nebius?,NBIS,Joint announcement,original,filtered,dense,1,1.0,1,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.2 #0 | NBIS_release.pdf p.3 #1
+How much will NVIDIA invest in Nebius?,NBIS,Joint announcement,original,filtered,bm25,1,1.0,1,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.4 #0 | NBIS_release.pdf p.2 #0
+How much will NVIDIA invest in Nebius?,NBIS,Joint announcement,original,filtered,hybrid,1,1.0,1,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.2 #0 | NBIS_release.pdf p.3 #1
+How much will NVIDIA invest in Nebius?,NBIS,Joint announcement,original,filtered,rerank,1,1.0,1,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.5 #0 | NBIS_release.pdf p.3 #1
+How much funding did the graphics processor maker pledge to Nebius?,NBIS,Joint announcement,paraphrase,all,dense,1,1.0,1,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.3 #1 | NBIS_release.pdf p.2 #0
+How much funding did the graphics processor maker pledge to Nebius?,NBIS,Joint announcement,paraphrase,all,bm25,1,0.3333333333333333,3,NVDA_FY2027_Q3_10Q.pdf p.24 #2 | IREN_article.pdf p.5 #0 | NBIS_release.pdf p.1 #0
+How much funding did the graphics processor maker pledge to Nebius?,NBIS,Joint announcement,paraphrase,all,hybrid,1,1.0,1,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.3 #1 | NBIS_release.pdf p.2 #0
+How much funding did the graphics processor maker pledge to Nebius?,NBIS,Joint announcement,paraphrase,all,rerank,1,1.0,1,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.3 #1 | NBIS_release.pdf p.2 #0
+How much funding did the graphics processor maker pledge to Nebius?,NBIS,Joint announcement,paraphrase,filtered,dense,1,1.0,1,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.3 #1 | NBIS_release.pdf p.2 #0
+How much funding did the graphics processor maker pledge to Nebius?,NBIS,Joint announcement,paraphrase,filtered,bm25,1,1.0,1,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.3 #1 | NBIS_release.pdf p.2 #0
+How much funding did the graphics processor maker pledge to Nebius?,NBIS,Joint announcement,paraphrase,filtered,hybrid,1,1.0,1,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.3 #1 | NBIS_release.pdf p.2 #0
+How much funding did the graphics processor maker pledge to Nebius?,NBIS,Joint announcement,paraphrase,filtered,rerank,1,1.0,1,NBIS_release.pdf p.1 #0 | NBIS_release.pdf p.3 #1 | NBIS_release.pdf p.2 #0
+What total capacity do the CoreWeave leases cover at Polaris Forge 1?,APLD,10-K,original,all,dense,1,1.0,1,APLD_10K.pdf p.6 #0 | APLD_10K.pdf p.42 #2 | APLD_10K.pdf p.42 #1
+What total capacity do the CoreWeave leases cover at Polaris Forge 1?,APLD,10-K,original,all,bm25,1,1.0,1,APLD_10K.pdf p.6 #0 | APLD_10K.pdf p.42 #2 | APLD_10K.pdf p.42 #0
+What total capacity do the CoreWeave leases cover at Polaris Forge 1?,APLD,10-K,original,all,hybrid,1,1.0,1,APLD_10K.pdf p.6 #0 | APLD_10K.pdf p.42 #2 | APLD_10K.pdf p.7 #0
+What total capacity do the CoreWeave leases cover at Polaris Forge 1?,APLD,10-K,original,all,rerank,1,0.3333333333333333,3,APLD_10K.pdf p.119 #0 | APLD_10K.pdf p.42 #1 | APLD_10K.pdf p.6 #0
+What total capacity do the CoreWeave leases cover at Polaris Forge 1?,APLD,10-K,original,filtered,dense,1,1.0,1,APLD_10K.pdf p.6 #0 | APLD_10K.pdf p.42 #2 | APLD_10K.pdf p.42 #1
+What total capacity do the CoreWeave leases cover at Polaris Forge 1?,APLD,10-K,original,filtered,bm25,1,1.0,1,APLD_10K.pdf p.6 #0 | APLD_10K.pdf p.42 #2 | APLD_10K.pdf p.42 #0
+What total capacity do the CoreWeave leases cover at Polaris Forge 1?,APLD,10-K,original,filtered,hybrid,1,1.0,1,APLD_10K.pdf p.6 #0 | APLD_10K.pdf p.42 #2 | APLD_10K.pdf p.7 #0
+What total capacity do the CoreWeave leases cover at Polaris Forge 1?,APLD,10-K,original,filtered,rerank,1,0.3333333333333333,3,APLD_10K.pdf p.119 #0 | APLD_10K.pdf p.42 #1 | APLD_10K.pdf p.6 #0
+How many megawatts did the tenant reserve across the Polaris Forge agreements?,APLD,10-K,paraphrase,all,dense,1,0.5,2,APLD_10K.pdf p.7 #0 | APLD_10K.pdf p.6 #0 | APLD_10K.pdf p.6 #1
+How many megawatts did the tenant reserve across the Polaris Forge agreements?,APLD,10-K,paraphrase,all,bm25,0,0.0,0,APLD_10K.pdf p.7 #0 | APLD_10K.pdf p.6 #1 | APLD_10K.pdf p.7 #1
+How many megawatts did the tenant reserve across the Polaris Forge agreements?,APLD,10-K,paraphrase,all,hybrid,1,0.3333333333333333,3,APLD_10K.pdf p.7 #0 | APLD_10K.pdf p.6 #1 | APLD_10K.pdf p.6 #0
+How many megawatts did the tenant reserve across the Polaris Forge agreements?,APLD,10-K,paraphrase,all,rerank,1,0.3333333333333333,3,APLD_10K.pdf p.7 #0 | APLD_10K.pdf p.7 #1 | APLD_10K.pdf p.6 #0
+How many megawatts did the tenant reserve across the Polaris Forge agreements?,APLD,10-K,paraphrase,filtered,dense,1,0.5,2,APLD_10K.pdf p.7 #0 | APLD_10K.pdf p.6 #0 | APLD_10K.pdf p.6 #1
+How many megawatts did the tenant reserve across the Polaris Forge agreements?,APLD,10-K,paraphrase,filtered,bm25,0,0.0,0,APLD_10K.pdf p.7 #0 | APLD_10K.pdf p.6 #1 | APLD_10K.pdf p.7 #1
+How many megawatts did the tenant reserve across the Polaris Forge agreements?,APLD,10-K,paraphrase,filtered,hybrid,0,0.0,0,APLD_10K.pdf p.7 #0 | APLD_10K.pdf p.6 #1 | APLD_10K.pdf p.7 #1
+How many megawatts did the tenant reserve across the Polaris Forge agreements?,APLD,10-K,paraphrase,filtered,rerank,1,0.3333333333333333,3,APLD_10K.pdf p.7 #0 | APLD_10K.pdf p.7 #1 | APLD_10K.pdf p.6 #0
+What is the value of the NVIDIA Blackwell cloud contract?,IREN,Company article (text edition),original,all,dense,1,1.0,1,IREN_article.pdf p.4 #1 | NVDA_FY2027_Q3_10Q.pdf p.30 #3 | NVDA_FY2027_Q3_10Q.pdf p.20 #0
+What is the value of the NVIDIA Blackwell cloud contract?,IREN,Company article (text edition),original,all,bm25,1,1.0,1,IREN_article.pdf p.4 #1 | IREN_article.pdf p.5 #0 | NBIS_release.pdf p.2 #0
+What is the value of the NVIDIA Blackwell cloud contract?,IREN,Company article (text edition),original,all,hybrid,1,1.0,1,IREN_article.pdf p.4 #1 | CRWV_8K.pdf p.3 #0 | NVDA_FY2027_Q3_10Q.pdf p.30 #3
+What is the value of the NVIDIA Blackwell cloud contract?,IREN,Company article (text edition),original,all,rerank,1,0.3333333333333333,3,CRWV_8K.pdf p.3 #0 | NVDA_FY2027_Q3_10Q.pdf p.20 #0 | IREN_article.pdf p.4 #1
+What is the value of the NVIDIA Blackwell cloud contract?,IREN,Company article (text edition),original,filtered,dense,1,1.0,1,IREN_article.pdf p.4 #1 | IREN_article.pdf p.4 #0 | IREN_article.pdf p.5 #0
+What is the value of the NVIDIA Blackwell cloud contract?,IREN,Company article (text edition),original,filtered,bm25,1,1.0,1,IREN_article.pdf p.4 #1 | IREN_article.pdf p.5 #0 | IREN_article.pdf p.4 #0
+What is the value of the NVIDIA Blackwell cloud contract?,IREN,Company article (text edition),original,filtered,hybrid,1,1.0,1,IREN_article.pdf p.4 #1 | IREN_article.pdf p.4 #0 | IREN_article.pdf p.5 #0
+What is the value of the NVIDIA Blackwell cloud contract?,IREN,Company article (text edition),original,filtered,rerank,1,1.0,1,IREN_article.pdf p.4 #1 | IREN_article.pdf p.5 #0 | IREN_article.pdf p.4 #0
+How much is the five-year deal for GPU deployments worth?,IREN,Company article (text edition),paraphrase,all,dense,0,0.0,0,APLD_10K.pdf p.6 #2 | NVDA_FY2027_Q3_10Q.pdf p.19 #1 | NVDA_FY2027_Q3_10Q.pdf p.30 #1
+How much is the five-year deal for GPU deployments worth?,IREN,Company article (text edition),paraphrase,all,bm25,1,1.0,1,IREN_article.pdf p.4 #1 | IREN_article.pdf p.5 #0 | IREN_article.pdf p.1 #0
+How much is the five-year deal for GPU deployments worth?,IREN,Company article (text edition),paraphrase,all,hybrid,1,1.0,1,IREN_article.pdf p.4 #1 | APLD_10K.pdf p.6 #2 | APLD_10K.pdf p.7 #0
+How much is the five-year deal for GPU deployments worth?,IREN,Company article (text edition),paraphrase,all,rerank,1,1.0,1,IREN_article.pdf p.4 #1 | NVDA_FY2027_Q3_10Q.pdf p.21 #1 | APLD_10K.pdf p.6 #2
+How much is the five-year deal for GPU deployments worth?,IREN,Company article (text edition),paraphrase,filtered,dense,1,1.0,1,IREN_article.pdf p.4 #1 | IREN_article.pdf p.4 #0 | IREN_article.pdf p.5 #1
+How much is the five-year deal for GPU deployments worth?,IREN,Company article (text edition),paraphrase,filtered,bm25,1,1.0,1,IREN_article.pdf p.4 #1 | IREN_article.pdf p.5 #0 | IREN_article.pdf p.1 #0
+How much is the five-year deal for GPU deployments worth?,IREN,Company article (text edition),paraphrase,filtered,hybrid,1,1.0,1,IREN_article.pdf p.4 #1 | IREN_article.pdf p.4 #0 | IREN_article.pdf p.5 #0
+How much is the five-year deal for GPU deployments worth?,IREN,Company article (text edition),paraphrase,filtered,rerank,1,1.0,1,IREN_article.pdf p.4 #1 | IREN_article.pdf p.1 #0 | IREN_article.pdf p.5 #1

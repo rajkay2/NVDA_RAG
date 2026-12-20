@@ -1,0 +1,46 @@
+{
+  "file": "watchlist_2ab1f3ea877c5259720f.json",
+  "digest": "6f42c04733257ea8c6ddd546bd577023906dfb6565adaba900cb822f18938818",
+  "entries": {
+    "CRWV": {
+      "Q1": [
+        "Meeting delivery and uptime requirements could preserve eligibility for NVIDIA purchases of unused capacity.",
+        "A service shortfall could leave some spare capacity outside the purchase commitment."
+      ],
+      "Q2": [
+        "More customer bookings could reduce reliance on NVIDIA to buy unused capacity.",
+        "If bookings weaken, more revenue could depend on meeting the agreement’s conditions."
+      ]
+    },
+    "NBIS": {
+      "Q1": [
+        "Timely hardware delivery could help Nebius put its expansion funding to work.",
+        "Integration delays could leave new equipment idle."
+      ],
+      "Q2": [
+        "Higher customer usage could turn new computing capacity into recurring revenue.",
+        "Demand that lags expansion could leave operating costs rising faster than sales."
+      ]
+    },
+    "APLD": {
+      "Q1": [
+        "Construction milestones could support timely occupancy.",
+        "Site delays could defer lease commencement."
+      ],
+      "Q2": [
+        "Delivery of leased space at Polaris Forge could support the start of rent payments.",
+        "A tenant payment delay could weaken cash flow even after construction ends."
+      ]
+    },
+    "IREN": {
+      "Q1": [
+        "Installing GPUs on schedule at Childress could bring contracted capacity into service sooner.",
+        "Delays in commissioning equipment could postpone service delivery."
+      ],
+      "Q2": [
+        "Reliable operation could support steady billing under the cloud contract.",
+        "Outages could impair service performance and disrupt billing."
+      ]
+    }
+  }
+}
