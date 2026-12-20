@@ -1,8 +1,16 @@
 # NVIDIA filing research with retrieval-augmented generation (RAG)
 
-**[Start here with Notebook 00](notebooks/00_START_HERE.ipynb)** to ask a question about the filings, check its source page and compare four search methods. The first walkthrough runs locally without an OpenAI key.
+## Executive summary
 
-## First visit
+This project uses NVIDIA’s delayed quarterly filing to explore how reliably a research assistant can find and cite financial evidence. Readers can ask why the filing was delayed, trace business relationships across companies and check what information was available on a given date. A separate dashboard explores two quarters of stock return scenarios for CRWV, NBIS, APLD and IREN. Those scenarios do not establish how much the delay affected prices.
+
+The assistant searches 683 passages from six documents. On 12 test questions without company or filing filters, combining dense search with BM25 keyword search placed the target passage in the top three **10 times**, compared with **7** for dense search alone. With both filters supplied, dense search and hybrid search with MiniLM reranking each found **all 12** targets.
+
+Finding a relevant passage is only the first step. In a separate review, all 10 generated claims had traceable citations, but only 5 had full support in the cited passage. The notebooks show how to check each claim against its source and when the assistant should decline to answer.
+
+## Quick links
+
+**[Start here with Notebook 00](notebooks/00_START_HERE.ipynb)** to ask a question about the filings, check its source page and compare four search methods. The first walkthrough runs locally without an OpenAI key.
 
 1. [Watch the one-minute RAG demo](output/media/RAG_patterns.mp4) or [view the slides](output/media/RAG_patterns.pptx).
 2. [Explore the dashboard](output/research/dashboard.html) in a browser. Keep the HTML in its original folder for PDF links. The dashboard illustrates the Q1 and Q2 2027 scenarios for CRWV, NBIS, APLD and IREN.
