@@ -1,0 +1,18 @@
+flowchart TD
+    Q["Question and filters"] --> F["Match issuer, type and date"]
+    F --> V["Vector search<br/>OpenAI or TF-IDF"]
+    F --> B["BM25 keyword search<br/>Eligible passages only"]
+    V --> H["Reciprocal rank fusion<br/>Merge by passage ID"]
+    B --> H
+    H -->|rerank| X["MiniLM cross-encoder<br/>Score up to 12 pairs"]
+    H -->|hybrid| K["Select the top passages"]
+    X --> K
+    K --> E["Local mode<br/>Show source excerpts"]
+    K --> G["OpenAI mode<br/>Generate and check citations"]
+    class Q source
+    class H,X store
+    class E,G result
+    classDef default fill:#F0F5FA,stroke:#668197,color:#102F42
+    classDef source fill:#DDF5EF,stroke:#08796B,color:#104F49
+    classDef store fill:#14374C,stroke:#14374C,color:#FFFFFF
+    classDef result fill:#006D64,stroke:#00564E,color:#FFFFFF

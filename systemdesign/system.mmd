@@ -1,0 +1,17 @@
+flowchart TD
+    P["SEC filings and<br/>company updates"] --> L["LangChain splits pages<br/>into 683 passages"]
+    L --> V["OpenAI embeddings<br/>or local TF-IDF"]
+    V --> C[("ChromaDB<br/>Passages and metadata")]
+    Q["Question from a notebook<br/>or the local server"] --> R["Filter and rank<br/>eligible passages"]
+    C --> R
+    C --> F["Partner outlook<br/>with filing citations"]
+    M["Market prices and<br/>scenario assumptions"] --> F
+    R --> A["Cited OpenAI answer<br/>or local excerpts"]
+    F --> D["HTML dashboard<br/>Q1 and Q2 scenarios"]
+    class P,Q,M source
+    class C store
+    class A,D result
+    classDef default fill:#F0F5FA,stroke:#668197,color:#102F42
+    classDef source fill:#DDF5EF,stroke:#08796B,color:#104F49
+    classDef store fill:#14374C,stroke:#14374C,color:#FFFFFF
+    classDef result fill:#006D64,stroke:#00564E,color:#FFFFFF

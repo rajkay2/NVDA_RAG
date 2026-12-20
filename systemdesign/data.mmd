@@ -1,0 +1,19 @@
+flowchart TD
+    P["Six source PDFs<br/>256 pages"] --> T["pages.json<br/>chunks.json"]
+    T --> C[("ChromaDB<br/>Vectors and metadata")]
+    C --> E["Selected passages<br/>and PDF page references"]
+    M["Daily price files<br/>Eight tickers"] --> S[("SQLite<br/>market.sqlite")]
+    S --> B["QQQ and NVIDIA<br/>return sensitivities"]
+    A["Quarterly assumptions<br/>scenarios.json"] --> R["Modeled returns<br/>Q1 and Q2 of 2027"]
+    B --> R
+    E --> O["Partner outlook<br/>JSON and CSV"]
+    R --> O
+    O --> D["Dashboard<br/>Sources, prices, scenarios"]
+    S -->|adjusted prices| D
+    class P,M,A source
+    class C,S store
+    class O,D result
+    classDef default fill:#F0F5FA,stroke:#668197,color:#102F42
+    classDef source fill:#DDF5EF,stroke:#08796B,color:#104F49
+    classDef store fill:#14374C,stroke:#14374C,color:#FFFFFF
+    classDef result fill:#006D64,stroke:#00564E,color:#FFFFFF

@@ -61,7 +61,7 @@ flowchart TD
     classDef result fill:#006D64,stroke:#00564E,color:#FFFFFF
 ```
 
-[Download the system architecture PNG](docs/architecture/system.png)
+[Download the system architecture PNG](systemdesign/system.png) · [Mermaid source](systemdesign/system.mmd)
 
 ### Advanced RAG architecture
 
@@ -88,7 +88,7 @@ flowchart TD
     classDef result fill:#006D64,stroke:#00564E,color:#FFFFFF
 ```
 
-[Download the advanced RAG architecture PNG](docs/architecture/advanced-rag.png)
+[Download the advanced RAG architecture PNG](systemdesign/advanced-rag.png) · [Mermaid source](systemdesign/advanced-rag.mmd)
 
 ### Data architecture
 
@@ -116,7 +116,7 @@ flowchart TD
     classDef result fill:#006D64,stroke:#00564E,color:#FFFFFF
 ```
 
-[Download the data architecture PNG](docs/architecture/data.png)
+[Download the data architecture PNG](systemdesign/data.png) · [Mermaid source](systemdesign/data.mmd)
 
 ## Explore the dashboard
 
